@@ -63,10 +63,12 @@ questions.
 
 New additions go on top. One line per item. Full details below.
 
-- [ ] T88 — Concordance scan (brute-force parameter scan / global fit) tool. FIRST RUN DONE 2026-11-07 (CLAUDE OPUS 5.5, 10/12): PDTP's single knob ω = m_cond c²/ℏ swept over 70 decades against a frozen list (G, dark-energy scale, Λ, QCD σ, Hubble shift, Turing/Eöt-Wash). G pins Planck; the dark-energy line is a built-in copy of G; the Λ line is flat (Part 115); QCD crosses 19.5 decades lower (two-condensate); Hubble 58.9 decades lower. No single-knob concordance. Chance 3-way concordance = 6×10⁻⁴, so a future real one would be significant. Visual by-product: Eöt-Wash edge 0.3 decades from Planck (27 μm target if T87 finds a band). OPEN: rerun with a second, genuinely free frequency (T83i / T87), as a 2-D map [IN PROGRESS, SPEC, MEDIUM; see docs/research/concordance_scan.md, plot assets/images/t88_concordance_scan.png]
+- [ ] T90 — Multiple fields, not just spacetime: roadmap mapping the SM's "one field per particle" onto PDTP (user question 2026-11-30). PDTP has φ, ψᵢ per particle, φ_b/φ_s, SU(3) U; LACKS photon, W/Z, neutrinos; gluons are spin-0 (Part 160). Check in detail: T57 S1–S4 (derive condensate–condensate suppression), T58 (does m_P/m_cond_EM reproduce the 10³⁶ ratio as output?), T88 2-D scan with an EM knob, photon placement (T58 vs T85 option E), neutrinos (untracked until now) [PENDING, SPEC, MEDIUM, filed 2026-11-30; see docs/research/multi_field_roadmap_note.md]
+- [ ] T89 — π in the Mandelbrot set ↔ PDTP phase slips: Boll's π (steps×ε → π at the neck, steps×√ε → π at the cusp; Klebanoff 2001) comes from a saddle-node "ghost" bottleneck, an arctan integral. The Adler locking equation dΔ/dt = Δω − g sin Δ has the same bottleneck: slip period 2π/√(Δω²−g²) → π√2/√(gε) (numerically verified). Check in detail: overdamped vs PDTP's second-order dynamics; whether Prediction 16's ν = 1/2 is this same saddle-node; derive Adler from a PDTP Lagrangian (needs T83i); Josephson/JPD link; log–log graph [PENDING, SPEC, LOW-MEDIUM, filed 2026-11-30; see docs/research/mandelbrot_bottleneck_note.md]
+- [ ] T88 — Concordance scan (brute-force parameter scan / global fit) tool. FIRST RUN DONE 2026-11-07 (CLAUDE OPUS 5.5, 10/12): PDTP's single knob ω = m_cond c²/ℏ swept over 70 decades against a frozen list (G, dark-energy scale, Λ, QCD σ, Hubble shift, Turing/Eöt-Wash). G pins Planck; the dark-energy line is a built-in copy of G; the Λ line is flat (Part 115); QCD crosses 19.5 decades lower (two-condensate); Hubble 58.9 decades lower. No single-knob concordance. Chance 3-way concordance = 6×10⁻⁴, so a future real one would be significant. Visual by-product: Eöt-Wash edge 0.3 decades from Planck (27 μm target if T87 finds a band). OPEN: rerun with a second, genuinely free frequency (T83i / T87), as a 2-D map; candidate second knob from T90/T58: the EM condensate scale m_cond_EM [IN PROGRESS, SPEC, MEDIUM; see docs/research/concordance_scan.md, plot assets/images/t88_concordance_scan.png]
 - [ ] T87 — Turing morphogenesis (reaction–diffusion) in PDTP: spacetime φ and matter ψ as Turing's two "substances" (user's framing). Self cos-coupling between neighbouring cells = the spreading/stiffness term; cross cos(ψ−φ) = the reaction term. First pass: plain PDTP CANNOT make Turing patterns, because one Lagrangian gives a symmetric coupling (b = c = g), and Turing's finite-wavelength case needs bc < 0 (his eq. 9.4). PDTP sits exactly on his boundary bc = ad (the Goldstone mode). Two-phase Jeans is long-wave, not a finite-k band. To investigate: add matter's intrinsic frequency (T83i/T52, Kuramoto), expansion overdamping D = c²/3H, and the two-phase sign structure; look for a finite-k band and a preferred cosmic spacing. Ticking-frequency scan (t87_turing_scales.py, 12/12): E_Λ = ℏ√(ω_P·H_Λ)(3/8π)^¼ = 2.25 meV; a Planck-rate reaction with Hubble damping would give spacing √(ℓ_P R_H/3) = 27 μm, ~3× below the 88 μm dark-energy length, at the Eöt-Wash 52 μm frontier (dimensional only) [PENDING, SPEC, LOW-MEDIUM, filed 2026-11-07; see docs/research/turing_morphogenesis_note.md]
 - [ ] T86 — B-meson b → sμμ anomaly (LHCb, PRL 137, 021802, 2026: decay rate too low, P5′/A_FB angles off; ~4σ, global fits ~4–5σ; "4.8σ" quoted in a Sabine Hossenfelder video, source unverified). Initial note says PDTP cannot explain it now: gravity is ~10³⁷ too weak, there is no flavour change, and the weak/QCD sectors are undeveloped. CONSISTENT with Part 51 lepton universality (R(K) resolved to SM in 2022; the surviving anomaly looks lepton-universal). Revisit after T59 + T85; watch item if it reaches 5σ [PENDING, SPEC, LOW PRIORITY, filed 2026-11-07; see docs/research/b_meson_anomaly_note.md; related speculative note on quark↔lepton conversion: docs/research/quark_lepton_twist_note.md]
-- [ ] T85 — SU(3) Z₃ target: alternative postulates B/C/D (kept open by user instruction after T83e/Part 158 downgraded Part 37's Z₃ vortices). B: adjoint coupling |Tr(Ψ†U)|² (Z₃-invariant; loses the U(1) limit; 3 degenerate vacua → domain walls). C: co-rotating matter, (U,Ψ)~(ωU,ωΨ) as a discrete gauge redundancy (keeps every CLAUDE.md equation; quark = joint matter+condensate twist). D: U(3) target (semi-superfluid strings, Balachandran–Digal–Matsuura 2006; extra massless U(1) = SM tension). Each is structural: plan + approval before adopting [PENDING, SPEC, MEDIUM, filed 2026-10-17; see docs/research/su3_z3_target_audit.md §3. Also prerequisite for the speculative "quark/lepton = twist type" idea, docs/research/quark_lepton_twist_note.md]
+- [ ] T85 — SU(3) Z₃ target: alternative postulates B/C/D (kept open by user instruction after T83e/Part 158 downgraded Part 37's Z₃ vortices). B: adjoint coupling |Tr(Ψ†U)|² (Z₃-invariant; loses the U(1) limit; 3 degenerate vacua → domain walls). C: co-rotating matter, (U,Ψ)~(ωU,ωΨ) as a discrete gauge redundancy (keeps every CLAUDE.md equation; quark = joint matter+condensate twist). D: U(3) target (semi-superfluid strings, Balachandran–Digal–Matsuura 2006; extra massless U(1) = SM tension). E (added 2026-11-07, Part 160/T83f): GAUGE the SU(3) (D_μU = ∂_μU − ig_sA_μU + Yang–Mills term) → genuine spin-1 gluons, meaningful κ_GL, Part 37 = lattice model; cost: new field + coupling g_s. Each is structural: plan + approval before adopting [PENDING, SPEC, MEDIUM, filed 2026-10-17; see docs/research/su3_z3_target_audit.md §3. Also prerequisite for the speculative "quark/lepton = twist type" idea, docs/research/quark_lepton_twist_note.md]
 - [x] T84 — Primordial magnetic fields from a PDTP phase transition? **DONE — NO-GO (Part 159, 2026-11-07, CLAUDE OPUS 5.5, 11/16 Sudoku).** (a) charged φ → photon mass ×10⁴¹ over bound; (b) f(φ)F² breaks the shift symmetry, (b′) f(ψ−φ)F² bounded; (c) axion-type φ·E·B allowed (g ~ 2×10⁻²² GeV⁻¹) but amplification N = θ_CB = αΔφ/4π, independent of f_φ; KZ Δφ≈2π → N≈0.004 (needs ≥1722 rad coherent). By-product: static PDTP vacuum → zero cosmic birefringence (vs 0.34° 3.6σ hint); spinning vacuum excluded (θ~10⁵⁷ rad). Added as falsifiable_predictions.md Prediction 17 (user-approved 2026-11-07). See docs/research/pmf_pdtp_scoping.md. Original filing: Jedamzik, Pogosian & Abel (Nature Astronomy 2025, arXiv:2503.09599) find a 1.8–3σ preference for ~5–10 pG primordial fields that partly ease the Hubble tension (H₀ 67.88 → 69.93), but the fields' origin is open. Scope whether PDTP's Kibble–Zurek vortex transition (Part 116) could seed them, Vachaspati-style. BLOCKER: φ is the gravitational phase with no electromagnetic coupling, so this needs a new term (overlaps T57). Also wait for T83i, which re-establishes how matter sources gravity [PENDING, SPEC, LOW PRIORITY, filed 2026-10-17; mainstream summary in hubble_tension_analysis.md §1.3]
 - [ ] T72 — Reconcile Part 94's g=omega_gap (linear, from Part 34's
   condensate self-consistency) against Part 99's pendulum equation, which
@@ -700,6 +702,10 @@ prevents phi_grav from directly phase-locking to A_mu (the EM condensate field)?
 
 **Doc:** section in new `docs/research/multi_medium_framework.md`
 
+**Cross-link (2026-11-30):** T90 multi-field roadmap (`docs/research/multi_field_roadmap_note.md`) lists S1–S4 as
+item 1 of its detailed-check plan; S4 (derived suppression of φ_grav ↔ A_μ) is the
+test that lifts the multi-medium framework out of tautology.
+
 ---
 
 ### [ ] T58 — EM Condensate Quantum Mass — PENDING [LOW PRIORITY]
@@ -720,6 +726,10 @@ m_cond_EM = sqrt(hbar*c*4*pi*eps_0) -- compute and add to term_glossary.md.
 - Is m_cond_EM related to m_e (electron mass) or the fine structure constant?
 
 **Deliverable:** one row in term_glossary.md + one sentence in multi_medium_framework.md
+
+**Cross-link (2026-11-30):** T90 item 2: check whether m_P/m_cond_EM reproduces the
+10³⁶ gravity/EM ratio as an OUTPUT (not an input). T90 item 3 would use m_cond_EM
+as the second knob of a 2-D T88 concordance scan.
 
 ---
 
@@ -775,6 +785,50 @@ Per the Open Problem Tracking Rule, even "not yet investigated" must be recorded
 **Deliverables:**
 - `docs/research/weak_force_placement.md` (< 1 page; scoping only)
 - Add as OPEN question to equation_reference.md
+
+---
+
+### [ ] T90 — Multiple Fields, Not Just Spacetime (Roadmap) — PENDING [SPEC, MEDIUM]
+
+**Status:** PENDING (roadmap note only, filed 2026-11-30 by CLAUDE OPUS 5.5 at the user's request)
+**Source:** user question (YouTube short, "one field for every particle"); note `docs/research/multi_field_roadmap_note.md`
+
+**Field map:** quarks → SU(3) Ψ (Z₃ vortices conditional, Part 158); gluons → 8 spin-0
+modes (Part 160; spin-1 needs T85 option E); electrons/leptons → ψᵢ (generations =
+radial modes, Part 51; spin-½ via Berry phase, Part 93); photon → ABSENT (T84); W/Z →
+ABSENT (T59); Higgs → φ₋ analogue only; neutrinos → ABSENT, not tracked before.
+
+**Check in detail:**
+1. T57 S1–S4: derive (not insert) what suppresses φ_grav ↔ A_μ locking (~√10³⁶).
+2. T58: does m_P/m_cond_EM = √(k_e/G) give the 10³⁶ force ratio as an OUTPUT?
+3. T88: second knob (EM scale) → 2-D concordance scan.
+4. Photon placement: own condensate (T58) vs gauge field (T85 option E).
+5. Neutrinos: open, now tracked here.
+6. Graph: a "field ladder" of log(m_cond) per field (Methodology §9).
+
+**Key criterion:** the multi-field picture is physics only if inter-field couplings are
+derived; otherwise it stays tautological (T57 S5 finding).
+
+---
+
+### [ ] T89 — π in the Mandelbrot Set ↔ PDTP Phase Slips — PENDING [SPEC, LOW-MEDIUM]
+
+**Status:** PENDING (exploratory note only, filed 2026-11-30 by CLAUDE OPUS 5.5 at the user's request)
+**Source:** user question ("Gauss Watt" YouTube short); note `docs/research/mandelbrot_bottleneck_note.md`
+
+**Verified so far (scratch):** Boll's counts 33, 315, 3143, …, 3141593 at the neck and
+30, 312, …, 314157 at the cusp; heuristic N = ∫dw/(w²+ε) = π/√ε; Adler slip period
+T = 2π/√(Δω²−g²) equals direct integration, and T√(gε)/(π√2) → 1.000000.
+
+**Check in detail:**
+1. PDTP is second order (φ̈); Adler is the overdamped limit. Is it justified (Hubble
+   friction, T87 §6)? What does the underdamped version give?
+2. Is Prediction 16's ν = 1/2 (Part 110) this same saddle-node bottleneck?
+3. Derive Adler from a PDTP Lagrangian with intrinsic matter frequency (needs T83i plan).
+4. Observable: gravity slipping on/off with period ∝ 1/√ε near decoupling (Goal 2);
+   Josephson junctions obey exactly the Adler equation (JPD testbed link).
+5. Graph: log T vs log ε for PDTP and the Mandelbrot counts (both slope −½).
+6. Arnold tongues (locking regions of driven oscillators): scope only.
 
 ---
 
@@ -915,6 +969,7 @@ postulates**, since a cost in one place may be a feature elsewhere.
 | B | coupling (g/9)\|Tr(Ψ†U)\|² | **no** | genuine Z₃ vortices | U(1) limit lost; 3 degenerate vacua → Z₃ domain walls |
 | C | (U,Ψ) ~ (ωU, ωΨ), discrete gauge | yes | no equation changes | new postulate; quark = joint matter+condensate twist, energy 2π(K+K_i)(2/3)ln |
 | D | U ∈ U(3) (drop det = 1) | yes | precedent: CFL dense-QCD semi-superfluid strings | extra massless U(1) mode (SM particle-content tension) |
+| E | gauge the SU(3): D_μU = ∂_μU − ig_sA_μU, + −½Tr F² (Part 160) | yes | spin-1 gluons; κ_GL meaningful; continuum = lattice model (Parts 38–41); pure gauge sector has Z₃ center symmetry | new gauge field + coupling g_s; possible Higgs-phase gluon mass must not contradict QCD |
 
 **Suggested first pass (per alternative, ~1 session each):**
 1. Re-run the Part 37 10-item scorecard under the alternative.

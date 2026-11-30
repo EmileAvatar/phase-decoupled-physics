@@ -2131,6 +2131,21 @@ Also re-cited by Part 158: Mermin (1979) (P90), Kosterlitz & Thouless (1973).
 - **Description:** τ/B(p → e⁺π⁰) > 2.4×10³⁴ yr (90% CL).
 - **Used in:** `quark_lepton_twist_note.md` §2.3, §3.3.
 
+#### T89 / T90 sources (2026-11-30)
+- P133: Klebanoff, A. (2001), "π in the Mandelbrot Set", *Fractals* 9(4), 393–402, https://doi.org/10.1142/S0218348X01000828 (redirects to World Scientific, which blocks automated checks); PDF https://www.doc.ic.ac.uk/~jb/teaching/jmc/pi-in-mandelbrot.pdf (verified)
+- P134: Edgar, G., heuristic for Boll's π, https://people.math.osu.edu/edgar.2/piand.html (verified)
+- P135: "Pi in the Mandelbrot set everywhere" (2025), https://arxiv.org/abs/2505.07138 (verified)
+- MathWorld: https://mathworld.wolfram.com/MandelbrotSet.html (verified)
+- Wikipedia (checked 2026-11-30): #365 [Mandelbrot set](https://en.wikipedia.org/wiki/Mandelbrot_set), #366 [Julia set](https://en.wikipedia.org/wiki/Julia_set), #367 [Saddle-node bifurcation](https://en.wikipedia.org/wiki/Saddle-node_bifurcation), #368 [Arnold tongue](https://en.wikipedia.org/wiki/Arnold_tongue), #369 [Standard Model](https://en.wikipedia.org/wiki/Standard_Model) (re-cited), #370 [Quantum field theory](https://en.wikipedia.org/wiki/Quantum_field_theory)
+- **Used in:** `mandelbrot_bottleneck_note.md` (T89), `multi_field_roadmap_note.md` (T90).
+
+#### Part 160 (T83f) sources
+- [London penetration depth — Wikipedia](https://en.wikipedia.org/wiki/London_penetration_depth) (#364, verified 2026-11-07)
+- London, F. & London, H. (1935), *Proc. R. Soc. A* 149, 71 — London equations (citation only)
+- Ginzburg, V.L. & Landau, L.D. (1950), *Zh. Eksp. Teor. Fiz.* 20, 1064 — κ_GL (citation only)
+- Re-cited: Wilson (1974) PRD 10, 2445; Kosterlitz & Thouless (1973)
+- **Used in:** `su3_wording_audit.md`.
+
 #### P128–P129: Turing morphogenesis note (TODO_05 T87)
 - P128: Turing, A.M. (1952), "The Chemical Basis of Morphogenesis", *Phil. Trans. R. Soc. B* 237, 37–72, https://doi.org/10.1098/rstb.1952.0012 (resolves; publisher blocks automated checks). Local PDF supplied by the user: `assets/pdfs/rstb.1952.0012.pdf` (§7–§9 read 2026-11-07; finite-wavelength case (d) requires bc < 0, eq. 9.4)
 - P129: Sheth, R. et al. (2012), "Hox genes regulate digit patterning by controlling the wavelength of a Turing-type mechanism", *Science* 338, 1476 (citation verified by search)
