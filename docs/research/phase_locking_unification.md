@@ -344,7 +344,7 @@ such different strengths?" — but this is a reframing, not a solution.
 | Gluon self-interaction | Not yet addressed | Show cos coupling reproduces 3-gluon vertex |
 
 **The biggest gap:** Standard QCD has SU(3) gauge symmetry, which gives
-exactly 8 gluons with specific self-interaction patterns. The cosine coupling
+exactly 8 gluon-like modes (spin-0, Part 160 (T83f)) with specific self-interaction patterns. The cosine coupling
 L = gₛ cos(ψ₁ − ψ₂) is much simpler. Showing that SU(3) gauge structure
 **emerges** from a phase lattice with Z₃ symmetry is the key challenge.
 

@@ -301,7 +301,7 @@ Set m_cond to various values. Check if any PDTP structural result breaks.
 
 ### 8.2 Result
 
-c_s = c for ALL m_cond. kappa_GL = sqrt(2) for ALL m_cond. Vortex winding n = m_cond/m
+c_s = c for ALL m_cond. kappa_GL = sqrt(2) for ALL m_cond [withdrawn, Part 160 (T83f)]. Vortex winding n = m_cond/m
 for ALL m_cond. The Sudoku tests only fail because they compare against G_known — which
 is external input, not internal consistency.
 
@@ -362,7 +362,7 @@ This remains speculative and would require a separate investigation.
 | S2 | PDTP alpha_s(K_NAT) > 1 (strong coupling) | PASS | alpha_s = 2.00 |
 | S3 | exp(-pi/11) > 0.5 (mild suppression) | PASS | exp = 0.752 |
 | S4 | c_s = c for all m_cond (Part 34) | PASS | c_s/c = 1.000 |
-| S5 | kappa_GL = sqrt(2) universal (Part 34) | PASS | kappa_GL = 1.414 |
+| S5 | kappa_GL = sqrt(2) universal (Part 34) | **FAIL** (Part 160 (T83f); was circular) | kappa_GL = inf (neutral) |
 | S6 | m_P >= m_P/sqrt(2) (BH bound saturated) | PASS | m_P/m_BH = 1.414 |
 | S7 | m_cond_QCD from sigma within 2x of Part 37 | PASS | 0.236 GeV (ratio 0.64) |
 | S8 | G = hbar*c/m_P^2 = G_known (exact) | PASS | G_pred/G = 1.000 |

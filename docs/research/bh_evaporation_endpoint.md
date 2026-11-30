@@ -144,7 +144,7 @@ forces all vortex cores to merge and the condensate is destroyed — the materia
 returns to the normal phase.
 
 **PDTP analysis:**
-- PDTP condensate is Type II (κ_GL = √2, Parts 36-37) — correct class
+- PDTP condensate is Type II (κ_GL = √2, Parts 36-37) — correct class [withdrawn Part 160 (T83f): the SC picture is an analogy only]
 - At H_c2 analogue: vortex cores fill all space → condensate order parameter f → 0
   everywhere. The condensate melts
 - The "normal phase" is the uncondensed vacuum: φ = 0 everywhere, no ordering

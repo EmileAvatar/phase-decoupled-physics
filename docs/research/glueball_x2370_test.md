@@ -41,7 +41,8 @@ project has already derived and published — no new free parameters are
 introduced:
 
 - **Mechanism A** — glueball as a **closed loop of PDTP's own confining
-  flux tube** (Parts 36–37's Abrikosov string, no quark ends).
+  flux tube** (Parts 36–37's Abrikosov string, no quark ends). [Part 160 (T83f): a confining
+  tube is a lattice-gauge result; the neutral condensate gives no Abrikosov tube.]
 - **Mechanism B** — glueball as a bound state of the **χᵃ contact vertex**
   (Part 114's exact −1/24 self-interaction), reapplied at the QCD
   condensate layer instead of the gravity layer.

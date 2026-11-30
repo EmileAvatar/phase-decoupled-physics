@@ -102,7 +102,7 @@ square, or whenever two equal things combine at right angles.
 | Hydrogen atom | 2s orbital: psi_2s ~ (2 - r/a_0)*e^(-r/(2a_0))/(4*sqrt(2*pi)*a_0^(3/2)) | Normalization |
 | Nyquist frequency | f_Nyquist = f_sample/2 (related to sqrt(2) in noise) | Signal processing |
 | Paper sizes (A series) | A4 ratio = sqrt(2):1 | Each fold preserves the aspect ratio |
-| PDTP: GL parameter | kappa_GL = sqrt(2) for PDTP condensate | Type II — Abrikosov flux tubes form |
+| PDTP: GL parameter | ~~kappa_GL = sqrt(2) for PDTP condensate~~ | WITHDRAWN (Part 160 (T83f): neutral condensate) |
 | PDTP: healing length | xi = a_0/sqrt(2) | Condensate healing length |
 | PDTP: Koide delta | delta = sqrt(2) derived from equal partition | 45-degree angle in flavor space |
 

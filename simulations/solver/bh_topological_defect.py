@@ -370,7 +370,7 @@ def run_bh_topological_phase(rw, engine):
     rw.print("    Penrose theorem evaded: it requires a smooth manifold;")
     rw.print("    the PDTP lattice has a discrete cutoff at a_0 ~ l_P.")
     rw.print("")
-    rw.print("  Analogy: Abrikosov vortex in Type II superconductor (Part 36).")
+    rw.print("  Analogy: Abrikosov vortex in Type II superconductor (analogy only; Part 36 Type II claim withdrawn, T83f).")
     rw.print("    Core has radius xi (coherence length), not a point.")
     rw.print("    No singularity -- just a normal-phase region inside the core.")
     rw.print("  Source: Abrikosov (1957), Zh.Eksp.Teor.Fiz. 32, 1442")

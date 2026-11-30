@@ -85,7 +85,7 @@ K_NAT = HBAR / (4.0 * math.pi * C)  # ~2.807e-44 kg*m
 A0_QCD = HBAR * C / (LAMBDA_QCD_GEV * GEV_J)   # Compton at Lambda_QCD
 
 # Ginzburg-Landau parameter (Part 34 result, PDTP Original)
-KAPPA_GL = math.sqrt(2.0)           # = sqrt(2) for PDTP condensate -> Type II
+KAPPA_GL = math.sqrt(2.0)           # Part 34/36 CLAIM (withdrawn T83f; see S6)
 
 # 1-loop beta function coefficients
 # PDTP: phi^4 theory, beta(K) = +K^2/(8*pi^2)
@@ -279,7 +279,7 @@ def run_sudoku_tests(rw):
     results.append(("S3 Casimir values", s3_pass, c2_fund_calc / (4.0/3.0)))
 
     # --- S4: Normal mode speed = c -----------------------------------------
-    # The kinetic term K*Tr[(d_mu U†)(d^mu U)] is manifestly Lorentz-covariant.
+    # The kinetic term K*Tr[(d_mu U^dag)(d^mu U)] is manifestly Lorentz-covariant.
     # Small fluctuations: L_small = (K/2)*sum_a (d_mu theta^a)^2
     # Wave equation: box theta^a = 0 --> omega = c*|k| --> wave speed = c exactly.
     # This is exact (Lorentz invariance of kinetic term), ratio = 1.000000.
@@ -292,7 +292,7 @@ def run_sudoku_tests(rw):
     # --- S5: 8 modes are massless ------------------------------------------
     # L_small = (K/2)*sum_a (d theta^a)^2 contains NO mass term (no theta^2 term).
     # A mass term would require a constant term in the expansion of the coupling:
-    # Re[Tr(Psi† U)]/3 ~ 1 - (1/2)(theta^a)^2*f_a + ...  [Taylor expand]
+    # Re[Tr(Psi^dag U)]/3 ~ 1 - (1/2)(theta^a)^2*f_a + ...  [Taylor expand]
     # For U=I (ground state): Re[Tr(I)]/3 = 1 (maximum). The quadratic term
     # gives a positive-definite mass matrix. For 8 Goldstone bosons to be massless,
     # the matter field must also be at its ground state Psi=U (phase-locked).
@@ -310,12 +310,16 @@ def run_sudoku_tests(rw):
     # kappa_GL = lambda_L / xi = a0 / (a0/sqrt(2)) = sqrt(2).
     # kappa_GL > 1/sqrt(2) --> Type II --> Abrikosov flux tubes form.
     # Source: Tinkham (1996), "Introduction to Superconductivity", Eq. 5.1
-    kappa_GL_calc = math.sqrt(2.0)
-    kappa_GL_threshold = 1.0 / math.sqrt(2.0)  # Type I/II boundary
-    s6_pass = (kappa_GL_calc > kappa_GL_threshold)
-    rw.print("  S6  kappa_GL = {:.4f} > 1/sqrt(2) = {:.4f} --> Type II  {}".format(
-        kappa_GL_calc, kappa_GL_threshold, "PASS" if s6_pass else "FAIL"))
-    results.append(("S6 kappa_GL Type II", s6_pass, kappa_GL_calc / kappa_GL_threshold))
+    # T83f (Part 160): Part 34/36 premise lambda_L = a0 assumed a London depth; the PDTP
+    # condensate carries no gauge charge (q = 0), so lambda_L^2 = m/(mu0 n q^2) is infinite
+    # and kappa_GL is NOT sqrt(2) (see t83f_su3_wording.py).
+    q_cond = 0.0
+    kappa_GL_calc = float('inf') if q_cond == 0 else KAPPA_GL
+    s6_pass = abs(kappa_GL_calc - math.sqrt(2.0)) < 1e-9
+    rw.print("  S6  kappa_GL (neutral condensate) = {} vs Part 36 claim sqrt(2)  {}".format(
+        kappa_GL_calc, "PASS" if s6_pass else "FAIL (T83f, Part 160)"))
+    results.append(("S6 kappa_GL = sqrt(2) (Part 36)", s6_pass,
+                    kappa_GL_calc / math.sqrt(2.0)))
 
     # --- S7: String tension ratio = C2_fund = 4/3 --------------------------
     # The SU(3) string tension acquires a Casimir enhancement over the U(1) result.
@@ -417,6 +421,8 @@ def scorecard(rw, results_s1_s8, results_s9_s12):
     rw.print("  Sub-question A (8 gluons as normal modes): RESOLVED -- YES")
     rw.print("    SU(3) small fluctuations give 8 massless modes (S1, S2, S3, S4, S5)")
     rw.print("    Link field carries Lorentz index -> spin-1 gluons in continuum limit")
+    rw.print("    [T83f/Part 160: true for LATTICE link fields (Parts 38-41); the Part 37")
+    rw.print("     SITE field U has no Lorentz index -> its 8 modes are spin-0 (T70)]")
     rw.print("")
     rw.print("  Sub-question B (asymptotic freedom): RESOLVED -- NEGATIVE")
     rw.print("    PDTP beta(K) = +K^2/(8*pi^2) > 0 -- IR free, not asymptotically free")

@@ -347,7 +347,7 @@ fully compatible with the two-phase Lagrangian. [DERIVED]
 ```
 
 **Plain English:** The question "where do gravitational wave polarizations come
-from?" is answered: they come from the 8 gluon fields of SU(3). The engine we
+from?" is answered: they come from the 8 gluon fields of SU(3) [spin-0 adjoint modes, Part 160 (T83f)]. The engine we
 built for quarks also makes gravitational waves. The only remaining issue is
 extreme gravity (inside black holes), which no analogue gravity model can fully
 handle — this is a known limitation of the entire approach, not specific to PDTP.

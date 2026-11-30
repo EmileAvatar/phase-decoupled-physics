@@ -892,6 +892,9 @@ U(1) sector only; these other sectors are untouched.
 
 ### S13: SU(3) Wilson Action (U(1) Limit)
 
+[Part 160 (T83f): "Wilson action" here means the Wilson-action trace form; the U(1)
+limit check itself is unaffected.]
+
 **Claim:** The SU(3) extension's Wilson action Re[Tr(Psi_dag*U)]/3 reduces
 to cos(psi-phi) in the U(1) limit, unchanged by two-phase.
 

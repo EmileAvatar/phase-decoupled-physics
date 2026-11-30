@@ -18,6 +18,23 @@ Casimir-corrected string tension; Z₃ vortex energy ratio 1/9 per quark.
 > unaffected. Three alternative postulates (B adjoint coupling, C co-rotating
 > matter, D U(3) target) that would make the Z₃ vortices genuine are kept
 > open. See [su3_z3_target_audit.md](su3_z3_target_audit.md).
+
+> **ERRATUM — Part 160 (T83f, CLAUDE OPUS 5.5, 2026-11-07).** Three wordings in
+> this document overstate what the Lagrangian supports:
+> 1. **"8 gluons"**: the 8 fluctuation modes are **massless spin-0 adjoint
+>    fields** (nonlinear-sigma-model scalars, T70/Part 140). They share the
+>    gluons' count and colour labels, but they are not spin-1 gauge bosons.
+> 2. **"Re Tr(Ψ†U)/N IS the Wilson loop action"**: it has the same *trace form*
+>    as Wilson's plaquette action, but it couples two **site** fields (a
+>    principal-chiral / matrix-XY coupling). It is not a product of four **link**
+>    variables around a plaquette. The symmetry of this Lagrangian is global only.
+> 3. **κ_GL = √2, "Type II, Abrikosov flux tubes form"**: a London depth needs a
+>    *charged* condensate (gauge field). The PDTP condensate is neutral, so
+>    λ_L → ∞ and κ_GL is not √2. Neutral vortex pairs attract logarithmically, not
+>    linearly. **Linear confinement and σ = 0.173 GeV² come from the lattice
+>    GAUGE model of Parts 38–41** (genuine Wilson plaquettes), a different model
+>    from §3.1. Gauging this Lagrangian is kept open as an alternative postulate
+>    (TODO_05 T85, option E). See [su3_wording_audit.md](su3_wording_audit.md).
 **Prerequisites:**
 [rip_square_emergent_phenomena.md](rip_square_emergent_phenomena.md) (Part 36 — flux tubes, string tension),
 [vortex_winding_derivation.md](vortex_winding_derivation.md) (Part 33 — vortex = particle),
@@ -64,11 +81,11 @@ and the full color structure of QCD as emergent phenomena?
 
 | Result | Status |
 |--------|--------|
-| 8 gluons from N²−1 = 8 SU(3) generators | **EXACT** |
+| 8 ~~gluons~~ spin-0 adjoint modes from N²−1 = 8 SU(3) generators | **EXACT** (count); not spin-1 (Part 160) |
 | U(1) limit: Re[Tr(Ψ†U)]/1 = cos(ψ−φ) | **EXACT** — derived below |
 | ~~Z₃ vortex energy = 1/9 of U(1) vortex per quark~~ | **WITHDRAWN** (Part 158): 2/9, and only if the target is made Z₃-invariant |
 | Y-junction at 120° from force balance | **EXACT** — Steiner point geometry |
-| κ_GL = √2 for QCD-scale condensate | **EXACT** — same as Part 34 |
+| ~~κ_GL = √2 for QCD-scale condensate~~ | **WITHDRAWN** (Part 160): neutral condensate, no London depth |
 | String tension σ ≈ 0.053 GeV² (vs 0.18 measured) | **Order-of-magnitude** (factor 3.4) |
 | m_cond inferred from σ: ~367 MeV vs Λ_QCD=200 MeV | **Order-of-magnitude** (factor 1.8) |
 
@@ -163,6 +180,12 @@ Wilson plaquette action: S_W = Re[Tr(U_plaquette)] / N
 
 **Source:** Wilson, K.G. (1974), *Physical Review D* 10, 2445. — the original paper
 on lattice gauge theory; the Wilson action is Eq. (2.10).
+
+[Corrected Part 160 (T83f): Wilson's action is a sum over *plaquettes*, i.e.
+products of four *link* variables around a lattice square, and is invariant
+under local (gauge) transformations. Re Tr(Ψ†U)/N couples two *site* fields and
+the Lagrangian's symmetry is global only. Same trace form, different object: a
+principal-chiral (matrix-XY) coupling. See [su3_wording_audit.md](su3_wording_audit.md).]
 
 This is not a coincidence. The PDTP "phase locking" coupling in the SU(3) case IS the
 Wilson loop — derived from the same physical principle (minimise phase mismatch between
@@ -306,8 +329,10 @@ K Tr[(∂_μU†)(∂^μU)] ≈ K Σₐ (∂_μ δAᵃ)(∂^μ δAᵃ)    [using
 ```
 
 So the 8 fields δAᵃ are canonically normalised, massless, and propagate at speed c.
-Each one is a spin-1 field because the flux tube it rides on is a directional (vectorial)
-object in colour space.
+~~Each one is a spin-1 field because the flux tube it rides on is a directional (vectorial)
+object in colour space.~~ [Corrected Part 160 (T83f): δAᵃ(x) carry no spacetime
+index, so they are **spin-0** fields (T70/Part 140). "Directional in colour space"
+is an internal index, not spin. Spin-1 gluons need a gauge field A^a_μ.]
 
 **The 8 gluons = the 8 linearised fluctuations of the SU(3) condensate field
 around the ordered ground state.** They are not put in; they emerge automatically
@@ -460,7 +485,10 @@ The Ginzburg-Landau parameter depends only on the ratio λ_L/ξ:
 ```
 
 **PDTP Original.** κ_GL = √2 is a **universal result** — it holds whether m_cond = m_P
-(gravitational condensate) or m_cond = Λ_QCD (QCD condensate). The value comes from the
+(gravitational condensate) or m_cond = Λ_QCD (QCD condensate). [**WITHDRAWN** Part 160
+(T83f): the premise λ_L = a₀ assumed a London penetration depth. That requires a
+charged condensate; this one is neutral, so λ_L → ∞. Part 36's Eq 5.3 for λ_L
+is also dimensionally inconsistent (its right-hand side has units kg/s).] The value comes from the
 universal relationship between the London depth and healing length in the PDTP BEC,
 not from the specific value of m_cond.
 
@@ -484,12 +512,13 @@ condensates — gravitational and QCD — from the same mechanism.
 | S6 | ξ_QCD [fm] | 0.5–1.0 | 0.70 | 0.93 | ✓ MATCH |
 | S7 | E_Z₃/E_U₁ per vortex = 1/9 | 0.111 | 0.222 | 2.000 | ✗ FAIL (Part 158; old check was circular) |
 | S8 | Y-junction angle [°] | 120 | 120 | 1.000 | ✓ EXACT |
-| S9 | κ_GL = √2 | 1.414 | 1.414 | 1.000 | ✓ EXACT |
+| S9 | κ_GL = √2 | 1.414 | ∞ | — | ✗ FAIL (Part 160; neutral condensate) |
 | S10 | m_cond from σ [MeV] | 200 | 367 | 1.84 | ~ (×1.8) |
 
 **Result: 7/10 exact, 1/10 range match, 2/10 order-of-magnitude.**
 [Corrected Part 158 (T83e): 6/10 exact, 1/10 range match, 2/10
-order-of-magnitude, 1/10 FAIL (S7).]
+order-of-magnitude, 1/10 FAIL (S7).] [Corrected Part 160 (T83f): 5/10 exact,
+1/10 range, 2/10 order-of-magnitude, 2/10 FAIL (S7, S9).]
 
 ### 10.2 Progress from Part 36
 
@@ -609,6 +638,7 @@ identified as the natural future direction.
 ### 14.1 What Part 37 Established
 
 1. **8 gluons** follow algebraically from 8 SU(3) generators (N²−1 = 8). **[EXACT]**
+   [Corrected Part 160: 8 spin-0 adjoint modes, not spin-1 gluons.]
 
 2. **U(1) limit is exact**: Re[Tr(Ψ†U)]/1 = cos(ψ−φ). The SU(3) Lagrangian
    is a genuine generalisation of the current PDTP Lagrangian. **[EXACT]**
@@ -621,8 +651,9 @@ identified as the natural future direction.
 4. **Y-junction at 120°**: force balance between three equal-tension flux tubes
    uniquely requires 120° — geometry, not assumption. **[EXACT]**
 
-5. **κ_GL = √2 for any m_cond**: the QCD condensate is also Type II; flux tubes
-   form regardless of scale. **[EXACT, PDTP Original]**
+5. ~~**κ_GL = √2 for any m_cond**: the QCD condensate is also Type II; flux tubes
+   form regardless of scale. **[EXACT, PDTP Original]**~~ **WITHDRAWN** (Part 160):
+   neutral condensate, no London depth; confinement is a lattice-gauge result.
 
 6. **SU(3) Casimir improves σ** from 4.5× off to 3.4× off. **[PDTP Original]**
 
@@ -700,10 +731,11 @@ Wiley-VCH, Ch. 4. — SU(3) colour symmetry, Gell-Mann matrices.
 Theoretical and Experimental Physics* 2022, 083C01. — σ_QCD = 0.18 GeV², Λ_QCD ≈ 200 MeV.
 
 **PDTP Originals in this document:**
-- SU(3) coupling Re[Tr(Ψ†U)]/3 as the PDTP Wilson loop action (Section 3.2)
+- SU(3) coupling Re[Tr(Ψ†U)]/3 as the PDTP Wilson loop action (Section 3.2) — reworded
+  Part 160: same trace form as Wilson's action, but a site-field coupling
 - U(1) limit: Re[Tr(Ψ†U)]/1 = cos(ψ−φ) exactly (Section 4)
 - ~~Z₃ vortex energy = 1/9 of U(1) per quark; three Z₃ = 1/3 of U(1) (Section 5.3)~~ — withdrawn, Part 158 (2/9, conditional)
-- κ_GL = √2 is universal (holds for any m_cond, including Λ_QCD) (Section 9.2)
+- ~~κ_GL = √2 is universal (holds for any m_cond, including Λ_QCD) (Section 9.2)~~ — withdrawn, Part 160
 - SU(3) Casimir factor improves σ from 4.5× off to 3.4× off (Section 7.2)
 - m_cond inferred from σ: 367 MeV, within factor 1.8 of Λ_QCD (Section 11.1)
 

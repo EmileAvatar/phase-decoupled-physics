@@ -93,7 +93,8 @@ SU(3) extension:
 The physical idea is unchanged — phase locking between matter and
 spacetime — only the phase is now a matrix rather than a number.
 
-**The coupling is the Wilson loop action.** `Re[Tr(Ψ†U)]/N` is exactly
+**The coupling has the Wilson-action trace form** [Part 160 (T83f): site fields, not
+plaquette links; the symmetry is global only, see su3_wording_audit.md]. `Re[Tr(Ψ†U)]/N` is exactly
 the fundamental action of lattice gauge theory (the Wilson plaquette
 action `S_W = Re[Tr(U_plaquette)]/N`) — not a coincidence: PDTP's
 "minimize phase mismatch between matter and condensate" principle, in
@@ -199,6 +200,11 @@ topology of the extended Lagrangian.
 > [su3_z3_target_audit.md](su3_z3_target_audit.md).
 
 ### 1.5 The 8 Gluons from Linearization
+
+> **Correction — Part 160 (T83f):** the 8 fields below are **spin-0** (no spacetime
+> index; nonlinear-sigma-model scalars, T70/Part 140). They match the gluons'
+> count and colour labels, not their spin. Read "gluons" below as "gluon-like
+> adjoint modes". Spin-1 gluons need a gauge field (TODO_05 T85, option E).
 
 In the ordered ground state, `U=I` (the identity matrix) everywhere.
 Small fluctuations are parameterized by 8 small real fields `δAᵃ(x)`:
@@ -310,7 +316,7 @@ required for integer winding → equal tensions → 120° junction.
 | Extended Lagrangian, matrix field U(x) ∈ SU(3) | [PDTP Original] | §1.2 |
 | U(1) limit recovery, exact | [DERIVED] | 150.1 |
 | ~~Z₃ vortex energy = 1/9 of U(1) per quark~~ | WITHDRAWN (Part 158): no protected Z₃ vortex in this Lagrangian; 2/9 if the target is made Z₃-invariant | 150.2–150.3 → 158.7 |
-| 8 gluons from 8 Gell-Mann generators | [DERIVED] | 150.4–150.5 |
+| 8 adjoint modes from 8 Gell-Mann generators (spin-0, Part 160 (T83f)) | [DERIVED] | 150.4–150.5 |
 | String tension via Casimir factor, 3.4× off measured | [PDTP Original] | 150.6–150.8 |
 | m_cond(QCD) = 367 MeV, 1.8× off Λ_QCD | [PDTP Original] | 150.9 |
 | Y-junction 120°, unique force-balance equilibrium | [DERIVED] | 150.10 |

@@ -76,7 +76,8 @@ assumed, derived from symmetry. *(Caveat, Part 158 / T83e: the Z₃ vortices tur
 out NOT to be supported by the Lagrangian as written. Its coupling breaks the Z₃
 center, so the target space is SU(3), which has no protected vortices. Accepting
 "what the math gives you" still requires checking that the math gives it. See
-`research/su3_z3_target_audit.md`.)*
+`research/su3_z3_target_audit.md`. Likewise the "8 gluons" turned out to be 8
+spin-0 modes, not spin-1 gluons (Part 160 / T83f, `research/su3_wording_audit.md`).)*
 
 ---
 

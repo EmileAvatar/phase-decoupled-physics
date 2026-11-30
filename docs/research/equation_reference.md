@@ -35,7 +35,7 @@ L = K Tr[(d_mu U^dag)(d^mu U)] + Sum_i K_i Tr[(d_mu Psi_i^dag)(d^mu Psi_i)] + Su
 ```
 - U(x) in SU(3) -- spacetime condensate; Psi_i(x) in SU(3) -- matter fields
 - U(1) limit: Re[Tr(Psi^dag U)]/1 = cos(psi-phi) [EXACT recovery]
-- Wilson loop action (Wilson 1974)
+- Wilson loop action (Wilson 1974) [Part 160 (T83f): same trace form only; site-field coupling, global symmetry]
 - **Source:** Part 37, `su3_condensate_extension.md`
 
 ---
@@ -135,11 +135,14 @@ xi = a_0 / sqrt(2) = l_P / sqrt(2) ~ 1.143e-35 m
 - Vortex core size; replaces r=0 singularity in BH
 - **Source:** Parts 33-34, Part 45
 
-### 3c. GL Parameter [PDTP Original, DERIVED]
+### 3c. GL Parameter [WITHDRAWN, Part 160 (T83f)]
 ```
 kappa_GL = sqrt(2)
 ```
 - Type II superconductor -> Abrikosov flux tubes form
+- **WITHDRAWN Part 160 (T83f):** a London depth needs a charged condensate; PDTP's is
+  neutral (lambda_L -> infinity), and Part 36 Eq 5.3 has units kg/s, not m^2.
+  Linear confinement is a lattice-gauge (Parts 38-41) result.
 - Universal for any m_cond
 - **Source:** Part 36
 
@@ -1009,7 +1012,7 @@ SU(3):      nabla^2 Phi = 4 pi G rho + O(chi^2) corrections [Poisson + SU(3)]
 | Symmetry | U(1) shift | U(1) x U(1) | SU(3) gauge |
 | DOF | 1 scalar | 2 scalars (phi_+, phi_-) | 8 (N^2 - 1) |
 | Gravity | +cos phase-lock | phi_+ sector | Tr coupling |
-| Novel mode | breathing (massive) | phi_- reversed Higgs | 8 gluons, Z_3 quarks |
+| Novel mode | breathing (massive) | phi_- reversed Higgs | 8 spin-0 adjoint modes (Part 160 (T83f)), Z_3 quarks (conditional) |
 | Newton limit | Poisson | biharmonic | Poisson + corrections |
 | GW modes | 2 TT + 1 breathing | same + phi_- mode | 2 TT (Fierz-Pauli) |
 | Status | 76 parts tested | 16/16 PASS (Part 63) | Einstein recovery (Part 75b) |
@@ -1599,6 +1602,25 @@ external, no-go-compatible). C4 update in `docs/research/hierarchy_problem_refra
 | 133-O1 | Goldstone is NOT the graviton (spin-0 vs spin-2, Goldstone theorem representation content) | [NEGATIVE, established physics applied] | representation-theoretic, not dynamical -- cites Weinberg 1996 Sec 19.2 |
 | 133-O2 | Goldstone is NOT Part 61's phi_- (different field content: 4 fields across 3 layers+matter vs 2 fields within C1) | [NEGATIVE, PDTP Original] | same underlying MECHANISM (cos-difference Lagrangians always have a center-of-mass zero mode) recurs at two different levels of the theory, but are different physical d.o.f. |
 | 133-O3 | Higgs mechanism not applicable to L_4 as written (no gauge field; symmetry is global not local) | [N/A, established physics applied] | would require a distinct future gauging extension |
+
+---
+
+### Part 160 additions (T83f: SU(3) wording + kappa_GL audit -- CLAUDE OPUS 5.5):
+
+**Source:** Part 160 (2026-11-07), `simulations/solver/t83f_su3_wording.py`,
+`docs/research/su3_wording_audit.md`.
+
+| Eq # | Equation / result | Tag | Notes |
+|------|-------------------|-----|-------|
+| 160.2 | K Tr[(dU^dag)(dU)] = (K/2) sum_a (d theta^a)^2 + ... | [DERIVED, VERIFIED] | 8 modes are spin-0 (no spacetime index), not gluons |
+| 160.3 | local phase changes the kinetic term (alpha'^2 + 2 alpha' u') | [DERIVED, VERIFIED] | global symmetry only; Wilson plaquette is gauge-invariant (lattice) |
+| 160.4 | Part 36 Eq 5.3 RHS units = kg/s, not m^2 | [NEGATIVE] | lambda_L = a0 was an assertion |
+| 160.5 | lambda_L^2 = m/(mu0 n q^2) -> infinity (q = 0) => kappa_GL not sqrt(2) | [NEGATIVE] | Part 36/37 kappa_GL = sqrt(2), Type II WITHDRAWN |
+| 160.6 | neutral vortex pair E = 4 pi K ln(d/xi), F -> 0 | [DERIVED] | no linear confinement in the site model; sigma is a lattice-gauge result |
+| 160.7 | ALT E: D_mu U = d_mu U - i g_s A_mu U + Yang-Mills term | [SPECULATIVE, OPEN] | gauge the SU(3); TODO_05 T85 |
+
+**Conclusion (Part 160):** 6/10 Sudoku (4 contradictions = withdrawn claims). Circular
+kappa_GL checks replaced in 4 scripts. Closes TODO_04 T83 sub-task 83f.
 
 ---
 
@@ -2411,6 +2433,11 @@ GR prediction: no such angle exists. Absent in any single-mode GW theory.
 ---
 
 ## Changelog
+- 2026-11-07: Added Part 160 (T83f, CLAUDE OPUS 5.5: "8 gluons" -> 8 spin-0
+  adjoint modes; "Wilson loop action" -> Wilson trace form, site coupling, global
+  symmetry; kappa_GL = sqrt(2) / Type II WITHDRAWN (neutral condensate; Part 36 Eq 5.3
+  dimensionally inconsistent); confinement = lattice gauge result; ALT E gauge SU(3)).
+  See `docs/research/su3_wording_audit.md`.
 - 2026-11-07: Added Part 159 (TODO_05 T84, CLAUDE OPUS 5.5: primordial magnetic
   fields from PDTP: NO-GO; only axion-type phi E.B is shift-symmetric; N = theta_CB =
   alpha Delta_phi/(4 pi); KZ gives 0.004). See `docs/research/pmf_pdtp_scoping.md`.

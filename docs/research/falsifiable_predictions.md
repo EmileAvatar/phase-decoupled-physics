@@ -843,8 +843,13 @@ Compatible.
 
 ### What PDTP predicts
 
-The SU(3) extension of the PDTP Lagrangian (Part 37-38) with the Wilson
-action coupling Re[Tr(Ψ†U)]/3 predicts the QCD string tension:
+PDTP's lattice gauge model (Parts 38–41: standard Wilson plaquette action with
+coupling K_NAT = 1/(4π)) predicts the QCD string tension:
+
+*(Reworded 2026-11-30 with user approval, Part 160 / T83f: this is a lattice
+gauge theory, distinct from the Part 37 site-field Lagrangian, whose coupling
+Re[Tr(Ψ†U)]/3 only shares the Wilson action's trace form. Numbers and test
+unchanged.)*
 
 ```
 [DERIVED] Strong-coupling formula (Part 38):

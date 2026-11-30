@@ -131,7 +131,7 @@ audit untangling.
 |--------|-------|------|----------|-----------|-----------|
 | **n** | `n` | Winding number | dimensionless (integer) | = m_cond/m_particle [DERIVED, Part 33] | How many times a particle's phase winds around as you orbit it. Electron: n ≈ 2.4×10²². Planck-mass particle: n=1. Sets which vortex type a particle is. Dark matter: n=1 (Part 116). |
 | **n_PDTP** | `n_\text{PDTP}` | PDTP refractive index | dimensionless | = 1/α = 1/cos(Δ) [DERIVED, Part 98] | How much the condensate slows phase waves near a mass. Analogous to optical refractive index. Diverges at the horizon (n→∞ = total internal reflection). |
-| **κ_GL** | `\kappa_\text{GL}` | Ginzburg-Landau parameter | dimensionless | = √2 [DERIVED, Part 36] | Ratio of penetration depth to healing length. κ_GL = √2 means Type II behaviour — the condensate naturally forms Abrikosov flux tubes (like a Type II superconductor), giving quark confinement. |
+| **κ_GL** | `\kappa_\text{GL}` | Ginzburg-Landau parameter | dimensionless | = λ_L/ξ. Part 36 claimed √2 — **WITHDRAWN** (Part 160 / T83f) | Ratio of London penetration depth to healing length; > 1/√2 means Type II (flux tubes). Defined only for a *charged* condensate. PDTP's condensate is neutral, so λ_L → ∞ and no Type I/II classification applies (Part 36's Eq 5.3 was also dimensionally inconsistent). |
 | **c_s** | `c_s` | Speed of sound in condensate | m/s | = c (exact) [DERIVED, Part 34] | Speed of disturbances in the spacetime condensate. Exactly the speed of light — not a coincidence; it follows from the self-consistency condition. |
 | **ρ_cond** | `\rho_\text{cond}` | Condensate density | kg/m³ | ~ m_cond/a₀³ | Mass per unit volume of the spacetime medium. |
 | **α_G** | `\alpha_G` | Gravitational fine-structure | dimensionless | = (m/m_P)² | Gravitational equivalent of α_EM. Extremely tiny because m << m_P — that ratio IS the hierarchy problem. |
@@ -170,7 +170,7 @@ audit untangling.
 | **∇²** | `\nabla^2` | Laplacian | Spatial second derivative (divergence of gradient). Appears in Poisson's equation. |
 | **∇⁴** | `\nabla^4` | Biharmonic | Two Laplacians applied in series. Appears in the two-phase biharmonic equation ∇⁴φ₊ − g²φ₊ = −g²ψ (corrected Part 155; was stated as ∇⁴Φ + 4g²Φ). |
 | **T_μν** | `T_{\mu\nu}` | Stress-energy tensor | Encodes energy, momentum, and pressure at each spacetime point. The source term in Einstein's equations. |
-| **Re[Tr(Ψ†U)]/N** | — | Wilson loop coupling | The SU(3) generalisation of cos(ψ−φ). Reduces exactly to cos(ψ−φ) in the U(1) limit (N=1). Connects PDTP to Wilson's lattice gauge theory (1974). **Not Z₃-invariant** (changes under U → ωU), so the Part 37 field space is SU(3), not SU(3)/Z₃ (Part 158). |
+| **Re[Tr(Ψ†U)]/N** | — | SU(3) locking coupling (Wilson-action trace form) | The SU(3) generalisation of cos(ψ−φ). Reduces exactly to cos(ψ−φ) in the U(1) limit (N=1). Same trace form as Wilson's plaquette action, but couples two *site* fields (principal-chiral / matrix-XY coupling, global symmetry), not four *link* variables (Part 160). **Not Z₃-invariant** (changes under U → ωU), so the Part 37 field space is SU(3), not SU(3)/Z₃ (Part 158). |
 | **ω** (bare, SU(3) context) | `\omega` | Z₃ center element | e^{2πi/3}, dimensionless; ω·1 is the non-trivial center of SU(3) (ω³ = 1). **Not** ω_gap (a frequency, s⁻¹) and not a mode frequency; used only in SU(3)/Z₃ statements (Parts 37, 105, 158). |
 | **g_φγ** | `g_{\phi\gamma}` | Phase–photon (axion-type) coupling | GeV⁻¹; = αC/(2πf_φ) ≈ 2.4×10⁻²² GeV⁻¹ [Part 159, hypothetical, NOT adopted]. Strength of a possible φ·E·B term. Not part of PDTP; scoped in T84. Not the bare locking coupling g. |
 | **f_φ** | `f_\phi` | Phase decay constant | GeV; = √(2K₀)·m_P ≈ 4.87×10¹⁸ GeV [Part 159]. Converts the dimensionless phase φ to a canonical field a = f_φφ. Drops out of every Part 159 result. |
@@ -195,7 +195,7 @@ audit untangling.
 | **Planck vortex relic** | The Part 116 dark matter candidate. A winding n=1 vortex in the condensate with mass m_cond = m_P. Formed at the cosmological phase transition. KZ abundance is 50 OoM too low — needs post-inflation production channel. |
 | **Sudoku consistency check** | The project's internal validation method: substitute a new result into 10+ known equations and score ratios. Within 1% = PASS. A wrong input cascades like a wrong digit in Sudoku, revealing WHERE the assumption breaks. Not a failure — contradictions are the finding. Reference: `simulations/sudoku_consistency_check.py`. |
 | **BEC (Bose-Einstein Condensate)** | What the spacetime medium IS in PDTP — a macroscopic quantum condensate of m_cond-mass particles, analogous to a superfluid at cosmological scale. All condensate physics (healing length, speed of sound, vortices, flux tubes) applies. |
-| **Abrikosov flux tubes** | Magnetic flux tubes in a Type II superconductor. PDTP condensate has κ_GL = √2 (exactly Type II), so it naturally forms these — which become quark confinement flux tubes in the SU(3) extension. |
+| **Abrikosov flux tubes** | Magnetic flux tubes in a Type II superconductor (needs a charged condensate + gauge field). Part 36 claimed PDTP's condensate forms them — **WITHDRAWN** (Part 160): it is neutral. Confining flux tubes in PDTP come from the lattice gauge model (Parts 38–41). |
 | **No-go theorem (Part 115)** | Algebraic proof that m_cond cannot be derived from inside PDTP. Every internally constructible observable scales as a pure power of m_cond — changing m_cond just rescales everything uniformly. The answer MUST come from outside (measurement or external theory). |
 | **Dvali-Gomez criticality** | The condition α_gr = 1: each condensate quantum is marginally its own black hole (Schwarzschild radius ≈ Compton wavelength). This is WHY all Part 77/78 bounds on m_cond kept saturating — they all encode the same condition. Consolation prize from Part 115. |
 | **JPD testbed** | Josephson Phase-Drive experiment concept. A Nb superconducting ring + Josephson junction array tuned near ω_gap harmonics. Designed to give a ~6 ppm signal if PDTP is correct — provides an indirect window on ω_gap without needing Planck-frequency hardware. |
@@ -209,11 +209,11 @@ audit untangling.
 |-------------|-----------|---------|
 | PDTP | Phase-Decoupled Transport Physics | This project. |
 | U(1) | Unitary group of dimension 1 | Single phase angle φ ∈ ℝ. The original PDTP Lagrangian. |
-| SU(3) | Special Unitary group of dimension 3 | 3×3 matrix extension. Produces 8 spin-0 modes (T70) and, *conditionally*, Z₃ vortices (quarks): the Part 37 Lagrangian has target SU(3) (π₁ = 0), so the Z₃ vortices need a Z₃-invariant target ([Part 158](research/su3_z3_target_audit.md)). Part 37+. |
+| SU(3) | Special Unitary group of dimension 3 | 3×3 matrix extension. Produces 8 spin-0 adjoint modes (gluon-like count, not spin-1; T70/Part 160) and, *conditionally*, Z₃ vortices (quarks): the Part 37 Lagrangian has target SU(3) (π₁ = 0), so they need a Z₃-invariant target ([Part 158](research/su3_z3_target_audit.md)). Part 37+. |
 | BEC | Bose-Einstein Condensate | The spacetime medium in PDTP. |
 | EDE | Early Dark Energy | Transient dark energy before recombination. Derived from λ₄ in Part 117. |
 | EOS | Equation of State | Relation w = p/ρ between pressure and density. Determines dark energy behaviour. |
-| GL | Ginzburg-Landau | Framework for describing superconductors / condensates. κ_GL = √2 in PDTP. |
+| GL | Ginzburg-Landau | Framework for describing superconductors / condensates. (Part 36's κ_GL = √2 for PDTP withdrawn, Part 160.) |
 | GR | General Relativity | Standard gravity theory. PDTP must reproduce all GR predictions and then deviate testably. |
 | KZ | Kibble-Zurek | Mechanism for vortex/defect formation at phase transitions. Used in Part 116. |
 | PPN | Parameterized Post-Newtonian | Framework for testing gravity theories. PDTP must give γ=1, β=1 (Part 112). |

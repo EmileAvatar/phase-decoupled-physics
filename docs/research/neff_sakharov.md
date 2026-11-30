@@ -298,7 +298,7 @@ N_eff in the range and find which values produce G_ind/G ≈ 1. This is the
 |-------|---------|-------------------|
 | **6π = 18.850** | **1.0000** | **Exact target — 3 full phase windings (3 × 2π)** |
 | **8 + (4/3)×8 = 18.667** | **1.0098** | **Gluons + Casimir-enhanced gluons (1% off!)** |
-| 8×(1+√2) = 19.314 | 0.976 | Gluons scaled by κ_GL factor (2.4% off) |
+| 8×(1+√2) = 19.314 | 0.976 | Gluons scaled by κ_GL factor (2.4% off) — κ_GL withdrawn, Part 160 (T83f) |
 | 10 + 3π = 19.425 | 0.970 | Two-phase + 3 spatial winding modes |
 
 **Key observation:** The two best candidates are both **irrational**:
@@ -358,7 +358,7 @@ at the femtometer scale. In PDTP terms:
 
 - Quarks are **vortices** in the condensate (Part 33) — topological defects that
   deform the phase field
-- Gluon flux tubes are **Abrikosov vortex lines** (Part 36) — linear defects that
+- [Part 160 (T83f): withdrawn for the neutral condensate] Gluon flux tubes are **Abrikosov vortex lines** (Part 36) — linear defects that
   create string-like curvature along their length
 - The Y-junction (baryon) is a **curvature singularity** in the condensate topology
 

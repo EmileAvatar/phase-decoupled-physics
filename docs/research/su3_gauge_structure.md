@@ -38,6 +38,8 @@ U(x) in SU(3)  (3x3 unitary matrix, det=1)
 
 The ground state is U(x) = I everywhere (ordered phase, all site fields aligned).
 **Source:** Wilson (1974), Phys.Rev.D 10, 2445 — the coupling term is Wilson's action.
+[Part 160 (T83f): same trace form; Wilson's action is a link plaquette (gauge), this is a
+site coupling (global). See [su3_wording_audit.md](su3_wording_audit.md).]
 
 ### Parameterisation
 
@@ -102,6 +104,7 @@ limit a → 0, the 8 gradient modes of the link field become the 8 gluon fields:
 - Each mode is massless with speed c (Lorentz-invariant kinetic term)
 - Link field carries Lorentz index mu → spin-1 in continuum limit
 - **Answer: YES — 8 gluons emerge as normal modes of the SU(3) condensate**
+  [Part 160 (T83f): 8 spin-0 modes for the site field; spin-1 only for lattice LINK fields]
 
 ---
 
@@ -218,7 +221,7 @@ See `simulations/solver/su3_gauge_structure.py` for numerical verification.
 | S3 | Casimir C₂(fund) = 4/3, C₂(adj) = 3 | PASS (exact) |
 | S4 | Normal mode speed = c (from Lorentz-inv. kinetic term) | PASS (exact) |
 | S5 | 8 modes massless (no mass term in L_small) | PASS (exact) |
-| S6 | κ_GL = √2 → Type II → flux tubes (from Part 34) | PASS (numerical) |
+| S6 | κ_GL = √2 → Type II → flux tubes (from Part 34) | **FAIL** (Part 160 (T83f): neutral condensate; check was circular) |
 | S7 | String tension ratio σ_SU3/σ_U1 = C₂(fund) = 4/3 | PASS (exact) |
 | S8 | Y-junction at 120°: |ê₁+ê₂+ê₃| = 0 | PASS (exact) |
 | S9 | β(K) > 0 → IR free (NEGATIVE: NOT asymptotically free) | CONFIRMED NEGATIVE |
@@ -233,7 +236,7 @@ Negative result on S9 is a FINDING — distinguishes PDTP condensate coupling fr
 
 ## Conclusion
 
-**Sub-question A (8 gluons as normal modes):** YES — resolved.
+**Sub-question A (8 gluons as normal modes):** YES — resolved. [Part 160 (T83f): as spin-0 modes.]
 - SU(3) condensate has 8 normal modes from the N²-1 = 8 generators
 - Each mode is massless with dispersion ω = c|k|
 - Link field carries Lorentz index → spin-1 gluons in continuum limit

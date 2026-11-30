@@ -277,6 +277,16 @@ The London depth for the PDTP condensate:
 
 Simplifying in natural units (ħ = c = 1): λ_L = 1/m_cond.
 
+> **ERRATUM — Part 160 (T83f, CLAUDE OPUS 5.5, 2026-11-07).** (1) Eq 5.3 is
+> dimensionally inconsistent: m_cond²c/K with K = ℏ/(4πc) has units **kg/s**, not
+> m², so the step to "λ_L = 1/m_cond" is an assertion, not a derivation. (2) More
+> fundamentally, a London penetration depth exists only for a condensate that
+> carries gauge charge: λ_L² = m/(μ₀nq²) → ∞ as q → 0. PDTP's condensate is
+> neutral (no gauge field in the Lagrangian; T84/Part 159 showed charging it gives
+> the photon a ~10²⁷ eV mass). So the condensate does not screen phase gradients
+> into tubes, and vortex pairs keep the **logarithmic** interaction of §6.1, not a
+> linear one. See [su3_wording_audit.md](su3_wording_audit.md).
+
 This is the same as the lattice spacing a₀ = ħ/(m_cond c) = 1/m_cond (natural units).
 
 So: **the London depth equals the condensate lattice spacing**. The flux tube width
@@ -312,7 +322,9 @@ Theories", *Physics Reports* 23.
 **Source:** Ginzburg-Landau parameter definition — Ginzburg, V.L. & Landau, L.D. (1950);
 Type I: κ_GL < 1/√2; Type II: κ_GL > 1/√2.
 
-For PDTP: κ_GL = √2 ≈ 1.41 > 1/√2 ≈ 0.71 → **Type II**.
+For PDTP: κ_GL = √2 ≈ 1.41 > 1/√2 ≈ 0.71 → **Type II**. [**WITHDRAWN** Part 160
+(T83f): λ_L is not defined for the neutral PDTP condensate (λ_L → ∞), so κ_GL is
+not √2 and the Type I/II classification does not apply.]
 
 Type II superconductors are exactly the ones that form Abrikosov flux tubes!
 
@@ -633,11 +645,14 @@ The factor-of-4.5 tension mismatch is expected without the full SU(3) calculatio
 
 ### 12.1 What This Part Established
 
-1. **Flux tube formation is natural**: PDTP condensate is Type II (κ_GL = √2) →
-   Abrikosov-like flux tubes form automatically between vortex pairs. **[PDTP Original]**
+1. ~~**Flux tube formation is natural**: PDTP condensate is Type II (κ_GL = √2) →
+   Abrikosov-like flux tubes form automatically between vortex pairs. **[PDTP Original]**~~
+   **WITHDRAWN** Part 160: neutral condensate, no London depth.
 
 2. **Confinement follows**: the flux tube gives linear potential E = σL.
    The force σ is constant — quarks cannot be separated. **[PDTP Original]**
+   [Corrected Part 160: holds in the lattice GAUGE model (Parts 38–41), not in the
+   neutral condensate, where vortex pairs interact logarithmically.]
 
 3. **σ ~ m_cond²**: string tension scales as the square of the condensate quasiparticle
    mass. Gives QCD-scale results for m_cond = Λ_QCD. **[PDTP Original]**
@@ -716,7 +731,7 @@ Transitions in Two-Dimensional Systems", *Journal of Physics C* 6, 1181.
 Theoretical and Experimental Physics* 2022, 083C01. (QCD string tension σ ≈ 0.18 GeV²)
 
 **PDTP Originals in this document:**
-- PDTP condensate κ_GL = √2 → Type II → Abrikosov flux tubes form naturally (Section 6.2)
+- ~~PDTP condensate κ_GL = √2 → Type II → Abrikosov flux tubes form naturally (Section 6.2)~~ — withdrawn, Part 160
 - String tension σ_PDTP = ħ/(8πc) for m_cond = m_P (Section 10.2)
 - σ ~ m_cond² predicts QCD string tension within factor 4.5 for m_cond = Λ_QCD (Section 10.4)
 - Baryon Y-junction from three Z₃ vortices at 120° — topological stability argument (Section 7.2)

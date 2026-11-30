@@ -516,7 +516,7 @@ def _step4_decompose(rw, N_two_phase):
     ni_candidates = [
         (6*PI,            "6*pi = 3 x (2*pi) [3 full phase windings]"),
         (8 + 8*4.0/3.0,   "8 + (4/3)*8 = 18.67 [Casimir enhancement, 1% off]"),
-        (8*(1+np.sqrt(2)), "8*(1+sqrt(2)) = 19.31 [kappa_GL factor, 2.4% off]"),
+        (8*(1+np.sqrt(2)), "8*(1+sqrt(2)) = 19.31 [kappa_GL factor (withdrawn T83f), 2.4% off]"),
     ]
     for val, desc in ni_candidates:
         ratio_ni = 6*PI / val

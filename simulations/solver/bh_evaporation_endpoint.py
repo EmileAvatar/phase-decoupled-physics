@@ -239,7 +239,7 @@ def print_step4_sc_analogy():
     section("STEP 4: Type II SC Analogy -- Abrikosov Dissolution")
 
     print("""
-  In a Type II superconductor (kappa_GL = sqrt(2) -- exactly PDTP):
+  In a Type II superconductor (ANALOGY ONLY -- PDTP's kappa_GL = sqrt(2) withdrawn, T83f):
     At B = B_c1: first vortex enters (lower critical field)
     At B = B_c2: vortex cores of radius xi fill all space; condensate destroyed
     Condition at B_c2: inter-vortex spacing d = xi (cores touch)

@@ -3,7 +3,7 @@
 **Status:** Computed — POSITIVE result (singularity replaced by finite vortex core)
 **Prerequisite reading:** Part 33 (vortex winding, n = m_cond/m),
 Part 34 (condensate self-consistency, ξ = a₀/√2, c_s = c),
-Part 36 (Abrikosov flux tubes, Type II condensate)
+Part 36 (Abrikosov flux tubes, Type II condensate — withdrawn Part 160 (T83f))
 
 ---
 
@@ -236,6 +236,7 @@ homotopy theory; winding number conservation.
 
 ## Analogy: Abrikosov Vortex in Type II Superconductor
 
+[Part 160 (T83f): the Type II classification is withdrawn (neutral condensate); this section is an analogy.]
 The PDTP condensate is Type II (κ_GL = √2, from Part 36). In Type II
 superconductors, magnetic flux enters as Abrikosov vortices:
 

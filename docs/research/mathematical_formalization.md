@@ -206,6 +206,10 @@ center structure.
 
 ### 1.8 The Wilson Loop Action
 
+> **Part 160 (T83f):** the PDTP coupling has the *trace form* of Wilson's action but
+> couples site fields (global symmetry); Wilson's action is a plaquette of link
+> variables (gauge symmetry). See [su3_wording_audit.md](su3_wording_audit.md).
+
 In lattice gauge theory, the fundamental gauge-invariant action built
 from a matrix-valued field U is the **Wilson plaquette action**:
 

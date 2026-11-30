@@ -28,7 +28,7 @@ Prerequisites:
   Part 33: vortex_winding.py -- n = m_cond/m; core condition v_s(r_core) = c
   Part 89: condensate layer optics -- U(1)-only vortex as DM candidate
   Part 96 D3: m_DM = m_P/n spectrum (Eq 96.9)
-  Parts 36/37: kappa_GL = sqrt(2) -> Type II condensate
+  Parts 36/37: kappa_GL = sqrt(2) -> Type II condensate [withdrawn, T83f/Part 160]
 
 Sources:
   Pethick & Smith (2002), "BEC in Dilute Gases", CUP, ch. 9 (vortex energy

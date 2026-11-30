@@ -60,7 +60,7 @@ L = K Tr[(d_mu U^dag)(d^mu U)] + Sum_i K_i Tr[(d_mu Psi_i^dag)(d^mu Psi_i)]
 ```
 
 - U(x) in SU(3) = spacetime condensate (3x3 unitary matrix)
-- Re[Tr(Psi^dag U)]/N is the Wilson loop action (Wilson 1974)
+- Re[Tr(Psi^dag U)]/N has the Wilson-action trace form (Wilson 1974) [Part 160 (T83f): site-field coupling, not plaquette links]
 - U(1) limit: Re[Tr(Psi^dag U)]/1 = cos(psi - phi) (recovers single-phase exactly)
 
 ---
@@ -88,12 +88,12 @@ numerically. Each is tagged [DERIVED] and [VERIFIED].
 |--------|--------|----------|
 | Koide formula Q = 2/3 from Z_3 phase geometry | EXACT | koide_derivation.md |
 | delta = sqrt(2) from equal partition | DERIVED | koide_z3.py (Part 53) |
-| 8 gluons from N^2-1 = 8 SU(3) generators | EXACT | su3_condensate.py |
+| 8 adjoint modes from N^2-1 = 8 SU(3) generators (spin-0, not gluons; Part 160 (T83f)) | EXACT (count) | su3_condensate.py |
 | Z_3 fractional vortices = quarks | DERIVED | su3_condensate_extension.md |
 | Vortex winding number n = m_cond/m | DERIVED | vortex_winding.py (Part 33) |
 | G = hbar*c/m_cond^2 (G-free given m_cond) | DERIVED | vortex_winding.py |
 | c_s = c exactly (speed of sound = speed of light) | EXACT | condensate_selfconsist.py (Part 34) |
-| kappa_GL = sqrt(2) (Type II superconductor) | DERIVED | Part 36 |
+| ~~kappa_GL = sqrt(2) (Type II superconductor)~~ | WITHDRAWN (Part 160 (T83f): neutral condensate) | Part 36 |
 | Chirality = Z_2 vortex winding direction | DERIVED | chirality_parity.py (Part 50) |
 | Maximal parity violation A=-1 automatic | DERIVED | Part 50 |
 | 3 generations = 3 radial vortex modes (n_r=0,1,2) | DERIVED | three_generations.py (Part 51) |
@@ -268,7 +268,7 @@ These are the most important conceptual results from 76 parts of work:
 3. **c_s = c exactly** (Part 34): The speed of sound in the PDTP condensate equals
    the speed of light, for any m_cond. This is not an approximation.
 
-4. **Type II superconductor** (Part 36): kappa_GL = sqrt(2), which means Abrikosov
+4. [WITHDRAWN, Part 160 (T83f): the condensate is neutral, so no London depth] **Type II superconductor** (Part 36): kappa_GL = sqrt(2), which means Abrikosov
    flux tubes form naturally. This gives confinement (linear potential between quarks).
 
 5. **Force structure from topology** (Parts 55-58): Gravity couples to continuous

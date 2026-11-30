@@ -383,7 +383,7 @@ levels of detail.
 | **Light deflection** | 0.875" (half GR) | -- | 1.75" (matches GR) |
 | **PPN gamma** | 0 (ruled out) | -- | 1 (correct) |
 | **Gravitational waves** | scalar (breathing) | -- | tensor (h_+, h_x) |
-| **Strong force (QCD)** | -- | -- | 8 gluons, confinement |
+| **Strong force (QCD)** | -- | -- | 8 spin-0 adjoint modes (Part 160 (T83f)); confinement in the lattice gauge model |
 | **Weak force** | -- | W+, W-, Z (3 bosons) | -- |
 | **Particle types** | -- | Z_2 vortices (fermions) | Z_3 vortices (quarks) — conditional, [Part 158](../research/su3_z3_target_audit.md) |
 | **Generations** | -- | -- | 3 (from |Z_3| = 3) |
@@ -420,7 +420,7 @@ L_full = K Tr[(d_mu U^dag)(d^mu U)]
 
 - U(x) in SU(3): the spacetime condensate field (8 DOF)
 - Psi_i(x) in SU(3): matter fields (8 DOF each)
-- The coupling Re[Tr(Psi^dag U)]/3 is the Wilson loop action
+- The coupling Re[Tr(Psi^dag U)]/3 has the Wilson-action trace form (site fields, not plaquette links; Part 160 (T83f))
 
 When U and Psi are restricted to U(1), this reduces to the familiar:
 

@@ -171,6 +171,7 @@ coupling analytical formula is the rigorous result.
 | S10 (updated): m_cond from σ | m_cond = exp(-σ/K²) ← SC formula | **MATCH** |
 | All Part 37 checks S1-S4, S6-S9 | Unchanged | PASS (see Part 37) |
 
+[Part 160 (T83f): S9 (κ_GL) is withdrawn outright for the neutral condensate.]
 **Summary:** 9/10 checks pass exactly or within 10%. Only S9 (κ_GL universality)
 is order-of-magnitude at the QCD scale.
 

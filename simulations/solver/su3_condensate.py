@@ -9,7 +9,8 @@ TASK (from TODO.md Part 37):
   tension -- all emergent from the phase-locking Lagrangian.
 
 CONTEXT (from Part 36):
-  - PDTP condensate kappa_GL = sqrt(2) --> Type II --> Abrikosov flux tubes
+  - [T83f/Part 160: WITHDRAWN] Part 36 claimed kappa_GL = sqrt(2) --> Type II --> Abrikosov
+    flux tubes; the PDTP condensate is neutral (no gauge field), so lambda_L is infinite
   - String tension sigma ~ m_cond^2  (dimensional estimate, Part 36)
   - U(1) estimate: sigma ~ 0.04 GeV^2  (factor 4.5 from measured 0.18 GeV^2)
   - KEY GAP: U(1) phi gives integer vortices only; Z3 vortices need SU(3)
@@ -21,16 +22,18 @@ Current (U(1)):
     phi in R  (single phase angle)
 
 Extended (SU(3)):
-    L = K Tr[(d_mu U†)(d^mu U)] + sum_i g_i Re[Tr(Psi_i† U)] / 3
+    L = K Tr[(d_mu U^dag)(d^mu U)] + sum_i g_i Re[Tr(Psi_i^dag U)] / 3
     U(x) in SU(3)  (3x3 unitary, det=1)
     Psi_i(x) in SU(3)  (matter field, also matrix-valued)
 
-The coupling Re[Tr(Psi† U)] / N is the Wilson loop used in lattice QCD.
+The coupling Re[Tr(Psi^dag U)] / N has the same trace form as Wilson's plaquette
+action, but couples two SITE fields (principal-chiral / matrix-XY coupling), not
+four LINK variables around a plaquette (T83f, Part 160).
 
 SUDOKU CHECKS (10 tests):
   S1:  SU(3) Casimir values -- C2_fund = 4/3, C2_adj = 3 (exact, textbook)
   S2:  Generator count -- N^2 - 1 = 8 gluons (exact match to QCD)
-  S3:  U(1) limit -- Re[Tr(Psi† U)] / 1 = cos(psi - phi) numerically
+  S3:  U(1) limit -- Re[Tr(Psi^dag U)] / 1 = cos(psi - phi) numerically
   S4:  String tension (U(1)) -- sigma = hbar/(8*pi*c)  [reproduce Part 36]
   S5:  String tension (SU(3)) -- sigma_SU3 = C2_fund * sigma_U1_est --> compare to 0.18 GeV^2
   S6:  Flux tube width -- xi = a0/sqrt(2) for Lambda_QCD condensate --> fm range?
@@ -38,7 +41,8 @@ SUDOKU CHECKS (10 tests):
        minimal SU(3) generator gives Tr(X^2)/3 = 2/9, and Z3 vortices need
        a Z3-invariant target (see t83e_z3_target.py)
   S8:  Junction angle -- three equal-tension strings at Y-junction --> 120 degrees
-  S9:  kappa_GL -- lambda_L / xi = a0 / (a0/sqrt(2)) = sqrt(2)  (same as Part 34)
+  S9:  kappa_GL -- Part 36 premise lambda_L = a0 gives sqrt(2); T83f (Part 160): the
+       condensate is neutral, so lambda_L -> infinity and kappa_GL is not sqrt(2) (FAIL)
   S10: m_cond from sigma -- invert sigma ~ m_cond^2; compare to Lambda_QCD
 
 FINDING:
@@ -83,8 +87,10 @@ LAMBDA_QCD_GEV = 0.200                                 # GeV
 LAMBDA_QCD_SI  = LAMBDA_QCD_GEV * GEV_J / C**2        # kg
 A0_QCD         = HBAR / (LAMBDA_QCD_SI * C)            # Compton wavelength [m]
 XI_QCD         = A0_QCD / np.sqrt(2.0)                 # healing length [m]
-LAMBDA_L_QCD   = A0_QCD                               # London depth = a0 [m]
-KGL_QCD        = LAMBDA_L_QCD / XI_QCD                 # = sqrt(2) [dimensionless]
+LAMBDA_L_QCD   = A0_QCD                               # Part 36 PREMISE (withdrawn, T83f)
+Q_COND         = 0.0                                  # gauge charge of the PDTP condensate
+# London depth lambda_L^2 = m/(mu0 n q^2) -> infinite for q = 0 (T83f, Part 160)
+KGL_QCD        = float('inf') if Q_COND == 0 else LAMBDA_L_QCD / XI_QCD
 
 # --- PDTP coupling ----------------------------------------------------------
 K_PDTP         = HBAR / (4.0 * np.pi * C)             # phase stiffness [kg m]
@@ -115,7 +121,8 @@ def _recap(rw):
 
     rw.print("  WHAT PART 36 ESTABLISHED:")
     rw.print("")
-    rw.print("    PDTP condensate is Type II (kappa_GL = sqrt(2))")
+    rw.print("    PDTP condensate is Type II (kappa_GL = sqrt(2))  [WITHDRAWN T83f: neutral")
+    rw.print("    condensate, no gauge field -> no London depth; see S9]")
     rw.print("    --> Abrikosov flux tubes form naturally between vortex pairs")
     rw.print("    --> Linear confinement: E = sigma * L  (constant force)")
     rw.print("")
@@ -194,11 +201,12 @@ def _extended_lagrangian(rw):
     rw.print("    phi in R  (single phase angle)")
     rw.print("")
     rw.print("  SU(3) EXTENSION:  [PDTP Original]")
-    rw.print("    L = K Tr[(d_mu U†)(d^mu U)] + sum_i g_i Re[Tr(Psi_i† U)] / 3")
+    rw.print("    L = K Tr[(d_mu U^dag)(d^mu U)] + sum_i g_i Re[Tr(Psi_i^dag U)] / 3")
     rw.print("    U(x) in SU(3)  (3x3 unitary matrix, det = 1)")
     rw.print("    Psi_i(x) in SU(3)  (matter field for particle i)")
     rw.print("")
-    rw.print("  THE COUPLING Re[Tr(Psi† U)] / N is the Wilson loop action.")
+    rw.print("  THE COUPLING Re[Tr(Psi^dag U)] / N has the trace form of Wilson's action")
+    rw.print("  (site fields, not plaquette links -- T83f).")
     rw.print("  **Source:** Wilson, K.G. (1974) -- lattice gauge theory;")
     rw.print("    Wilson action = Re[Tr(U_plaquette)] / N (fundamental plaquette)")
     rw.print("")
@@ -211,8 +219,8 @@ def _extended_lagrangian(rw):
     rw.print("  ---------------------------------------------------------------")
     rw.print("")
     rw.print("  For N = 1:  U(x) = exp(i phi(x)),  Psi(x) = exp(i psi(x))")
-    rw.print("    Tr(Psi† U) = exp(-i psi) * exp(i phi) = exp(i(phi - psi))")
-    rw.print("    Re[Tr(Psi† U)] / 1 = cos(phi - psi) = cos(psi - phi)  [symmetric]")
+    rw.print("    Tr(Psi^dag U) = exp(-i psi) * exp(i phi) = exp(i(phi - psi))")
+    rw.print("    Re[Tr(Psi^dag U)] / 1 = cos(phi - psi) = cos(psi - phi)  [symmetric]")
     rw.print("")
     rw.print("  NUMERICAL VERIFICATION (three test angles):")
     rw.print("")
@@ -225,8 +233,8 @@ def _extended_lagrangian(rw):
     all_pass    = True
     for lbl, theta in zip(labels, test_angles):
         # SU(1) matrix (1x1): U = exp(i*theta), Psi = I
-        U    = complex(math.cos(theta),  math.sin(theta))  # Psi† = 1
-        coupling_matrix = U.real / 1.0   # Re[Tr(Psi† U)] / N
+        U    = complex(math.cos(theta),  math.sin(theta))  # Psi^dag = 1
+        coupling_matrix = U.real / 1.0   # Re[Tr(Psi^dag U)] / N
         coupling_direct = math.cos(theta)
         ratio = coupling_matrix / coupling_direct if abs(coupling_direct) > 1e-15 else 1.0
         match = "MATCH" if abs(ratio - 1.0) < 1e-10 else "FAIL"
@@ -237,7 +245,7 @@ def _extended_lagrangian(rw):
 
     rw.print("")
     rw.print("  S3 RESULT: {}".format(
-        "PASS -- Re[Tr(Psi† U)]/N reduces EXACTLY to cos(psi-phi) for N=1" if all_pass
+        "PASS -- Re[Tr(Psi^dag U)]/N reduces EXACTLY to cos(psi-phi) for N=1" if all_pass
         else "FAIL -- numerical mismatch detected"))
     rw.print("")
 
@@ -326,7 +334,7 @@ def _flux_tube_geometry(rw):
     rw.print("  FROM PART 34 (BEC self-consistency):")
     rw.print("    Healing length: xi = a0/sqrt(2)")
     rw.print("    London depth:   lambda_L = a0")
-    rw.print("    kappa_GL = lambda_L / xi = sqrt(2)  --> Type II  [PDTP Original]")
+    rw.print("    kappa_GL = lambda_L / xi = sqrt(2)  --> Type II  [WITHDRAWN, T83f/Part 160]")
     rw.print("")
     rw.print("  FOR QCD-SCALE CONDENSATE (m_cond = Lambda_QCD = {:.3f} GeV):".format(
         LAMBDA_QCD_GEV))
@@ -356,7 +364,8 @@ def _flux_tube_geometry(rw):
     rw.print("  ---------------------------------------------------------------")
     rw.print("  S9 SUDOKU CHECK: kappa_GL (Ginzburg-Landau parameter)")
     rw.print("  ---------------------------------------------------------------")
-    rw.print("    lambda_L = a0_QCD = {:.4e} m".format(LAMBDA_L_QCD))
+    rw.print("    Part 36 premise lambda_L = a0_QCD = {:.4e} m".format(LAMBDA_L_QCD))
+    rw.print("    T83f: condensate gauge charge q = {} -> lambda_L = infinity".format(Q_COND))
     rw.print("    xi_QCD   = a0/sqrt(2) = {:.4e} m".format(XI_QCD))
     rw.print("    kappa_GL = lambda_L / xi = {:.6f}".format(KGL_QCD))
     rw.print("    Expected: sqrt(2) = {:.6f}".format(np.sqrt(2.0)))
@@ -366,8 +375,9 @@ def _flux_tube_geometry(rw):
         1.0/np.sqrt(2.0), "Type II -- FLUX TUBES FORM" if KGL_QCD > 1.0/np.sqrt(2.0)
         else "Type I -- flux tubes do NOT form"))
     rw.print("    S9 RESULT: {}".format(
-        "PASS -- kappa_GL = sqrt(2) for any m_cond (same formula as Part 34)"
-        if abs(ratio_S9 - 1.0) < 1e-10 else "FAIL"))
+        "PASS -- kappa_GL = sqrt(2)"
+        if abs(ratio_S9 - 1.0) < 1e-10 else
+        "FAIL -- neutral condensate: kappa_GL not defined as sqrt(2) (T83f, Part 160)"))
     rw.print("")
 
 
@@ -650,7 +660,7 @@ def _sudoku_scorecard(rw, engine):
     ratio_S9 = KGL_QCD / np.sqrt(2.0)
     rw.print("  {:>4s}  {:>30s}  {:>10.4f}  {:>10.4f}  {:>8.4f}  {:>6s}".format(
         "S9", "kappa_GL = lambda_L/xi", np.sqrt(2.0), KGL_QCD,
-        ratio_S9, "EXACT"))
+        ratio_S9, "EXACT" if abs(ratio_S9 - 1.0) < 1e-10 else "FAIL"))
 
     # S10: m_cond from sigma
     m_cond_SU3_MeV = math.sqrt(SIGMA_QCD_GEV2 / C2_FUND) * 1e3
@@ -661,7 +671,8 @@ def _sudoku_scorecard(rw, engine):
 
     rw.print("")
     rw.print("  SUMMARY:")
-    rw.print("    S1a, S1b, S2, S3, S4, S8, S9 -- EXACT (algebraic / trivial)")
+    rw.print("    S1a, S1b, S2, S3, S4, S8 -- EXACT (algebraic / trivial)")
+    rw.print("    S9  kappa_GL -- FAIL (neutral condensate, T83f, Part 160)")
     rw.print("    S7  E_Z3/E_U1 = {:.4f} vs claimed 1/9 -- FAIL (T83e, Part 158)".format(
         ratio_S7))
     rw.print("    S6                                -- MATCH (within 0.5-1.0 fm range)")
@@ -701,8 +712,8 @@ def _lagrangian_changes(rw):
     rw.print("    phi in R  (single phase angle; U(1) symmetry)")
     rw.print("")
     rw.print("  SU(3) EXTENSION:  [PDTP Original]")
-    rw.print("    L = K Tr[(d_mu U†)(d^mu U)] + sum_i K_i Tr[(d_mu Psi_i†)(d^mu Psi_i)]")
-    rw.print("      + sum_i g_i Re[Tr(Psi_i† U)] / 3")
+    rw.print("    L = K Tr[(d_mu U^dag)(d^mu U)] + sum_i K_i Tr[(d_mu Psi_i^dag)(d^mu Psi_i)]")
+    rw.print("      + sum_i g_i Re[Tr(Psi_i^dag U)] / 3")
     rw.print("    U(x)   in SU(3)  (spacetime condensate field, matrix-valued)")
     rw.print("    Psi(x) in SU(3)  (matter field, matrix-valued)")
     rw.print("")
@@ -714,11 +725,11 @@ def _lagrangian_changes(rw):
     rw.print("")
     rw.print("  FULLY UNIFIED TARGET:")
     rw.print("    For U(1) x SU(2) x SU(3) (Standard Model gauge group):")
-    rw.print("    L = K_1 Tr[(d U_1†)(d U_1)] + K_2 Tr[(d U_2†)(d U_2)]")
-    rw.print("      + K_3 Tr[(d U_3†)(d U_3)]  [three condensate fields]")
-    rw.print("      + sum_i g_i Re[Tr(Psi_i† U_1)] / 1")
-    rw.print("             + g_i Re[Tr(Psi_i† U_2)] / 2")
-    rw.print("             + g_i Re[Tr(Psi_i† U_3)] / 3")
+    rw.print("    L = K_1 Tr[(d U_1^dag)(d U_1)] + K_2 Tr[(d U_2^dag)(d U_2)]")
+    rw.print("      + K_3 Tr[(d U_3^dag)(d U_3)]  [three condensate fields]")
+    rw.print("      + sum_i g_i Re[Tr(Psi_i^dag U_1)] / 1")
+    rw.print("             + g_i Re[Tr(Psi_i^dag U_2)] / 2")
+    rw.print("             + g_i Re[Tr(Psi_i^dag U_3)] / 3")
     rw.print("")
     rw.print("  ELECTROWEAK PREVIEW (SU(2) extension):")
     rw.print("    N_SU2 = 2 --> N^2 - 1 = 3 generators = 3 weak bosons (W+, W-, Z)")
@@ -750,7 +761,7 @@ def _conclusion(rw):
     rw.print("     C2_fund = {:.4f},  C2_adj = {:.1f},  N_generators = {}".format(
         C2_FUND, C2_ADJ, N_GENERATORS))
     rw.print("")
-    rw.print("  2. The SU(3) coupling Re[Tr(Psi† U)]/3 reduces EXACTLY to")
+    rw.print("  2. The SU(3) coupling Re[Tr(Psi^dag U)]/3 reduces EXACTLY to")
     rw.print("     cos(psi - phi) in the N=1 limit -- U(1) is recovered.")
     rw.print("")
     rw.print("  3. [T83e ERRATUM] Z3 vortices are NOT supported by this Lagrangian")
@@ -771,14 +782,15 @@ def _conclusion(rw):
     rw.print("  6. m_cond inferred from sigma: ~367 MeV (SU(3)), factor 1.8 from Lambda_QCD.")
     rw.print("     This is a qualitative prediction with no free parameter adjustment.")
     rw.print("")
-    rw.print("  7. kappa_GL = sqrt(2) holds for any m_cond (including Lambda_QCD).")
-    rw.print("     The QCD condensate is also Type II --> flux tubes form.")
+    rw.print("  7. [T83f WITHDRAWN] kappa_GL = sqrt(2) assumed a London depth; the")
+    rw.print("     condensate is neutral, so no Type II classification. Linear")
+    rw.print("     confinement comes from the lattice GAUGE model (Parts 38-41).")
     rw.print("")
     rw.print("  SUDOKU SCORECARD:")
-    rw.print("    Exact:             S1, S2, S3, S4, S8, S9      (6/10)")
+    rw.print("    Exact:             S1, S2, S3, S4, S8          (5/10)")
     rw.print("    Match (range):     S6                           (1/10)")
     rw.print("    Order-of-magnitude: S5, S10                     (2/10)")
-    rw.print("    Fail:              S7 (2/9 vs 1/9, T83e)        (1/10)")
+    rw.print("    Fail:              S7 (2/9 vs 1/9, T83e), S9 (kappa_GL, T83f)  (2/10)")
     rw.print("")
     rw.print("  OPEN PROBLEM:")
     rw.print("    The PDTP condensate field is currently U(1) (scalar phi).")
@@ -806,7 +818,7 @@ def run_su3_phase(rw, engine):
     rw.print("")
     rw.print("  KEY RESULTS:")
     rw.print("    - 8 gluons: N^2 - 1 = 8 generators  (EXACT)")
-    rw.print("    - U(1) limit: Re[Tr(Psi† U)]/1 = cos(psi-phi)  (EXACT)")
+    rw.print("    - U(1) limit: Re[Tr(Psi^dag U)]/1 = cos(psi-phi)  (EXACT)")
     rw.print("    - String tension: SU(3) gives factor 4/3 improvement  (MATCH)")
     rw.print("    - Y-junction: 120 degrees from force balance  (EXACT)")
     rw.print("    - m_cond inferred from sigma: ~367 MeV vs Lambda_QCD=200 MeV  (~)")

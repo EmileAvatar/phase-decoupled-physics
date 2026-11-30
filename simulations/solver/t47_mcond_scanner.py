@@ -187,9 +187,14 @@ def GLParameter(m_cond):
     tubes (vortices) form for any m_cond.
     This column is a SELF-CHECK: must equal sqrt(2) in every row.
     The m_cond argument is acknowledged but not used -- by design.
+    T83f (Part 160): Part 34/36 premise lambda_L = a0 assumed a London depth; the PDTP
+    condensate carries no gauge charge (q = 0), so lambda_L^2 = m/(mu0 n q^2) is infinite
+    and kappa_GL is NOT sqrt(2) (see t83f_su3_wording.py).
+    Returns the computed value for gauge charge q = 0 (infinite).
     """
     _ = m_cond   # not used: kappa_GL is m_cond-independent
-    return math.sqrt(2)
+    q_cond = 0.0
+    return float('inf') if q_cond == 0 else math.sqrt(2)
 
 
 # ------------------------------------------------------------------

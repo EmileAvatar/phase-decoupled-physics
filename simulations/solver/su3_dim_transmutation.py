@@ -661,11 +661,15 @@ def _sudoku_check(rw, engine):
     tests.append(("S4", "c_s = c for all m_cond (Part 34)", s4,
                    "c_s/c = 1.000 (exact)"))
 
-    # S5: kappa_GL = sqrt(2) for any m_cond
-    kappa_GL = np.sqrt(2)
+    # S5: kappa_GL = sqrt(2) for any m_cond  [was circular: sqrt(2) vs sqrt(2)]
+    # T83f (Part 160): Part 34/36 premise lambda_L = a0 assumed a London depth; the PDTP
+    # condensate carries no gauge charge (q = 0), so lambda_L^2 = m/(mu0 n q^2) is infinite
+    # and kappa_GL is NOT sqrt(2) (see t83f_su3_wording.py).
+    q_cond = 0.0
+    kappa_GL = float('inf') if q_cond == 0 else np.sqrt(2)
     s5 = abs(kappa_GL - np.sqrt(2)) < 1e-10
-    tests.append(("S5", "kappa_GL = sqrt(2) universal (Part 34)", s5,
-                   "kappa_GL = {:.6f}".format(kappa_GL)))
+    tests.append(("S5", "kappa_GL = sqrt(2) universal (Part 34; T83f: neutral)", s5,
+                   "kappa_GL = {}".format(kappa_GL)))
 
     # S6: BH upper bound m_cond <= m_P
     # Compton = Schwarzschild at m = m_P/sqrt(2)

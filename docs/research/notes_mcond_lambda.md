@@ -207,7 +207,7 @@ the cited Parts; this is the dependency map.)
 | Healing length | xi = a_0/sqrt(2) | 34 |
 | GP interaction constant | g_GP = hbar^3/(m_cond^2 c) | 34 |
 | Biharmonic screening scale | L_heal ~ 1/(2g), g tied to omega_gap | 61/86 |
-| GL parameter | kappa_GL = sqrt(2) (m_cond-independent — a CHECK, not output) | 36/37 |
+| GL parameter | ~~kappa_GL = sqrt(2)~~ withdrawn (Part 160 (T83f): neutral condensate) | 36/37 |
 
 User Notes: Turn above into a function and each line it self a function that returns one awnser. and we output to as a line on a table
 ```

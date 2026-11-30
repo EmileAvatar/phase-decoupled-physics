@@ -353,7 +353,8 @@ def interaction_law_analysis():
     Explain why Z gives 1/r (Coulomb) but Z_3 gives linear (confining).
 
     PDTP ARGUMENT (Original):
-    In a Type II condensate (kappa_GL = sqrt(2)):
+    In a Type II condensate (kappa_GL = sqrt(2)) [T83f/Part 160: WITHDRAWN for the
+    neutral PDTP condensate -- needs a gauge field, as in lattice Parts 38-41]:
     - U(1) vortex: winding n=1. Flux spreads in 3D -> V ~ 1/r.
       The vortex is a LINE in 3D. Two endpoints interact as point charges.
     - Z_3 vortex: winding 1/3. Flux is CONFINED to a tube (Abrikosov).
