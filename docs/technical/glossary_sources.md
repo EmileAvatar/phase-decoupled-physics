@@ -2131,6 +2131,15 @@ Also re-cited by Part 158: Mermin (1979) (P90), Kosterlitz & Thouless (1973).
 - **Description:** τ/B(p → e⁺π⁰) > 2.4×10³⁴ yr (90% CL).
 - **Used in:** `quark_lepton_twist_note.md` §2.3, §3.3.
 
+#### Part 163 (T93) sources
+- [Weinberg–Witten theorem — Wikipedia](https://en.wikipedia.org/wiki/Weinberg%E2%80%93Witten_theorem) (#372, verified 2026-12-25)
+- P136: Weinberg, S. & Witten, E. (1980), *Phys. Lett. B* 96, 59 (citation)
+- P137: Jenkins, A. (2009), *Int. J. Mod. Phys. D* 18, 2249, https://arxiv.org/abs/0904.0453 (verified)
+- P138: Porrati, M. (2008), https://arxiv.org/abs/0804.4672 (verified)
+- P139: Gu, Z.-C. & Wen, X.-G. (2006), https://arxiv.org/abs/gr-qc/0606100 (verified)
+- P140: Loebbert, F. (2008), *Ann. Phys. (Berlin)* 17, 803 (citation; DOI unverified)
+- **Used in:** `weinberg_witten_pdtp.md`.
+
 #### Part 161 (T83g) sources
 - [Nordström's theory of gravitation — Wikipedia](https://en.wikipedia.org/wiki/Nordstr%C3%B6m%27s_theory_of_gravitation) (#371, verified 2026-11-30)
 - [Gullstrand–Painlevé coordinates — Wikipedia](https://en.wikipedia.org/wiki/Gullstrand%E2%80%93Painlev%C3%A9_coordinates) (re-cited, verified)

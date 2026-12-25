@@ -1605,6 +1605,21 @@ external, no-go-compatible). C4 update in `docs/research/hierarchy_problem_refra
 
 ---
 
+### Part 163 additions (T93: Weinberg-Witten theorem vs PDTP -- CLAUDE OPUS 5.5):
+
+**Source:** Part 163 (2026-12-25), `simulations/solver/t93_weinberg_witten.py`,
+`docs/research/weinberg_witten_pdtp.md`.
+
+| Eq # | Equation / result | Tag | Notes |
+|------|-------------------|-----|-------|
+| 163.2 | T^{mu nu} = sum d^mu f d^nu f - eta^{mu nu} L: symmetric, conserved on shell | [DERIVED, VERIFIED] | WW hypotheses hold for PDTP as written |
+| 163.3 | TT part of d_i th d_j th: 0 for one wave / massless pairs; nonzero only for s > 0 | [DERIVED, VERIFIED] | no massless helicity-2 from composite metric |
+| 163.R | WW APPLIES: no emergent graviton without an escape (i)-(iv) | [DERIVED] | (ii) condensate frame = 83k(b); (iii) fundamental metric |
+
+**Conclusion (Part 163):** 9/10 Sudoku. Closes TODO_04 T93.
+
+---
+
 ### Part 162 additions (T92: torque-term source, external review Sec 4 -- CLAUDE OPUS 5.5):
 
 **Source:** Part 162 (2026-12-25), `simulations/solver/t92_torque_source.py`,
@@ -2469,6 +2484,9 @@ GR prediction: no such angle exists. Absent in any single-mode GW theory.
 ---
 
 ## Changelog
+- 2026-12-25: Added Part 163 (T93, CLAUDE OPUS 5.5: Weinberg-Witten applies to PDTP as written;
+  composite-metric helicity-2 content only for massive pairs; escapes (i)-(iv); 83k(a) blocked
+  except via a fundamental metric, 83k(b) reinforced). See `docs/research/weinberg_witten_pdtp.md`.
 - 2026-12-25: Added Part 162 (T92, CLAUDE OPUS 5.5: external review's torque-term source
   verified -- Newton returns only with G and mass inserted; scalar charge turns on).
   See `docs/research/torque_source_83i.md`.
