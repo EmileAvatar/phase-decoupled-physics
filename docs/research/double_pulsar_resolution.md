@@ -253,6 +253,13 @@ and experiment," *Living Reviews in Relativity*, 17, 4, §5.
 
 ### 3.3 Scalar Charge in PDTP: Exactly Zero
 
+> **Note (2026-12-25, external review §3; Part 162):** this zero-charge theorem and Part 153's
+> zero Newtonian source (Eq 153.12) are the **same statement** from the same shift symmetry.
+> Any 83i fix that gives bodies a scalar source (e.g. the torque term of Part 162) also gives
+> them scalar charge, and this section's pulsar result must then be recalculated. Also note
+> that Eq 3.1 includes L_gravity(e, ω) as a separate term: the tensor gravity here is added,
+> not emergent. See [torque_source_83i.md](torque_source_83i.md).
+
 In PDTP, the scalar charge vanishes for **all** bodies, regardless of their
 internal structure or compactness.
 

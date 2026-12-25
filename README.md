@@ -2,6 +2,12 @@
 
 A conceptual, speculative, and physics-inspired framework exploring gravity, inertia, and propulsion using a wave-based interpretation of matter and spacetime.
 
+> **Status (2026-12-25):** this page predates the T83 audit (Parts 153–161). Several results it
+> describes have since been corrected or withdrawn: most importantly, locked matter does not yet
+> source Newtonian gravity in the Lagrangian (Part 153), and light bending (PPN γ = 1) is assumed,
+> not derived (Part 161). Current list: the interim notice at the top of `CLAUDE.md`; full
+> assessment: [docs/research/pdtp_review_and_suggestions.md](docs/research/pdtp_review_and_suggestions.md).
+
 **New here?** Start with the [Introduction](INTRODUCTION.md) for a quick explanation of why it's called "Phase-Decoupled" and links to all documents.
 
 This repository documents a long-form theoretical discussion exploring:
@@ -9,8 +15,8 @@ This repository documents a long-form theoretical discussion exploring:
 - Matter as standing waves
 - Gravity as phase-locking between matter-waves and spacetime-waves
 - Inertia as the same coupling mechanism
-- Phase-decoupling as a path toward hover, inertial reduction, and non-thrust motion
-- A conceptual vehicle called a Phase-Decoupled Transport Platform (PDTP)
+- Phase-decoupling as a possible, entirely speculative application (see
+  [Speculative Applications](#speculative-applications-goal-2))
 
 This is not a claim of experimental proof.
 This is a structured thought experiment grounded in real physics principles and analogies.
@@ -93,94 +99,12 @@ They manipulate phase relationships.
 
 ---
 
-## Phase-Decoupled Transport Platform (PDTP)
+## Speculative Applications (Goal 2)
 
-A conceptual vehicle that:
-
-- Maintains a highly coherent internal wave state
-- Actively controls its phase relationship to spacetime
-- Shapes local spacetime phase gradients
-
-No thrust.
-No lift.
-No reaction mass.
-
-Movement occurs by following engineered phase gradients.
-
----
-
-## PDTP Core Subsystems
-
-- Coherence Core  
-  Maintains macroscopic quantum coherence.
-
-- Phase Control Layer  
-  Adjusts internal phase alignment.
-
-- Spacetime Phase Sensors  
-  Detect local phase gradients.
-
-- Coupling Suppression Envelope  
-  Creates a region of reduced spacetime coupling.
-
-- Energy & Stability System  
-  Powers coherence and feedback loops.
-
----
-
-## Movement Modes
-
-Hover:
-- Reduce gravity phase coupling.
-
-Ascend / Descend:
-- Adjust coupling strength.
-
-Translate:
-- Tilt local phase gradient.
-
-Stop:
-- Flatten gradient.
-
-Rotate:
-- Rotate gradient orientation.
-
----
-
-## Frequency’s Role
-
-Frequency is not gravity.
-
-Frequency is a control parameter that affects:
-
-- Phase alignment
-- Coherence stability
-- Lock bandwidth
-
-Frequency acts as a tuning knob for matter’s internal oscillatory state.
-
----
-
-## UFO / UAP Motion Interpretation
-
-Observed traits:
-- Instant acceleration
-- Sharp right-angle turns
-- No sonic boom
-- No visible propulsion
-
-These imply:
-
-- Inertial decoupling
-- Phase-based motion
-- Spacetime manipulation rather than force-based propulsion
-
-Disc-shaped craft geometry naturally supports:
-
-- Symmetric field containment
-- Toroidal field structures
-- Central coherence cores
-- Peripheral phase actuators
+The vehicle concept (Phase-Decoupled Transport Platform), its proposed subsystems and movement
+modes, and the UAP motion interpretation have moved to
+[docs/applications/transport_platform_concept.md](docs/applications/transport_platform_concept.md).
+They depend entirely on Goal 1 (gravity as phase-locking) being confirmed first, which it is not.
 
 ---
 
@@ -232,7 +156,8 @@ Fields:
 
 ## Mathematical Status
 
-The framework has been developed through **76 parts** of systematic derivation:
+The framework has been developed through **160+ parts** of systematic derivation
+(the bullets below describe the state at Part 76; see the status note at the top):
 
 - **Three Lagrangians** with increasing symmetry: U(1), two-phase, SU(3)
 - **Einstein equation recovery** via SU(3) emergent metric and Sakharov mechanism
@@ -246,7 +171,8 @@ Key documents:
 - [Falsifiable Predictions](docs/research/falsifiable_predictions.md) — What can be tested
 - [Mathematical Formalization](docs/research/mathematical_formalization.md) — Rigorous derivations
 
-The framework is internally consistent but **not experimentally validated**.
+The framework is **not experimentally validated**, and the T83 audit found that several
+results once counted as derived were assumed or contained errors (see the status note).
 Two free parameters remain: m_cond (condensate mass = Planck mass) and the cosmological constant.
 
 ---
@@ -254,8 +180,8 @@ Two free parameters remain: m_cond (condensate mass = Planck mass) and the cosmo
 ## Status
 
 - Mathematically inspired, formalization in progress
-- 76 parts of systematic derivation and testing completed
-- Internally consistent; awaiting experimental confirmation
+- 160+ parts of derivation and testing; T83 audit corrections in Parts 153–161
+- Open Goal-1 gaps: Newtonian source strength (83i) and light bending (83k)
 - Critical path: breathing mode detection (LISA/ET) or w(z) measurement (DESI/Euclid)
 
 ---

@@ -65,6 +65,11 @@ Dispersion relation (breathing mode):
 ω² = c²k² + ω²_gap                                            (Eq. F.1)
 
 where ω_gap = √(g/I)  (from Part 21, Eq. 21.4.12)
+
+> **Note (T91, 2026-12-25, review P6, user-approved):** the gap comes from the coupling g. In
+> Part 153's model g is nonzero only inside matter, so in empty space this breathing mode
+> would be **gapless** unless g has a nonzero vacuum value. Where g is nonzero (everywhere,
+> or only in matter) is not yet fixed by the framework; this prediction assumes a vacuum g.
 ```
 
 **Source:** Part 28, tensor_gw_lattice.md §5.5; Part 21, efv_microphysics.md §4.
@@ -382,6 +387,12 @@ The self-consistency condition (Part 26) gives m = 6ε ≈ 0.57, predicting:
 
 ```
 w₀ ≈ −0.92    (with ε₀ ≈ 0.05)
+
+> **Note (T91, 2026-12-25, review P7, user-approved):** this w₀ comes from φ₋'s slow roll (Part 119:
+> w = −1 + 2ε ≈ −0.9). It does not contradict Part 117's "w = −1 today", which refers only to
+> the early-dark-energy quartic term switching off. PDTP's φ₋ cannot cross below w = −1,
+> while DESI-based fits tend to prefer w₀ > −1 with w crossing −1 in the past (phantom side);
+> that tension is real and is tracked as TODO_05 T53 (phantom crossing).
 w_a ≈ −0.02
 ```
 
@@ -509,7 +520,7 @@ that is **massless in empty space** but **gains mass near gravitational sources*
   V'(π/2) = 0, V''(π/2) = 2gΦ > 0 (stable)
 
 [DERIVED] Mass of φ_- at equilibrium:
-  m²(φ_-) = 2g Φ                                            (Eq. F.10)
+  m²(φ_-) = g Φ                                             (Eq. F.10; corrected Part 157, was 2gΦ)
 ```
 
 **Source:** Part 61, two_phase_lagrangian.py; Part 62, reversed_higgs.py
@@ -517,11 +528,21 @@ that is **massless in empty space** but **gains mass near gravitational sources*
 | Environment | Φ = GM/(rc²) | m(φ_-) |
 |------------|-------------|--------|
 | Vacuum | 0 | 0 (massless, Goldstone-like) |
-| Laboratory | ~10⁻⁹ | ~2 × 10⁻⁶ eV |
-| Earth surface | ~10⁻⁹ | ~106 eV |
-| Solar surface | ~10⁻⁶ | ~5.8 keV |
-| Neutron star | ~0.2 | ~1.8 MeV |
-| Black hole horizon | ~0.5 | ~2.0 MeV |
+| Earth surface | ~7 × 10⁻¹⁰ | **unresolved** — see note |
+| Neutron star | ~0.2 | **unresolved** — see note |
+
+> **Table corrected (T91, 2026-12-25, review P8, user-approved).** The old rows (2 × 10⁻⁶ eV laboratory,
+> 106 eV Earth, 5.8 keV Sun, 1.8 MeV neutron star, 2.0 MeV horizon) are **withdrawn**: they used
+> m² = 2gΦ and a coupling with the wrong units (TODO_05 T68), and two rows gave different masses
+> for the same Φ. Two "corrected" absolute values are now on record and they **disagree by about
+> 13 orders of magnitude**:
+>
+> - ω_φ = √(gΦ) with Part 94's g (Eq 94.10, ×1/√2 per Part 157): **≈ 22.4 GeV** at Earth;
+> - E = ℏω_gap√Φ (T68 units audit, ×1/√2 per Part 157): **≈ 3 × 10¹⁴ GeV** at Earth.
+>
+> They use different definitions of g, which is exactly the open TODO_05 T72 question
+> (g = ω_gap vs g = ω_gap²/2). Until T72 is settled, only the **form** m² ∝ Φ (massless in
+> vacuum, heavier near matter) is a prediction; the absolute mass is not.
 
 ### What GR predicts
 
@@ -602,7 +623,13 @@ Place a torsion balance or atom interferometer inside a massive hollow shell.
 **Source:** Adelberger et al. (2003), Ann.Rev.Nucl.Part.Sci. 53, 77
 (sub-mm gravity experiments)
 
-### What confirms PDTP
+### What this test establishes
+
+*(Reworded T91, 2026-12-25, review P9, user-approved: a null result inside a shell does NOT
+confirm PDTP, because General Relativity also predicts no long-range force there, and the
+external potentials of Earth, Sun and galaxy exceed the shell's own. What the test can do is
+**exclude a chameleon**. Only the short-range Yukawa force below is PDTP-specific, and its
+range depends on the unresolved φ₋ mass, Prediction 7.)*
 
 No long-range fifth force inside the shell, but a short-range Yukawa-type
 force detectable at distances < ℏc/√(gΦ) (corrected Part 157; √2 longer than the former ℏc/√(2gΦ)).
@@ -862,6 +889,11 @@ unchanged.)*
   σ_QCD = 0.18 GeV² (measured)
   Ratio: 0.96 (4% off)
 ```
+
+> **Note (T91, 2026-12-25, review P10, user-approved):** σ scales as the square of the chosen
+> condensate scale (a₀ = ℏ/(m_cond c)). m_cond is *chosen* near the QCD scale, not predicted.
+> Across a plausible range: 180 MeV → σ ≈ 0.14 GeV²; 200 MeV → 0.173; 220 MeV → 0.21;
+> 250 MeV → 0.27 GeV². The 4% agreement therefore depends on that choice.
 
 **Source:** Part 38, su3_lattice.py; Creutz (1980) Phys.Rev.D 21 for SC formula
 

@@ -2,6 +2,12 @@
 
 *Phase-Decoupled Transport Physics — Status as of Parts 1-76*
 
+> **Status (2026-12-25):** this page predates the T83 audit (Parts 153–161). Several results it
+> describes have since been corrected or withdrawn: most importantly, locked matter does not yet
+> source Newtonian gravity in the Lagrangian (Part 153), and light bending (PPN γ = 1) is assumed,
+> not derived (Part 161). Current list: the interim notice at the top of `CLAUDE.md`; full
+> assessment: [docs/research/pdtp_review_and_suggestions.md](docs/research/pdtp_review_and_suggestions.md).
+
 ---
 
 ## What Is Gravity?

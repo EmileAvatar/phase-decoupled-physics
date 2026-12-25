@@ -1,5 +1,28 @@
 # PDTP — Phase-Decoupled Transport Physics
 
+## ⚠ INTERIM NOTICE — Withdrawn / Corrected Results (read first)
+
+*Added 2026-12-25 (TODO_04 T97, user-approved exception to the "edit CLAUDE.md only
+when the TODO is done" rule). The Key Equations below still show some old values until
+the full sync in T83 sub-task 83h. Where they disagree, THIS LIST WINS.*
+
+| Old statement below | Corrected status | Part |
+|---|---|---|
+| Two-phase Jeans eigenvalue 2√2·g | **√3·g** (inertia-2 slip) | 154 |
+| Biharmonic ∇⁴Φ + 4g²Φ = source | **∇⁴φ₊ − g²φ₊ = −g²ψ**, no 1/r regime at any range | 155 |
+| φ₋ mass m² = 2gΦ | **m² = gΦ** (masses × 1/√2) | 157 |
+| G_eff = 2G_bare "consistent with" ψ̈ = −2φ̈₊ | real at equal g but unobservable; NOT linked to the Newton factor (basis convention) | 156 |
+| Sudoku step 4: ψ̈ = −φ̈₊ | **ψ̈ = −2φ̈₊** everywhere | 61/63 |
+| (implicit) matter sources Newtonian 1/r gravity | locked static matter has **zero net source** (Eq 153.12); the source ingredient is open (83i) | 153 |
+| SU(3): "8 gluons" | **8 spin-0 adjoint modes**, not spin-1 gluons | 140/160 |
+| SU(3): "Re Tr(Ψ†U)/N is the Wilson loop action" | same trace form only; site coupling, global symmetry | 160 |
+| SU(3): κ_GL = √2, Type II, Abrikosov flux tubes | **WITHDRAWN** (neutral condensate); confinement/σ are lattice-gauge (Parts 38–41) results | 160 |
+| SU(3): Z₃ vortices = quarks | **CONDITIONAL** (target is SU(3), π₁ = 0) | 158 |
+| (implicit) PPN γ = 1 / full light bending | **ASSUMED, not derived** (open: 83k) | 161 |
+| Two-phase "16/16 PASS" | predates the corrections above | 63 |
+
+Open review of the whole framework: `docs/research/pdtp_review_and_suggestions.md`.
+
 ## Project Summary
 Speculative physics framework: gravity as emergent phase-locking between
 matter-waves and spacetime-waves. Not experimentally validated.

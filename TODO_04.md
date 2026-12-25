@@ -12,13 +12,13 @@
 
 New additions go on top. One line per item. Full details below.
 
-- T97 — Review §10 document corrections: interim withdrawn-results banner at the top of CLAUDE.md (root + repo; user-approved exception to the "edit only when T83 done" rule), SUMMARY.md/README.md stale (Parts ≤ 76, 16/16, gluons), pdtp_findings_summary.md "EXACT" claims for Newtonian 1/r and γ = 1, move vehicle/UAP material out of README [OPEN, filed 2026-12-25; source docs/research/pdtp_review_and_suggestions.md §10]
+- [x] T97 — **DONE 2026-12-25:** CLAUDE.md interim banner (root + repo identical), README status note + vehicle/UAP moved to docs/applications/transport_platform_concept.md, SUMMARY.md status note, findings-summary rows corrected. Original: Review §10 document corrections: interim withdrawn-results banner at the top of CLAUDE.md (root + repo; user-approved exception to the "edit only when T83 done" rule), SUMMARY.md/README.md stale (Parts ≤ 76, 16/16, gluons), pdtp_findings_summary.md "EXACT" claims for Newtonian 1/r and γ = 1, move vehicle/UAP material out of README [OPEN, filed 2026-12-25; source docs/research/pdtp_review_and_suggestions.md §10]
 - T96 — Mutation-test the Sudoku checks (review M1; first case: the old Jeans slip 2√2 g vs √3 g), plus M3 "independent of" column, M4 [INPUT] tag, M6 withdrawn-equation scanner [OPEN, METHOD, MEDIUM, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §8]
 - T95 — Route C: map PDTP's locked two-phase system to two-component BECs (Son & Stephanov 2002, arXiv:cond-mat/0103451) and compare with published theory/experiment [OPEN, MEDIUM, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §5]
-- T94 — Finish 83g as a yes/no answer: is γ = 1 derived anywhere without being chosen? [OPEN on filing; expected already answered by Part 161 — confirm and close; docs/research/pdtp_review_and_suggestions.md §9]
+- [x] T94 — **DONE 2026-12-25:** answered by Part 161 — NO, γ = 1 is not derived anywhere (Part 3 route gives −1, Part 73 imports the river profile, Part 112 chooses the optical metric). Original: Finish 83g as a yes/no answer: is γ = 1 derived anywhere without being chosen? [OPEN on filing; expected already answered by Part 161 — confirm and close; docs/research/pdtp_review_and_suggestions.md §9]
 - T93 — Weinberg–Witten theorem: does it apply to the Part 37 / emergent-metric route (Route B)? If yes, which escape (no covariant T_μν, emergent Lorentz symmetry, emergent spacetime)? Must precede 83k alternative (a) [OPEN, MEDIUM, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §5]
-- T92 — Verify the review's torque-term calculation (§4, Eqs R.2–R.8) and use it as a result for 83i; record the double-pulsar consequence (§3: scalar charge on → scalar radiation back) [OPEN, SMALL, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §3–4]
-- T91 — Cheap checks: P1 (Eq 73.0f phase has units), P2/P3/P5 (vs Part 161), and prediction-text fixes P6–P10 in falsifiable_predictions.md (user-approved 2026-12-25) [OPEN, SMALL, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §6]
+- [x] T92 — **DONE 2026-12-25 (Part 162, 9/11):** review §4 VERIFIED; torque term gives Newton only with T_i = √(4πG)m_i inserted, switches scalar charge on (double-pulsar §3.3 to redo), lock ceiling |T| ≤ ∫g; recorded as an 83i result, not adopted; see docs/research/torque_source_83i.md. Original: Verify the review's torque-term calculation (§4, Eqs R.2–R.8) and use it as a result for 83i; record the double-pulsar consequence (§3: scalar charge on → scalar radiation back) [OPEN, SMALL, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §3–4]
+- [x] T91 — **DONE 2026-12-25:** P1 (units) and P3 (continuity) notes in emergent_metric.md; P2/P4/P5 = Part 161; P6–P10 edits in falsifiable_predictions.md (user-approved): vacuum-g caveat, w₀ vs Part 117 clarified + T53 tension, Prediction 7 table withdrawn (22.4 GeV vs 3×10¹⁴ GeV conflict → TODO_05 T72), F.10 → m² = gΦ, hollow shell "excludes a chameleon", σ range 0.14–0.27 GeV². Original: Cheap checks: P1 (Eq 73.0f phase has units), P2/P3/P5 (vs Part 161), and prediction-text fixes P6–P10 in falsifiable_predictions.md (user-approved 2026-12-25) [OPEN, SMALL, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §6]
 - T83 — Three-Lagrangian audit fixes (CLAUDE.md review) [CLAUDE OPUS 5.5] [IN PROGRESS 8/11, HIGH, filed 2026-09-28 -- 83g DONE (Part 161, 2026-11-30): PPN gamma = 1 is ASSUMED, not derived (Part 3 route gives -1, Part 73 imports the river profile, Part 112 chooses the optical metric); light bending = Goal-1 gap; new 83k (derive gamma = 1: tensor/vector/condensate-sink alternatives); 7/11 Sudoku; 83f DONE (Part 160, 2026-11-07): "8 gluons" -> 8 spin-0 adjoint modes; "Wilson loop action" -> Wilson trace form (site coupling, global symmetry); kappa_GL = sqrt(2)/Type II WITHDRAWN (neutral condensate, lambda_L infinite; Part 36 Eq 5.3 units kg/s); linear confinement/sigma = lattice gauge (Parts 38-41) result; 4 circular kappa checks replaced; ALT E (gauge SU(3)) -> TODO_05 T85; 6/10 Sudoku; 83e DONE (Part 158, 2026-10-17): Part 37 SU(3) L has target SU(3) (pi_1=0) because Re Tr(Psi^dag U) breaks the Z_3 center -> no protected Z_3 vortices (downgraded to CONDITIONAL); 1/9 vortex energy withdrawn (path not in SU(3)), conditional value 2/9; 1+1+1=0 mod 3 (permits Y-junction); alternatives B/C/D kept as postulates (TODO_05 T85); 15/20 Sudoku; 83j DONE (Part 157): phi_- mass m^2 = g*Phi (was 2g*Phi), masses x1/sqrt2, Part 119 observables unchanged, Eq 113.7b coincidence withdrawn, falsifiable_predictions updated (user-approved); 83d DONE (Part 156): G_eff=2G_bare real at equal g but unobservable, link to Newton 3rd-law factor withdrawn (basis convention), G_eff(phi_-)=2sin^2(phi_-); 83c DONE (Part 155): biharmonic corrected to nabla^4 phi_+ - g^2 phi_+ = -g^2 psi, no 1/r at any range, Part 86 short-range-Newton claim withdrawn, Prediction 11 updated (user-approved); 83b DONE (Part 154): Jeans eigenvalue corrected to sqrt(3)*g (inertia-1 slip; instability survives, vacuum stable), same slip found in Part 62 m^2=2g*Phi -> new 83j; 83a DONE (Part 153): S4 Poisson step invalid (erratum), 1/r shape OK from g=0 exterior, but source strength vanishes for confined/locked matter (Eq 153.12) -- new 83i filed to find the offset-maintaining ingredient; U(1) algebra correct; two-phase: Jeans eigenvalue should be sqrt(3)*g not 2*sqrt(2)*g (inertia-2 normalisation inconsistency), "Poisson -> 1/r" step in Part 63 S4 invalid (grad^2 Phi ~ Phi is Yukawa/oscillatory, not Poisson), biharmonic coefficient suspect, G_eff=2G_bare possibly a normalisation artifact; SU(3): Tr(Psi^dag U) not Z_3-invariant so Z_3 vortices not supported as written, "gluons"/"Wilson action" wording lags T70; CLAUDE.md housekeeping; sub-tasks 83a-83h]
 - T81 — Kinematic phase-coherence decomposition of PDTP's own coupling (TFG-inspired MOND retry) [DONE, Part 146, 2026-09-14 -- CONSTRUCTIVE PARTIAL: (1) DERIVED a real, exact PDTP analog of TFG's cos(theta) -- ensemble-averaging psi_i over N particles with von Mises-distributed phase scatter gives EXACTLY <sum sin(psi_i-phi)> = N*R(kappa)*sin(psi_bar-phi), R(kappa)=I_1(kappa)/I_0(kappa) the circular mean resultant length, bounded [0,1], matching TFG's cos(theta) structurally; (2) substituted into PDTP's weak-field reduction gives a genuine new PDTP-Original result, G_eff=G*R(kappa) (coherence-dependent effective Newton's constant); (3) DERIVED NEGATIVE for the actual MOND goal: G_eff=G*R(kappa) is a CONSTANT-coefficient rescaling (R depends only on the source's kinematic spread, not on Phi or its gradient) -- constant-coefficient Poisson equations ALWAYS give inverse-square force law (SymPy-verified for a point mass), never MOND's inverse-linear regime, which in TFG's own mechanism comes specifically from mu depending SELF-REFERENTIALLY on the local acceleration a=|grad(Phi)| (TFG's actual Eq 79, already verified T77) -- R(kappa) as derived has no such feedback; 10/10 Sudoku PASS after RECHECK caught + fixed 2 real bugs (Bessel-function overflow at large kappa; an N/coherence conflation in the G_eff derivation); a structural caveat flagged up front (PDTP's psi is a phase VALUE / internal clock, not a phase GRADIENT / velocity, unlike TFG's construction) -- see docs/research/kinematic_coherence_mond_retry.md]
 - T80 — Electromagnetism-from-geometry (U(1) connection/curvature) as a blueprint for PDTP's EM gap: DONE (Part 147). Gauging the corrected combined-shift symmetry (phi,psi->phi+alpha,psi+alpha together -- the filed "psi alone" wording was not a symmetry, corrected first) forces a real field A into existence with the exact QED-like transformation law, full Lagrangian exactly locally invariant -- Key Question 1 (corrected): YES. But minimal coupling gives A no kinetic term; solving out its resulting non-dynamical constraint reproduces PDTP's ORIGINAL ungauged theta equation exactly (two independent routes agree) -- minimal coupling alone is physically vacuous for PDTP, Key Question 2 answered precisely NO. A postulated Maxwell kinetic term is well-formed but not forced by PDTP's own structure; KK reading inherits the same gap. 13/13 Sudoku PASS. Sharpens (does not overturn) T79 Item 2 and polarization_analogy.md Sec 3.5's open item. [DONE, HIGH]
@@ -3121,6 +3121,11 @@ session scratchpad; move it into `simulations/solver/` as part of 83b.
   Also re-audit Part 33's G = ħc/m_cond² chain against Eq 153.12.
   Adds a new term → plan-first + user approval required. Goal-1 critical;
   suggest doing right after 83b-83c.
+  **Result recorded 2026-12-25 (T92, Part 162):** candidate (1) worked out — the naive
+  intrinsic-frequency term ω·ψ̇ is a total derivative (inert); a torque term τ(x)ψ gives
+  Newton's 1/r only with T_i = √(4πG)m_i inserted, switches scalar charge on (double-pulsar
+  zero-charge result to redo) and has a lock ceiling |T| ≤ ∫g. Not adopted; 83i stays open
+  (candidates 2, 3 unexamined). See `docs/research/torque_source_83i.md`.
 - [x] **83j** — (NEW, filed by 83b — CLAUDE OPUS 5.5) Same inertia slip
   in Part 62's reversed-Higgs mass: `reversed_higgs.py` takes
   m² = V″(φ₋) = 2gΦ without dividing by φ₋'s inertia 2 ⇒ true m² = gΦ
@@ -3921,7 +3926,15 @@ TODO_05 T85–T90 until T91–T94 are answered; gates G1–G6 (review §7) apply
 gravity attempt (Route B), with the stop rule "two failed Route B attempts at G1–G3 →
 record a no-go for gravity and continue with Route C".
 
-#### [ ] T91. Cheap checks P1–P10 (review §6)
+#### [x] T91. Cheap checks P1–P10 (review §6) — DONE 2026-12-25
+**Done:** P1 Eq 73.0f phase has units 1/length (note added); P3 river profile violates
+continuity, ∇·v = −(3/2)√(2GM) r^(−3/2) (note added); P2/P4/P5 settled by Part 161.
+falsifiable_predictions.md (user-approved): P6 vacuum-g caveat (Pred 1); P7 w₀ ≈ −0.92 is
+Part 119's slow roll, consistent with Part 117, DESI phantom tension → TODO_05 T53 (Pred 5);
+P8 Pred 7 table rows withdrawn, Eq F.10 → m² = gΦ, two on-record Earth values (22.4 GeV vs
+~3×10¹⁴ GeV) differ by ~13 orders → unresolved pending TODO_05 T72; P9 "excludes a
+chameleon", not "confirms PDTP" (Pred 8); P10 σ = 0.14–0.27 GeV² for a 180–250 MeV scale
+(Pred 12). New finding: the φ₋ absolute mass is currently unresolved.
 - P1 unit check of Eq 73.0f; P2/P3/P5 against Part 161; P4 = Part 161.
 - P6–P10: correct falsifiable_predictions.md text (user-approved 2026-12-25): P6 state where
   g ≠ 0 for the breathing-mode gap; P7 clarify w₀ ≈ −0.92 (Part 119) vs Part 117's EDE term,
@@ -3929,7 +3942,10 @@ record a no-go for gravity and continue with Route C".
   one formula (Part 157); P9 "excludes a chameleon", not "confirms PDTP"; P10 show σ over
   the allowed range of the QCD scale.
 
-#### [ ] T92. Torque-term calculation → result for 83i (review §3–4)
+#### [x] T92. Torque-term calculation → result for 83i (review §3–4) — DONE 2026-12-25 (Part 162)
+**Done:** `t92_torque_source.py` 9/11 (contradictions = costs: G not derived; scalar charge
+≠ 0). Review §4 verified. Written up in `docs/research/torque_source_83i.md`; 83i and
+double_pulsar_resolution.md annotated.
 - Verify R.2–R.8 in a repo script; write up; record in 83i that the simplest ingredient
   gives Newton only with G and mass inserted (T_i = √(4πG)·m_i), and that it switches scalar
   charge on, so the double-pulsar zero-charge result (double_pulsar_resolution.md §3.3) must
@@ -3940,7 +3956,9 @@ record a no-go for gravity and continue with Route C".
   construction? If yes, name the escape PDTP would use. Precedes 83k alternative (a).
   References: Jenkins (2009) arXiv:0904.0453; Wikipedia: Weinberg–Witten theorem.
 
-#### [ ] T94. 83g as a yes/no answer (review §9)
+#### [x] T94. 83g as a yes/no answer (review §9) — DONE 2026-12-25
+**Answer: NO.** γ = 1 is not derived anywhere without being chosen (Part 161,
+`ppn_provenance_audit.md`). Follow-up: 83k.
 - Expected: already answered by Part 161 (γ = 1 not derived anywhere). Confirm, cross-link,
   close.
 
@@ -3955,7 +3973,11 @@ record a no-go for gravity and continue with Route C".
   derivation; M6 script failing on withdrawn equations without a correction note. M2 (blind
   derivation) and M5 (narrow questions to a physicist) are user-led.
 
-#### [ ] T97. Documents to correct now (review §10)
+#### [x] T97. Documents to correct now (review §10) — DONE 2026-12-25
+**Done:** CLAUDE.md interim notice (root + repo, identical; full sync still 83h); README
+status note, Mathematical Status/Status sections corrected, vehicle/UAP sections moved to
+`docs/applications/transport_platform_concept.md`; SUMMARY.md status note;
+pdtp_findings_summary.md rows (Newtonian 1/r → shape only; PPN γ = 1 → assumed/conditional).
 - CLAUDE.md (root + repo, identical): interim banner listing withdrawn results (user-approved
   exception to the 83h timing rule; full CLAUDE.md sync still in 83h).
 - SUMMARY.md, README.md: status banner pointing to current results (stale at Part 76).

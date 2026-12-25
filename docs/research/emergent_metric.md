@@ -149,6 +149,13 @@ phi(r) = phi_inf - (GM / c^2) * (m_cond c / hbar) * (1/r)        ... (73.0f)
 
 The phase deviation from flat space is delta_phi = -(GM m_cond)/(hbar c r).
 
+> **Notes (T91, 2026-12-25, review P1/P3):** (P1) the phase deviation quoted above,
+> δφ = −(GM m_cond)/(ℏ c r) = −(GM/c²)(m_cond c/ℏ)(1/r), has units of 1/length, but a phase is
+> dimensionless, so the expression is missing a length factor and needs re-derivation.
+> (P3) the river profile below with constant density does not conserve condensate:
+> ∇·v = −(3/2)√(2GM) r^(−3/2) ≠ 0, so it requires a distributed sink (cf. TODO_04 83k
+> alternative 3). See also Part 161 ([ppn_provenance_audit.md](ppn_provenance_audit.md)).
+
 ### 3.2 Free-Fall Velocity
 
 For a self-gravitating condensate, the superfluid velocity at distance r from

@@ -67,6 +67,10 @@ L = K Tr[(d_mu U^dag)(d^mu U)] + Sum_i K_i Tr[(d_mu Psi_i^dag)(d^mu Psi_i)]
 
 ## 3. Established Results (Mathematically Proven)
 
+> **Corrected 2026-12-25 (T97):** some rows below were overstated. The Newtonian 1/r *shape* follows
+> from the exterior field equation, but its *strength* is not sourced by locked matter (Part 153, open
+> 83i). PPN γ = 1 is assumed, not derived (Part 161, open 83k). See the interim notice in `CLAUDE.md`.
+
 These results are derived rigorously from the PDTP equations and verified
 numerically. Each is tagged [DERIVED] and [VERIFIED].
 
@@ -74,8 +78,8 @@ numerically. Each is tagged [DERIVED] and [VERIFIED].
 
 | Result | Status | Evidence |
 |--------|--------|----------|
-| Newtonian 1/r potential | EXACT | Simulation: emergent_gr_simulation.py |
-| General relativity (PPN: gamma=1, beta=1) | EXACT | hard_problems.md |
+| Newtonian 1/r potential | SHAPE only; source strength NOT derived (Part 153, 83i) | Simulation: emergent_gr_simulation.py |
+| General relativity (PPN: gamma=1, beta=1) | ASSUMED, not derived (Part 161; Part 3 route gives gamma=-1) | hard_problems.md |
 | Hawking temperature T_H = hbar*c^3/(8*pi*G*M*k_B) | EXACT | hawking_radiation_pdtp.md |
 | Double pulsar orbital decay | EXACT (0.013%) | double_pulsar_resolution.md |
 | BBN / Friedmann equation all epochs | EXACT | radiation_era_cosmology.md |
@@ -142,7 +146,7 @@ numerically. Each is tagged [DERIVED] and [VERIFIED].
 |--------|--------|----------|
 | Full T_mu_nu (all components, conservation law) | DERIVED | stress_energy_full.py (Part 72) |
 | Emergent metric g_mu_nu in closed form | DERIVED | emergent_metric.py (Part 73) |
-| PPN parameters gamma=1, beta=1 from metric | VERIFIED | Part 73 |
+| PPN parameters gamma=1, beta=1 from metric | CONDITIONAL on imported river profile (Part 161) | Part 73 |
 | Kerr metric structure from rotating condensate | DERIVED | Part 73 |
 | Sakharov/Jacobson routes to Einstein equation | DERIVED | einstein_from_pdtp.py (Part 74) |
 | SU(3) emergent metric: g_mu_nu = Tr(dU_dag dU) | DERIVED | su3_tensor_metric.py (Part 75) |

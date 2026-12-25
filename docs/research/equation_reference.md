@@ -1605,6 +1605,23 @@ external, no-go-compatible). C4 update in `docs/research/hierarchy_problem_refra
 
 ---
 
+### Part 162 additions (T92: torque-term source, external review Sec 4 -- CLAUDE OPUS 5.5):
+
+**Source:** Part 162 (2026-12-25), `simulations/solver/t92_torque_source.py`,
+`docs/research/torque_source_83i.md`.
+
+| Eq # | Equation / result | Tag | Notes |
+|------|-------------------|-----|-------|
+| 162.0 | omega*psi_dot = d(omega psi)/dt -> no EOM | [DERIVED, VERIFIED] | naive intrinsic-frequency term is inert |
+| 162.1 | L + tau(x) psi (torque density inside matter) | [ASSUMED, NOT adopted] | candidate for 83i |
+| 162.3 | phi(r) = phi_inf + T/(4 pi r), T = integral(tau) | [DERIVED, VERIFIED] | confined psi |
+| 162.4 | V = -T1 T2/(4 pi r); Newton needs T_i = sqrt(4 pi G) m_i | [DERIVED, VERIFIED] | G and mass INSERTED |
+| 162.C | scalar charge != 0 -> double-pulsar zero-charge (Sec 3.3) lost; ceiling T <= integral(g) | [DERIVED] | costs |
+
+**Conclusion (Part 162):** 9/11 Sudoku. External review Sec 4 verified. Closes TODO_04 T92.
+
+---
+
 ### Part 161 additions (T83g: PPN gamma = 1 provenance audit -- CLAUDE OPUS 5.5):
 
 **Source:** Part 161 (2026-11-30), `simulations/solver/t83g_ppn_provenance.py`,
@@ -2452,6 +2469,9 @@ GR prediction: no such angle exists. Absent in any single-mode GW theory.
 ---
 
 ## Changelog
+- 2026-12-25: Added Part 162 (T92, CLAUDE OPUS 5.5: external review's torque-term source
+  verified -- Newton returns only with G and mass inserted; scalar charge turns on).
+  See `docs/research/torque_source_83i.md`.
 - 2026-11-30: Added Part 161 (T83g, CLAUDE OPUS 5.5: PPN gamma = 1 is ASSUMED, not
   derived -- Part 3 route gives gamma = -1 (sign slip, circular 2.11); Part 73 imports the
   river profile (not a solution of lap phi = 0); Part 112 picks the optical prescription.
