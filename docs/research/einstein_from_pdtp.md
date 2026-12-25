@@ -501,7 +501,7 @@ This is independent of which route derives the LHS. **PASS** [DERIVED]
 | ES-S1 | G_Sakharov(N=6pi) vs G_known | 6.674e-11 | 6.674e-11 | 1.000 | PASS |
 | ES-S2 | N_eff = 6*pi finite and positive | 18.85 | 18.85 | 1.000 | PASS |
 | ES-S3 | Conservation law (Part 72) | 0 | 0 | 1.000 | PASS |
-| ES-S4 | PPN gamma = 1 (Part 73) | 1.0 | 1.0 | 1.000 | PASS |
+| ES-S4 | PPN gamma = 1 (Part 73) | 1.0 | 1.0 | 1.000 | ~~PASS~~ **FAIL** (Part 161 (T83g): was hardcoded; γ from the Lagrangian alone = 0) |
 | ES-S5 | PPN beta = 1 (Part 73) | 1.0 | 1.0 | 1.000 | PASS |
 | ES-S6 | Poisson eq structure | 1.0 | 1.0 | 1.000 | PASS |
 | ES-S7 | G_Jacobson vs G_known | 6.674e-11 | 6.674e-11 | 1.000 | PASS |

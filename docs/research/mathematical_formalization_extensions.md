@@ -521,7 +521,7 @@ equilibrium point `φ₋=π/2`, defining `χ=φ₊+π/2`, the field equation for
 `χ` becomes *identical in form* to the original single-phase equation
 `φ̈=g·sin(ψ−φ)` — the equilibrium shift is a relabeling of the origin,
 not new physics, and every single-phase result (Newton's 1st/2nd law,
-the `1/r` potential, `G=ℏc/m_cond²`, `n=m_cond/m`, PPN `γ=β=1`, Hawking
+the `1/r` potential, `G=ℏc/m_cond²`, `n=m_cond/m`, PPN `γ=β=1` (γ = 1 ASSUMED, not derived — Part 161), Hawking
 temperature, the double-pulsar test, tensor GW propagation, the SU(3)
 Wilson action, string tension, Koide `Q=2/3`, dark-energy `w(z)`) maps
 through this substitution and passes unchanged.

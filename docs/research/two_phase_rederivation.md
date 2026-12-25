@@ -47,7 +47,7 @@ With the redefinition chi = phi_+ + pi/2:
 | S6 | n = m_cond/m | A-Algebraic | Topological (winding), coupling-independent | PASS |
 | S7 | Breathing mode | A-Algebraic | phi_- IS the breathing mode, m^2=g*Phi | PASS |
 | S8 | c_s = c | A-Algebraic | BEC equation, condensate property | PASS |
-| S9 | PPN gamma=1, beta=1 | B-Structural | chi = phi_+ + pi/2 maps to single-phase | PASS |
+| S9 | PPN gamma=1, beta=1 | B-Structural | chi = phi_+ + pi/2 maps to single-phase | PASS (mapping only; γ=1 itself ASSUMED, Part 161 (T83g)) |
 | S10 | Hawking temperature | B-Structural | c_s=c unchanged, acoustic horizon intact | PASS |
 | S11 | Double pulsar | B-Structural | U(1) shift symmetry preserved | PASS |
 | S12 | GW tensor at c | B-Structural | Spin-2 decoupled from spin-0 phi_- | PASS |
@@ -688,6 +688,10 @@ decoupled at the relevant orders. The PPN, Hawking, pulsar, and GW results
 follow from the same structural arguments as single-phase.
 
 ### S9: PPN Parameters gamma=1, beta=1 (Same as GR)
+
+[Part 161 (T83g): the two-phase → single-phase mapping below is valid, but the
+single-phase γ = 1 it inherits is not derived (Part 3's route gives γ = −1). So
+S9 shows two-phase PPN = single-phase PPN, whatever that value is.]
 
 **Claim:** The parameterized post-Newtonian parameters gamma=1, beta=1
 are unchanged by the two-phase extension.

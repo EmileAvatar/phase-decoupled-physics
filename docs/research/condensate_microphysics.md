@@ -91,7 +91,7 @@ Despite the open microscopic question, the framework has produced:
 │                                                                      │
 │  Part 1:   Field equations, Newtonian limit, energy conservation     │
 │  Part 2:   Acoustic metric, superfluid velocity interpretation       │
-│  Part 3:   PPN parameters γ = 1, β = 1                              │
+│  Part 3:   PPN parameters γ = 1, β = 1  [γ=1 assumed, Part 161]     │
 │  Part 4:   G expressed in terms of ρ₀ (up to prefactor 𝒞)           │
 │  Part 5:   Strong-field equivalence principle                         │
 │  Part 6:   GW prediction (E(2) class N₃)                            │
@@ -619,7 +619,7 @@ depend on knowing the microphysics, and which are independent?
 │─────────────────────────────────────│──────────│────────────────────│
 │ Newton's constant G (prefactor 𝒞)   │ YES      │ ρ₀ from micro.     │
 │ Weak-field gravity (Poisson eq.)    │ No       │ Works with any ρ₀  │
-│ PPN parameters (γ=1, β=1)          │ No       │ From acoustic met.  │
+│ PPN parameters (γ=1, β=1)          │ No       │ ASSUMED (Part 161)  │
 │ GW polarization (N₃ class)         │ No       │ From tetrad ext.    │
 │ Double pulsar consistency           │ No       │ From U(1) + tensor  │
 │ Binary pulsar orbital decay         │ No       │ From Einstein eq.   │

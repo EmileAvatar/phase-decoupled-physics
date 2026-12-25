@@ -810,6 +810,8 @@ all follow unchanged.
 
 ### 7.2 PPN Parameters
 
+[Part 161 (T83g): Part 3's route actually gives γ = −1; γ = 1 is assumed in PDTP, not
+derived. This section's inheritance argument is therefore conditional.]
 The PPN parameters γ = 1 and β = 1 were derived in Part 3 (hard_problems.md §2)
 using the acoustic metric / Painlevé-Gullstrand argument. This argument depends
 on:

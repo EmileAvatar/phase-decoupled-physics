@@ -75,7 +75,7 @@ project's own downloaded source rather than cited from memory.]
 **Result (142.4) [PDTP Original, numeric]:** PDTP's tensor-sector deviation
 is **exactly 0** (algebraic identity), which is trivially inside the
 computed empirical bound of 4.13×10⁻¹⁶ by construction — `c_s = c` was
-required for PPN γ=1 from the start (Part 3), not tuned to satisfy
+required for PPN γ=1 from the start (Part 3; that γ=1 is itself assumed, Part 161 (T83g)), not tuned to satisfy
 GW170817 after the fact. Worth stating with the actual number rather than
 leaving as an unquantified assumption.
 

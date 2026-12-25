@@ -270,7 +270,7 @@ result is established).
 | 1 | Coupling Lagrangian g*cos(psi-phi) | Part 1 | Identical (Sec 6, Eq 10) | 1.000 | PASS |
 | 2 | Newtonian limit (F = -g*sin(Delta)*grad(phi)) | Part 1 | Unchanged (Sec 7, KQ1) | 1.000 | PASS |
 | 3 | GR recovery | Part 98/101 | Unchanged (Sec 7, KQ1) | 1.000 | PASS |
-| 4 | PPN gamma | 1 (Part 112) | Unchanged (Sec 7, KQ1) | 1.000 | PASS |
+| 4 | PPN gamma | 1 (Part 112; ASSUMED prescription, Part 161 (T83g)) | Unchanged (Sec 7, KQ1) | 1.000 | PASS (consistency only) |
 | 5 | PPN beta | 1 (Part 112) | Unchanged (Sec 7, KQ1) | 1.000 | PASS |
 | 6 | Vortex winding number (pi_1) | Z (Part 33) | Z, identical group (Sec 7, KQ4) | 1.000 | PASS |
 | 7 | SO(2)=U(1) group homomorphism | Standard Lie theory | Verified (Sec 3, Eq 2) | 1.000 | PASS |

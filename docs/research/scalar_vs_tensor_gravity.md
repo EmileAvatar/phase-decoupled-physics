@@ -320,7 +320,7 @@ non-trivial constraint that the lattice model can be checked against.
 
 5. **Post-Newtonian corrections**
    - Derive the PPN parameters (γ, β) from the full lattice theory
-   - Current scalar theory gives γ = 1 from acoustic metric argument
+   - Current scalar theory gives γ = 1 from acoustic metric argument [Part 161 (T83g): imported river profile; not derived]
    - Full lattice should give both γ = 1 and β = 1
 
 ### 7.3 Long Term (Decisive Test)

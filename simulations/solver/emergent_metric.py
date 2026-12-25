@@ -469,6 +469,21 @@ def derive_kerr_limit():
 # STEP 7: SUDOKU CONSISTENCY TESTS
 # ===========================================================================
 
+def _ppn_gamma_beta_t83g():
+    """T83g (Part 161): gamma from the PDTP Lagrangian alone (flat g_ij, T24)
+    and beta from the isotropic expansion of the ASSUMED Schwarzschild g00.
+    Computed exactly from series coefficients (RECHECK). See t83g_ppn_provenance.py."""
+    import sympy as _sp
+    _u = _sp.symbols('u', positive=True)
+    # gamma: n_light = 1/sqrt(-g00/g_ii), g00 = -(1-2u), g_ii = 1 -> n = 1 + (1+gamma) u
+    _n = _sp.series(1 / _sp.sqrt(1 - 2 * _u), _u, 0, 2).removeO()
+    gamma_L = float(_sp.expand(_n - 1).coeff(_u, 1) - 1)
+    # beta: g00_iso = -((1-u/2)/(1+u/2))^2 = -1 + 2u - 2 beta u^2 + ...
+    _g = _sp.series(-((1 - _u / 2) / (1 + _u / 2)) ** 2, _u, 0, 3).removeO()
+    beta = float(-_sp.expand(_g).coeff(_u, 2) / 2)
+    return gamma_L, beta
+
+
 def run_sudoku_tests(rw):
     """
     Numerical consistency tests for the emergent metric.
@@ -522,15 +537,17 @@ def run_sudoku_tests(rw):
     tests.append(("EM-S4", "r_S(Planck mass) = 2*l_P",
                   ratio_s4, abs(ratio_s4 - 1.0) < 1e-6))
 
-    # EM-S5: gamma_PPN = 1
-    gamma_pdtp = 1.0
-    tests.append(("EM-S5", "gamma_PPN = 1 (Cassini: |gamma-1| < 2.3e-5)",
-                  gamma_pdtp, True))
+    # EM-S5: gamma_PPN = 1  [T83g/Part 161: was hardcoded 1.0/True; the river
+    # profile v = sqrt(2GM/r) giving gamma = 1 is imported, not a solution of
+    # PDTP's lap(phi) = 0. gamma from the Lagrangian alone (flat g_ij) is 0.]
+    gamma_pdtp, beta_iso = _ppn_gamma_beta_t83g()
+    tests.append(("EM-S5", "gamma_PPN = 1 from PDTP L alone (Cassini; Part 161)",
+                  gamma_pdtp, abs(gamma_pdtp - 1.0) < 2.3e-5))
 
-    # EM-S6: beta_PPN = 1
-    beta_pdtp = 1.0
-    tests.append(("EM-S6", "beta_PPN = 1 (perihelion: |beta-1| < 8e-5)",
-                  beta_pdtp, True))
+    # EM-S6: beta_PPN = 1  [T83g: computed from the ASSUMED Schwarzschild g00
+    # in isotropic coordinates -- conditional, inherits the same assumption]
+    tests.append(("EM-S6", "beta_PPN = 1 (perihelion; conditional on assumed metric)",
+                  beta_iso, abs(beta_iso - 1.0) < 8e-5))
 
     # EM-S7: Sonic horizon = Schwarzschild horizon
     # v_r = c at r_H: sqrt(2GM/r_H) = c => r_H = 2GM/c^2

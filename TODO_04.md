@@ -12,7 +12,7 @@
 
 New additions go on top. One line per item. Full details below.
 
-- T83 — Three-Lagrangian audit fixes (CLAUDE.md review) [CLAUDE OPUS 5.5] [IN PROGRESS 7/10, HIGH, filed 2026-09-28 -- 83f DONE (Part 160, 2026-11-07): "8 gluons" -> 8 spin-0 adjoint modes; "Wilson loop action" -> Wilson trace form (site coupling, global symmetry); kappa_GL = sqrt(2)/Type II WITHDRAWN (neutral condensate, lambda_L infinite; Part 36 Eq 5.3 units kg/s); linear confinement/sigma = lattice gauge (Parts 38-41) result; 4 circular kappa checks replaced; ALT E (gauge SU(3)) -> TODO_05 T85; 6/10 Sudoku; 83e DONE (Part 158, 2026-10-17): Part 37 SU(3) L has target SU(3) (pi_1=0) because Re Tr(Psi^dag U) breaks the Z_3 center -> no protected Z_3 vortices (downgraded to CONDITIONAL); 1/9 vortex energy withdrawn (path not in SU(3)), conditional value 2/9; 1+1+1=0 mod 3 (permits Y-junction); alternatives B/C/D kept as postulates (TODO_05 T85); 15/20 Sudoku; 83j DONE (Part 157): phi_- mass m^2 = g*Phi (was 2g*Phi), masses x1/sqrt2, Part 119 observables unchanged, Eq 113.7b coincidence withdrawn, falsifiable_predictions updated (user-approved); 83d DONE (Part 156): G_eff=2G_bare real at equal g but unobservable, link to Newton 3rd-law factor withdrawn (basis convention), G_eff(phi_-)=2sin^2(phi_-); 83c DONE (Part 155): biharmonic corrected to nabla^4 phi_+ - g^2 phi_+ = -g^2 psi, no 1/r at any range, Part 86 short-range-Newton claim withdrawn, Prediction 11 updated (user-approved); 83b DONE (Part 154): Jeans eigenvalue corrected to sqrt(3)*g (inertia-1 slip; instability survives, vacuum stable), same slip found in Part 62 m^2=2g*Phi -> new 83j; 83a DONE (Part 153): S4 Poisson step invalid (erratum), 1/r shape OK from g=0 exterior, but source strength vanishes for confined/locked matter (Eq 153.12) -- new 83i filed to find the offset-maintaining ingredient; U(1) algebra correct; two-phase: Jeans eigenvalue should be sqrt(3)*g not 2*sqrt(2)*g (inertia-2 normalisation inconsistency), "Poisson -> 1/r" step in Part 63 S4 invalid (grad^2 Phi ~ Phi is Yukawa/oscillatory, not Poisson), biharmonic coefficient suspect, G_eff=2G_bare possibly a normalisation artifact; SU(3): Tr(Psi^dag U) not Z_3-invariant so Z_3 vortices not supported as written, "gluons"/"Wilson action" wording lags T70; CLAUDE.md housekeeping; sub-tasks 83a-83h]
+- T83 — Three-Lagrangian audit fixes (CLAUDE.md review) [CLAUDE OPUS 5.5] [IN PROGRESS 8/11, HIGH, filed 2026-09-28 -- 83g DONE (Part 161, 2026-11-30): PPN gamma = 1 is ASSUMED, not derived (Part 3 route gives -1, Part 73 imports the river profile, Part 112 chooses the optical metric); light bending = Goal-1 gap; new 83k (derive gamma = 1: tensor/vector/condensate-sink alternatives); 7/11 Sudoku; 83f DONE (Part 160, 2026-11-07): "8 gluons" -> 8 spin-0 adjoint modes; "Wilson loop action" -> Wilson trace form (site coupling, global symmetry); kappa_GL = sqrt(2)/Type II WITHDRAWN (neutral condensate, lambda_L infinite; Part 36 Eq 5.3 units kg/s); linear confinement/sigma = lattice gauge (Parts 38-41) result; 4 circular kappa checks replaced; ALT E (gauge SU(3)) -> TODO_05 T85; 6/10 Sudoku; 83e DONE (Part 158, 2026-10-17): Part 37 SU(3) L has target SU(3) (pi_1=0) because Re Tr(Psi^dag U) breaks the Z_3 center -> no protected Z_3 vortices (downgraded to CONDITIONAL); 1/9 vortex energy withdrawn (path not in SU(3)), conditional value 2/9; 1+1+1=0 mod 3 (permits Y-junction); alternatives B/C/D kept as postulates (TODO_05 T85); 15/20 Sudoku; 83j DONE (Part 157): phi_- mass m^2 = g*Phi (was 2g*Phi), masses x1/sqrt2, Part 119 observables unchanged, Eq 113.7b coincidence withdrawn, falsifiable_predictions updated (user-approved); 83d DONE (Part 156): G_eff=2G_bare real at equal g but unobservable, link to Newton 3rd-law factor withdrawn (basis convention), G_eff(phi_-)=2sin^2(phi_-); 83c DONE (Part 155): biharmonic corrected to nabla^4 phi_+ - g^2 phi_+ = -g^2 psi, no 1/r at any range, Part 86 short-range-Newton claim withdrawn, Prediction 11 updated (user-approved); 83b DONE (Part 154): Jeans eigenvalue corrected to sqrt(3)*g (inertia-1 slip; instability survives, vacuum stable), same slip found in Part 62 m^2=2g*Phi -> new 83j; 83a DONE (Part 153): S4 Poisson step invalid (erratum), 1/r shape OK from g=0 exterior, but source strength vanishes for confined/locked matter (Eq 153.12) -- new 83i filed to find the offset-maintaining ingredient; U(1) algebra correct; two-phase: Jeans eigenvalue should be sqrt(3)*g not 2*sqrt(2)*g (inertia-2 normalisation inconsistency), "Poisson -> 1/r" step in Part 63 S4 invalid (grad^2 Phi ~ Phi is Yukawa/oscillatory, not Poisson), biharmonic coefficient suspect, G_eff=2G_bare possibly a normalisation artifact; SU(3): Tr(Psi^dag U) not Z_3-invariant so Z_3 vortices not supported as written, "gluons"/"Wilson action" wording lags T70; CLAUDE.md housekeeping; sub-tasks 83a-83h]
 - T81 — Kinematic phase-coherence decomposition of PDTP's own coupling (TFG-inspired MOND retry) [DONE, Part 146, 2026-09-14 -- CONSTRUCTIVE PARTIAL: (1) DERIVED a real, exact PDTP analog of TFG's cos(theta) -- ensemble-averaging psi_i over N particles with von Mises-distributed phase scatter gives EXACTLY <sum sin(psi_i-phi)> = N*R(kappa)*sin(psi_bar-phi), R(kappa)=I_1(kappa)/I_0(kappa) the circular mean resultant length, bounded [0,1], matching TFG's cos(theta) structurally; (2) substituted into PDTP's weak-field reduction gives a genuine new PDTP-Original result, G_eff=G*R(kappa) (coherence-dependent effective Newton's constant); (3) DERIVED NEGATIVE for the actual MOND goal: G_eff=G*R(kappa) is a CONSTANT-coefficient rescaling (R depends only on the source's kinematic spread, not on Phi or its gradient) -- constant-coefficient Poisson equations ALWAYS give inverse-square force law (SymPy-verified for a point mass), never MOND's inverse-linear regime, which in TFG's own mechanism comes specifically from mu depending SELF-REFERENTIALLY on the local acceleration a=|grad(Phi)| (TFG's actual Eq 79, already verified T77) -- R(kappa) as derived has no such feedback; 10/10 Sudoku PASS after RECHECK caught + fixed 2 real bugs (Bessel-function overflow at large kappa; an N/coherence conflation in the G_eff derivation); a structural caveat flagged up front (PDTP's psi is a phase VALUE / internal clock, not a phase GRADIENT / velocity, unlike TFG's construction) -- see docs/research/kinematic_coherence_mond_retry.md]
 - T80 — Electromagnetism-from-geometry (U(1) connection/curvature) as a blueprint for PDTP's EM gap: DONE (Part 147). Gauging the corrected combined-shift symmetry (phi,psi->phi+alpha,psi+alpha together -- the filed "psi alone" wording was not a symmetry, corrected first) forces a real field A into existence with the exact QED-like transformation law, full Lagrangian exactly locally invariant -- Key Question 1 (corrected): YES. But minimal coupling gives A no kinetic term; solving out its resulting non-dynamical constraint reproduces PDTP's ORIGINAL ungauged theta equation exactly (two independent routes agree) -- minimal coupling alone is physically vacuous for PDTP, Key Question 2 answered precisely NO. A postulated Maxwell kinetic term is well-formed but not forced by PDTP's own structure; KK reading inherits the same gap. 13/13 Sudoku PASS. Sharpens (does not overturn) T79 Item 2 and polarization_analogy.md Sec 3.5's open item. [DONE, HIGH]
 - T79 — "Theory of Everything" master equation term-by-term audit vs PDTP: DONE (Parts 148-149). Phase 1: pure explainer, no PDTP content (Part 148). Phase 2: audited all 6 labeled pieces for whether PDTP can change/add to them -- 5/6 have nothing to add (gravity: provenance note only, Sakharov/Trace Theorem, Part 114; gauge fields: already closed negative via T80/Part147; matter/Dirac: genuine gap, Wilson fermions confirmed borrowed scaffold, Part 40; Higgs: no addition + explicit caveat that phi_- "reversed Higgs" must not be conflated with the equation's actual Higgs field, different sector entirely; QM: no addition, cited Part 66's quantum-metric identification + T23's shelved sin^2 term precisely). ONE genuine addition found: Part 53's Koide relation translates exactly into Q(V_ee,V_mumu,V_tautau)=2/3 [DERIVED, Eq 149.2], a real constraint on the Yukawa matrix's charged-lepton eigenvalues (3 free params -> 2), explicitly scoped to leptons only (quark sector confirmed out of scope, Part 122). 9/9 Sudoku PASS (1 RECHECK-caught bug fixed, documented). [DONE, MEDIUM-HIGH]
@@ -3041,7 +3041,7 @@ candidate path to that existing queue; it does not jump ahead of it.
 
 #### [ ] T83. Three-Lagrangian Audit Fixes (CLAUDE.md review) — [CLAUDE OPUS 5.5]
 
-**Status:** IN PROGRESS (7/10: 83a, 83b, 83c, 83d, 83e, 83f, 83j done). Filed 2026-09-28 by **CLAUDE OPUS 5.5** (model ID
+**Status:** IN PROGRESS (8/11: 83a, 83b, 83c, 83d, 83e, 83f, 83g, 83j done; 83h, 83i, 83k open). Filed 2026-09-28 by **CLAUDE OPUS 5.5** (model ID
 `claude-opus-5-5`), from a review of CLAUDE.md's three Lagrangians
 (U(1), two-phase Part 61, SU(3) Part 37). Every sub-task below should be
 worked by, and marked with, the model that does it.
@@ -3222,8 +3222,38 @@ session scratchpad; move it into `simulations/solver/` as part of 83b.
   su3_dim_transmutation S5 (7/8), t47 T11 (11/12); 23 non-ASCII daggers
   removed. ~20 docs tagged + glossary. CLAUDE.md wording queued for 83h.
   See `docs/research/su3_wording_audit.md`.
-- [ ] **83g** — Scalar-gravity / PPN γ = 1 provenance check (finding 9);
+- [x] **83g** — Scalar-gravity / PPN γ = 1 provenance check (finding 9);
   cross-reference T24/T75, Part 12, Part 112.
+  **DONE (Part 161, 2026-11-30) — CLAUDE OPUS 5.5. 7/11 Sudoku** (4
+  contradictions = the failed routes + the gap). **γ = 1 is ASSUMED, not
+  derived.** Part 3: one density factor with κ = −2 gives γ = −1 (sign slip;
+  conformally flat = Nordström, no light bending); its §2.11 κ = −2
+  "derivation" is circular (isotropic Schwarzschild admits no single
+  factor). Part 73: river inflow √(2GM/r) imported; PDTP's vacuum ∇²φ = 0
+  gives v ∝ 1/r² (second order), and φ ∝ √r is not a solution. Part 112: γ
+  set by the g_ij choice (0 / ½ / 1). T24 stands: scalar PDTP ≠ γ = 1. RECHECK:
+  hardcoded γ/β passes replaced in emergent_metric (9/10) and
+  einstein_from_pdtp (9/10; ES-S3 conservation also hardcoded, FLAGGED);
+  t8_ppn_tan relabelled. 15 docs tagged. falsifiable_predictions: no γ = 1
+  dependence found. See `docs/research/ppn_provenance_audit.md`.
+- [ ] **83k** — (NEW, filed by 83g — CLAUDE OPUS 5.5) Derive γ = 1, i.e.
+  g_ij = δ_ij/(−g₀₀) at 1PN, from a Lagrangian. Alternatives (keep all open):
+  (1) tensor sector — Part 12 tetrad done properly (currently inherits
+  Part 3); (2) vector field / disformal coupling (TeVeS route, T75);
+  (3) condensate sink — the river profile needs matter to absorb
+  condensate (∇·v ≠ 0); may tie to 83i (offset mechanism) and TODO_05 T89
+  (Adler drift). Adds structure → plan-first + user approval. Goal-1
+  critical (light bending, Shapiro delay). Also: RECHECK einstein_from_pdtp
+  ES-S3 (hardcoded conservation pass).
+  **PLAN DRAFTED 2026-11-30 (saved for later, NOT yet approved):**
+  `C:\pdtpProject\instruction_t83k.md` (project root, outside the repo).
+  Key points: Part 12's tensor sector adds the Palatini (= Einstein-Hilbert)
+  action by hand, so alternative (1) becomes "can the condensate INDUCE it"
+  (Sakharov, Parts 83/114). All three alternatives reduce to: something must
+  treat time and space differently (tensor / preferred time direction /
+  √r profile). Order: Step 0 common PPN harness (γ, β, α₁, α₂) → (b) condensate
+  4-velocity as TeVeS-like vector (no new field) → (c) sink, joint with 83i →
+  (a) induced tensor. User paused this for a more urgent task.
 - [ ] **83h** — CLAUDE.md housekeeping (finding 10 + U(1) stiffness
   units, finding 1). Per CLAUDE.md rules: edit only once T83 is DONE,
   root and github-repo copies in the same pass.
@@ -3233,7 +3263,9 @@ session scratchpad; move it into `simulations/solver/` as part of 83b.
   "8 gluons" → 8 spin-0 adjoint modes; "Wilson loop action" → Wilson
   trace form (site coupling); remove "κ_GL = √2 (Type II) … Abrikosov flux
   tubes form in both condensates" → confinement/σ from the lattice gauge
-  model; Sudoku step 4 ψ̈ = −2φ̈₊; two-phase L shown with kinetic terms.
+  model; Sudoku step 4 ψ̈ = −2φ̈₊; two-phase L shown with kinetic terms;
+  83g (Part 161): note under Goal 1 that light bending (PPN γ = 1) is
+  currently ASSUMED, not derived.
 
 **Cross-check with:** Parts 61-63, 100, 112, 140 (T70), T24, T75, T77.
 

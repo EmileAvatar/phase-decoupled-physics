@@ -137,7 +137,7 @@ look structurally *better positioned* than TeVeS ever was, not merely
 a separately-tuned vector kinetic term to survive lensing constraints even
 *before* GW170817, and required retreating to a shrinking parameter corner
 afterward. PDTP's tensor-sector `c_s = c` is a single pre-existing
-identity, forced by an unrelated requirement (PPN γ=1) years before
+identity, forced by an unrelated requirement (PPN γ=1, itself assumed — Part 161 (T83g)) years before
 GW170817 was ever relevant, with no tunable parameter involved at all. The
 comparison is not "PDTP is like a survived TeVeS variant" — it is that
 PDTP never had the kind of fine-tuning problem TeVeS's vector field

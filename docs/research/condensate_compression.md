@@ -344,7 +344,7 @@ at the Sun's surface.
 
 If the nonlinear PDTP dynamics (many-vortex collective field, beyond
 linearization) naturally produce v = sqrt(2GM/r), then:
-- gamma = 1, lensing = 1.75", PDTP matches GR exactly.
+- gamma = 1, lensing = 1.75", PDTP matches GR exactly. [Part 161 (T83g): conditional on the imported river profile]
 
 If they do not:
 - PDTP needs SU(3) (Part 75) or another mechanism for lensing.

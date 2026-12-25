@@ -2131,6 +2131,13 @@ Also re-cited by Part 158: Mermin (1979) (P90), Kosterlitz & Thouless (1973).
 - **Description:** τ/B(p → e⁺π⁰) > 2.4×10³⁴ yr (90% CL).
 - **Used in:** `quark_lepton_twist_note.md` §2.3, §3.3.
 
+#### Part 161 (T83g) sources
+- [Nordström's theory of gravitation — Wikipedia](https://en.wikipedia.org/wiki/Nordstr%C3%B6m%27s_theory_of_gravitation) (#371, verified 2026-11-30)
+- [Gullstrand–Painlevé coordinates — Wikipedia](https://en.wikipedia.org/wiki/Gullstrand%E2%80%93Painlev%C3%A9_coordinates) (re-cited, verified)
+- [Parameterized post-Newtonian formalism — Wikipedia](https://en.wikipedia.org/wiki/Parameterized_post-Newtonian_formalism) (re-cited, verified)
+- Visser (1998), https://arxiv.org/abs/gr-qc/9712010 (re-cited, verified); Hamilton & Lisle (2008) *Am. J. Phys.* 76, 519; Nordström (1913) *Ann. Phys.* 42, 533; Will (2014) *Living Rev. Relativ.* 17, 4 (citations)
+- **Used in:** `ppn_provenance_audit.md`.
+
 #### T89 / T90 sources (2026-11-30)
 - P133: Klebanoff, A. (2001), "π in the Mandelbrot Set", *Fractals* 9(4), 393–402, https://doi.org/10.1142/S0218348X01000828 (redirects to World Scientific, which blocks automated checks); PDF https://www.doc.ic.ac.uk/~jb/teaching/jmc/pi-in-mandelbrot.pdf (verified)
 - P134: Edgar, G., heuristic for Boll's π, https://people.math.osu.edu/edgar.2/piand.html (verified)

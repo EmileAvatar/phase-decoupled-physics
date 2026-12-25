@@ -5,7 +5,12 @@
 **Script:** `simulations/solver/t8_ppn_tan.py`
 **Log:** `simulations/solver/outputs/ppn_tan_<ts>.txt`
 **SymPy:** 5/5 PASS | **Sudoku:** 12/12 PASS
-**Verdict:** γ = 1 from optical metric (g_ij = n²δ_ij) [DERIVED]; β = 1 from
+> **Part 161 (T83g):** γ = 1 here is an **[ASSUMED] prescription**, not a derivation. With
+> g₀₀ = −α² fixed, the spatial metric is a *choice*: flat gives γ = 0, acoustic
+> γ = ½, optical γ = 1. The Lagrangian does not select one (`t83g_ppn_provenance.py`
+> S6–S9). See [ppn_provenance_audit.md](ppn_provenance_audit.md).
+
+**Verdict:** γ = 1 from optical metric (g_ij = n²δ_ij) [DERIVED → ASSUMED prescription, Part 161]; β = 1 from
 isotropic gauge [DERIVED]; tan corrections are sub-leading (< 1% of Cassini
 bound). PDTP is consistent with all PPN constraints given the optical metric.
 
@@ -25,7 +30,8 @@ compression (Part 101) gives γ = 1/2, still ruled out by Cassini.
 
 **This Part's finding:** PDTP's own refractive index n = 1/α points directly
 to the correct spatial metric. The **optical metric** g_ij = n²δ_ij gives
-exactly γ = 1. This isn't an ad hoc fix — it's the standard choice for a
+exactly γ = 1. [Part 161: it *is* a choice — the one that reproduces GR — not
+a consequence of the Lagrangian.] This isn't an ad hoc fix — it's the standard choice for a
 medium with refractive index n, and n = 1/α is already derived from the PDTP
 Lagrangian. The tan framework doesn't add new corrections at measurable order.
 
@@ -90,7 +96,7 @@ This predicts 1.3125 arcsec light deflection — ruled out by Cassini.
 
 ### 2.3 Optical metric — γ = 1
 
-**Eq 112.4** [DERIVED, SymPy S1]:
+**Eq 112.4** [ASSUMED prescription (Part 161); arithmetic SymPy-checked, S1]:
 ```
 g_ij = n² δ_ij = (1/α²) δ_ij   →   γ = 1
 ```

@@ -623,8 +623,8 @@ where v_i = (hbar/m_cond) d_i phi (single-phase) or d_i phi_+ (two-phase).
 - **73.6** g_0r = sqrt(2GM/r) [DERIVED]
 - **73.7** r_H = 2GM/c^2 (sonic horizon = Schwarzschild) [DERIVED]
 - **73.8** v_i = (hbar/m_cond) d_i phi_+ (two-phase: only gravity mode) [PDTP Original]
-- **73.9** gamma_PPN = 1 [DERIVED, matches Cassini bound]
-- **73.10** beta_PPN = 1 [DERIVED, matches perihelion bound]
+- **73.9** gamma_PPN = 1 [CONDITIONAL, Part 161 (T83g): needs the imported river profile 73.4; Part 3's route gives -1; Lagrangian alone gives 0]
+- **73.10** beta_PPN = 1 [CONDITIONAL on the same assumed metric, Part 161 (T83g)]
 - **73.11** v_r = -sqrt(2GM/r) (Kerr radial) [DERIVED]
 - **73.12** v_phi = a_J c sin(theta)/r (frame-dragging) [DERIVED, Doran 2000]
 - **73.13** r_H = GM/c^2 + sqrt(G^2M^2/c^4 - a_J^2) (Kerr horizon) [DERIVED]
@@ -1605,6 +1605,25 @@ external, no-go-compatible). C4 update in `docs/research/hierarchy_problem_refra
 
 ---
 
+### Part 161 additions (T83g: PPN gamma = 1 provenance audit -- CLAUDE OPUS 5.5):
+
+**Source:** Part 161 (2026-11-30), `simulations/solver/t83g_ppn_provenance.py`,
+`docs/research/ppn_provenance_audit.md`.
+
+| Eq # | Equation / result | Tag | Notes |
+|------|-------------------|-----|-------|
+| 161.2 | one density factor (1+kappa U), kappa = -2 -> g_ij = 1-2U -> gamma = -1 | [NEGATIVE] | Part 3 route: conformally flat (Nordstrom), no light bending |
+| 161.3 | isotropic Schwarzschild g00 = -1+2U, g_ij = 1+2U: no single kappa | [DERIVED] | Part 3 2.11 'kappa = -2' derivation circular |
+| 161.4 | lap(1/r) = 0; lap(r^(1/2)) = 3/(4 r^(3/2)) != 0 | [DERIVED, VERIFIED] | PDTP vacuum flow ~1/r^2; river profile (Part 73) imported |
+| 161.5 | gamma = 0 / 1/2 / 1 for g_ij = delta, delta/alpha, delta/alpha^2 | [DERIVED] | gamma set by the g_ij prescription; Part 112 = ASSUMED choice |
+| 161.R | PPN gamma = 1 in PDTP | [ASSUMED] | not derived; Lagrangian alone gives 0 (T24); alternatives -> TODO_04 83k |
+
+**Conclusion (Part 161):** 7/11 Sudoku (4 contradictions = failed routes + the gap).
+Hardcoded gamma/beta passes replaced in emergent_metric, einstein_from_pdtp.
+Closes TODO_04 T83 sub-task 83g; opens 83k.
+
+---
+
 ### Part 160 additions (T83f: SU(3) wording + kappa_GL audit -- CLAUDE OPUS 5.5):
 
 **Source:** Part 160 (2026-11-07), `simulations/solver/t83f_su3_wording.py`,
@@ -2433,6 +2452,11 @@ GR prediction: no such angle exists. Absent in any single-mode GW theory.
 ---
 
 ## Changelog
+- 2026-11-30: Added Part 161 (T83g, CLAUDE OPUS 5.5: PPN gamma = 1 is ASSUMED, not
+  derived -- Part 3 route gives gamma = -1 (sign slip, circular 2.11); Part 73 imports the
+  river profile (not a solution of lap phi = 0); Part 112 picks the optical prescription.
+  Light bending is a Goal-1 gap; alternatives in TODO_04 83k). See
+  `docs/research/ppn_provenance_audit.md`.
 - 2026-11-07: Added Part 160 (T83f, CLAUDE OPUS 5.5: "8 gluons" -> 8 spin-0
   adjoint modes; "Wilson loop action" -> Wilson trace form, site coupling, global
   symmetry; kappa_GL = sqrt(2) / Type II WITHDRAWN (neutral condensate; Part 36 Eq 5.3

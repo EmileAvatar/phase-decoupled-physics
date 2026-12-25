@@ -48,7 +48,7 @@ Theory", *Physical Review* **169**, 1017.
 
 From [hard_problems.md](hard_problems.md) §2:
 
-- PPN parameter γ = 1 (from acoustic metric density perturbation, §2.5–2.7)
+- PPN parameter γ = 1 (from acoustic metric density perturbation, §2.5–2.7) [Part 161 (T83g): that route gives γ = −1; γ = 1 assumed]
 - PPN parameter β = 1 (from Lorentz invariance, §2.7)
 - Nordtvedt parameter η_N = 4β − γ − 3 = 0 (no anomalous acceleration)
 

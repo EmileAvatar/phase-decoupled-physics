@@ -718,6 +718,14 @@ Normalizing: g₀₀ = −(1 + κU_N) and gᵢⱼ = (1 + κU_N)δᵢⱼ.
 For PPN identification, we need g₀₀ = −(1 − 2U_N), which requires κ = −2.
 Then the spatial perturbation is also −2U_N, giving γ = 1.
 
+> **ERRATUM — Part 161 (T83g), CLAUDE OPUS 5.5, 2026-11-30.** With κ = −2,
+> g_ij = (1 − 2U_N)δ_ij. Comparing with the PPN form (1 + 2γU_N)δ_ij gives
+> **γ = −1**, not +1 (SymPy, `t83g_ppn_provenance.py` S1). One density factor
+> multiplying both g₀₀ and g_ij makes the metric conformally flat: that is
+> Nordström's scalar gravity, which has γ = −1 and **no light bending at all**.
+> Isotropic Schwarzschild cannot be written this way: its g₀₀ and g_ij
+> perturbations have opposite sign (S2). See [ppn_provenance_audit.md](ppn_provenance_audit.md).
+
 The equation of state parameter κ = −2 means:
 
 ```
@@ -736,6 +744,7 @@ self-gravitating condensate:
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │  γ_PDTP = 1     (to the extent that κ = −2 is exact)           │
+│  [WITHDRAWN Part 161: this route gives γ = −1; see erratum]    │
 │  β_PDTP = 1     (the cos potential is symmetric → no           │
 │                   preferred-frame effects)                       │
 │                                                                 │
@@ -845,6 +854,13 @@ mechanism (§2.8) provides an independent guarantee that |γ − 1| is
 negligibly small at solar system scales, regardless of κ.
 
 ### 2.11 Derivation of κ = −2 from First Principles
+
+> **ERRATUM — Part 161 (T83g):** this section is circular. Argument 1 starts from
+> Schwarzschild in Painlevé–Gullstrand form (γ = 1 built in) with an *imported*
+> river flow v = √(2GM/r), which is not a solution of PDTP's vacuum equation
+> ∇²φ = 0 (S4; PDTP's own flow falls as 1/r², S5). Argument 2 re-expresses the
+> result as one density factor κ = −2, which cannot represent isotropic
+> Schwarzschild (S2). γ = 1 is therefore **assumed**, not derived. See [ppn_provenance_audit.md](ppn_provenance_audit.md).
 
 **PDTP Original (builds on established analogue gravity results).** The
 parameter κ was introduced in §2.6 as the proportionality constant in

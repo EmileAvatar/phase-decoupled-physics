@@ -416,6 +416,7 @@ def derive_gp_bernoulli(rw):
     rw.print("    v = sqrt(2GM/r),  n = n_0  (uniform)")
     rw.print("    Check: c^2*u + c^2 - c^2*u = c^2   OK")
     rw.print("    Acoustic metric: PG Schwarzschild -> gamma=1 -> theta=1.75\"")
+    rw.print("    [T83g/Part 161: PG needs an imported river profile; not derived]")
     rw.print("")
     rw.print("  BOTH solutions are self-consistent Bernoulli equilibria.")
     rw.print("")

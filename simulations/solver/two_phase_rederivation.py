@@ -740,8 +740,9 @@ def verify_ppn_parameters():
 
     # Step 1: Single-phase PPN result
     steps.append(derivation_step(
-        "[VERIFIED] Single-phase PDTP: gamma=1, beta=1 (Part 3)",
-        "Source: Will (2014); PDTP derives same values as GR"))
+        "[ASSUMED] Single-phase PDTP: gamma=1, beta=1 (Part 3) -- T83g/Part 161:"
+        " Part 3's route gives gamma=-1; gamma=1 is a prescription, not derived",
+        "Source: Will (2014); this check verifies only the two-phase->single-phase MAPPING"))
 
     # Step 2: phi_+ field equation at equilibrium
     steps.append(derivation_step(
@@ -781,7 +782,7 @@ def verify_ppn_parameters():
            "FAIL: trig identity residual = {}".format(identity))
 
     return VerificationResult(
-        label="S9: PPN gamma=1, beta=1 (same as GR)",
+        label="S9: two-phase PPN = single-phase PPN (mapping; gamma=1 itself ASSUMED, Part 161)",
         passed=passed, message=msg, steps=steps)
 
 

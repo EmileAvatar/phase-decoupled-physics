@@ -174,6 +174,13 @@ the velocity of an object in free-fall from infinity. This is the standard
 **Source:** Hamilton, A. J. S. and Lisle, J. P. (2008), "The river model
 of black holes", *Am. J. Phys.*, 76, 519. [ESTABLISHED]
 
+> **Part 161 (T83g):** Eq 73.4 is **imported**, not derived. PDTP's own static vacuum
+> equation ∇²φ = 0 gives φ ∝ 1/r and a flow falling as 1/r² (v² ∝ r⁻⁴, second
+> order in U). The river profile v ∝ r^(−1/2) needs φ ∝ √r, which is not a
+> vacuum solution (∇²√r = 3/(4r^(3/2)) ≠ 0). So γ = 1, β = 1 below hold *if*
+> the condensate flows like the river model, and PDTP does not yet derive that.
+> See [ppn_provenance_audit.md](ppn_provenance_audit.md).
+
 ### 3.3 The Painleve-Gullstrand Line Element
 
 Substituting v_r = -sqrt(2GM/r) into the conformally rescaled acoustic metric:
@@ -391,7 +398,7 @@ Since the PG metric IS the Schwarzschild metric (just in different coordinates),
 and Schwarzschild has gamma = 1, beta = 1, the PDTP acoustic metric inherits:
 
 ```
-gamma_PDTP = 1                                                     ... (73.9)
+gamma_PDTP = 1                                                     ... (73.9)   [CONDITIONAL on Eq 73.4 -- Part 161]
 beta_PDTP = 1                                                      ... (73.10)
 ```
 
@@ -616,7 +623,7 @@ Script: `simulations/solver/emergent_metric.py`, function `derive_painleve_gulls
 
 1. **Closed-form g_mu_nu** from the condensate phase field phi [DERIVED]
 2. **Exact Schwarzschild** in Painleve-Gullstrand coordinates [DERIVED]
-3. **PPN: gamma = 1, beta = 1** (all solar system tests satisfied) [DERIVED]
+3. **PPN: gamma = 1, beta = 1** (all solar system tests satisfied) [DERIVED] [Corrected Part 161 (T83g): CONDITIONAL on the imported river profile, Eq 73.4]
 4. **Sonic horizon = Schwarzschild radius** (exact) [DERIVED]
 5. **Hawking temperature** from acoustic horizon [DERIVED]
 6. **Kerr metric** from rotational condensate flow [DERIVED]

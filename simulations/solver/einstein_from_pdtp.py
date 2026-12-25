@@ -677,6 +677,21 @@ def bianchi_identity_check(rw):
 # STEP 8: SUDOKU TESTS
 # ===========================================================================
 
+def _ppn_gamma_beta_t83g():
+    """T83g (Part 161): gamma from the PDTP Lagrangian alone (flat g_ij, T24)
+    and beta from the isotropic expansion of the ASSUMED Schwarzschild g00.
+    Computed exactly from series coefficients (RECHECK). See t83g_ppn_provenance.py."""
+    import sympy as _sp
+    _u = _sp.symbols('u', positive=True)
+    # gamma: n_light = 1/sqrt(-g00/g_ii), g00 = -(1-2u), g_ii = 1 -> n = 1 + (1+gamma) u
+    _n = _sp.series(1 / _sp.sqrt(1 - 2 * _u), _u, 0, 2).removeO()
+    gamma_L = float(_sp.expand(_n - 1).coeff(_u, 1) - 1)
+    # beta: g00_iso = -((1-u/2)/(1+u/2))^2 = -1 + 2u - 2 beta u^2 + ...
+    _g = _sp.series(-((1 - _u / 2) / (1 + _u / 2)) ** 2, _u, 0, 3).removeO()
+    beta = float(-_sp.expand(_g).coeff(_u, 2) / 2)
+    return gamma_L, beta
+
+
 def run_sudoku_tests(rw):
     """
     10 Sudoku consistency tests for Part 74.
@@ -705,14 +720,17 @@ def run_sudoku_tests(rw):
                    0.0, 0.0, 1.0, True))
 
     # --- ES-S4: PPN gamma = 1 (inherited from Part 73) ---
-    gamma_ppn = 1.0
-    tests.append(("ES-S4", "PPN gamma = 1 (Part 73)",
-                   gamma_ppn, 1.0, 1.0, True))
+    # T83g/Part 161: was hardcoded True. Part 73's gamma = 1 rests on an imported
+    # river profile; gamma from the PDTP Lagrangian alone is 0 (T24).
+    gamma_ppn, beta_ppn = _ppn_gamma_beta_t83g()
+    tests.append(("ES-S4", "PPN gamma = 1 from PDTP L alone (Part 161)",
+                   gamma_ppn, 1.0, gamma_ppn / 1.0, abs(gamma_ppn - 1.0) < 2.3e-5))
 
-    # --- ES-S5: PPN beta = 1 (inherited from Part 73) ---
-    beta_ppn = 1.0
-    tests.append(("ES-S5", "PPN beta = 1 (Part 73)",
-                   beta_ppn, 1.0, 1.0, True))
+    # --- ES-S5: PPN beta = 1 (computed; conditional on assumed Schwarzschild g00) ---
+    # NOTE (T83g): ES-S3 above is also a hardcoded True (conservation law);
+    # flagged for a RECHECK pass, not changed here (outside 83g scope).
+    tests.append(("ES-S5", "PPN beta = 1 (Part 73; conditional, Part 161)",
+                   beta_ppn, 1.0, beta_ppn / 1.0, abs(beta_ppn - 1.0) < 8e-5))
 
     # --- ES-S6: Poisson equation from PDTP field equation ---
     # PDTP: nabla^2 phi = g*sin(psi-phi) ~ g*(psi-phi)

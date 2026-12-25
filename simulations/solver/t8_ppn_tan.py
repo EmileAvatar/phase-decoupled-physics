@@ -11,7 +11,7 @@
 #   112.1  PPN metric: g_00 = -(1-2U), g_ij = (1+2*gamma*U)delta_ij  [TEXTBOOK]
 #   112.2  gamma_scalar(U(1)) = 0            [Part 103, Bergmann-Wagoner, ESTABLISHED]
 #   112.3  gamma_acoustic = 1/2  (g_ij ~ n delta_ij, Part 101)        [ESTABLISHED]
-#   112.4  gamma_optical = 1    (g_ij = n^2 delta_ij)                 [DERIVED]
+#   112.4  gamma_optical = 1    (g_ij = n^2 delta_ij)    [ASSUMED prescription, Part 161]
 #   112.5  Tan correction: Delta_gamma_2PN = (8/3)(U/c^2) -> <1e-10   [DERIVED]
 #   112.6  beta = 1 from Schwarzschild isotropic (gauge + Part 73)    [DERIVED]
 #   112.7  Cassini: |gamma-1| < 2.3e-5 -> only gamma_optical=1 passes [CONSTRAINT]
@@ -178,7 +178,7 @@ def step2_gamma_table(rw):
     Compute gamma for the three PDTP spatial metric prescriptions.
     Eq 112.2: gamma_scalar = 0  [Part 103, Bergmann-Wagoner]
     Eq 112.3: gamma_acoustic = 1/2  [Part 101, condensate compression]
-    Eq 112.4: gamma_optical = 1     [n^2 spatial metric, DERIVED]
+    Eq 112.4: gamma_optical = 1     [n^2 spatial metric, ASSUMED prescription -- Part 161]
     """
     rw.section("Step 2 -- gamma for three PDTP prescriptions")
 
@@ -187,7 +187,7 @@ def step2_gamma_table(rw):
     rows = [
         ('scalar',   'g_ij = delta_ij',       'Part 103 (Bergmann-Wagoner)'),
         ('acoustic', 'g_ij = n * delta_ij',   'Part 101 (condensate compression)'),
-        ('optical',  'g_ij = n^2 * delta_ij', 'Eq 112.4 [DERIVED]'),
+        ('optical',  'g_ij = n^2 * delta_ij', 'Eq 112.4 [ASSUMED presc.]'),
     ]
 
     rw.w("{:>12}  {:>24}  {:>6}  {}".format(
@@ -205,7 +205,7 @@ def step2_gamma_table(rw):
 
     rw.w("")
     rw.w("Only the OPTICAL metric (g_ij = n^2 delta_ij) passes the Cassini")
-    rw.w("constraint.  This is Eq 112.4 [DERIVED].")
+    rw.w("constraint.  This is Eq 112.4 [ASSUMED prescription; T83g/Part 161].")
     rw.w("Physical basis: the optical metric is the standard choice for")
     rw.w("light propagation in a medium with refractive index n.")
     rw.w("n^2 = 1/alpha^2 = 1/(1-2U/c^2) ~ 1 + 2U/c^2 in weak field")
@@ -533,11 +533,11 @@ def step8_sudoku(rw, r1, r2, r3, r4, r5, r6):
         abs(r2["acoustic"]["gamma"] - 0.5) < 1.0e-12)
 
     # S03: gamma_optical = 1.0
-    chk("S03 gamma_optical = 1.0  (optical metric, Eq 112.4)",
+    chk("S03 gamma_optical = 1.0  (optical PRESCRIPTION, assumed -- Part 161)",
         abs(r2["optical"]["gamma"] - 1.0) < 1.0e-12)
 
     # S04: only optical metric passes Cassini
-    chk("S04 Only optical gamma=1 passes Cassini",
+    chk("S04 Only the optical prescription passes Cassini (choice, not derived)",
         r2["optical"]["cassini_ok"] and
         not r2["scalar"]["cassini_ok"] and
         not r2["acoustic"]["cassini_ok"])
@@ -613,7 +613,7 @@ def main():
     rw.w("gamma:")
     rw.w("  scalar (Part 103):   0.0   FAILS Cassini / Eddington 1919")
     rw.w("  acoustic (Part 101): 0.5   FAILS Cassini")
-    rw.w("  optical n^2 (Eq 112.4): 1.0  PASSES Cassini [DERIVED]")
+    rw.w("  optical n^2 (Eq 112.4): 1.0  PASSES Cassini [ASSUMED prescription, Part 161]")
     rw.w("  tan correction at 2PN: {:.1e}  <<  Cassini {:.1e} [NEGLIGIBLE]".format(
         r3["delta_gamma_2PN"], r3["cassini_bound"]))
     rw.w("")
@@ -621,7 +621,7 @@ def main():
     rw.w("  areal gauge:    0.0  (coordinate artefact)")
     rw.w("  isotropic gauge: 1.0  [DERIVED, Eq 112.6]  PASSES LLR")
     rw.w("")
-    rw.w("Key result [Eq 112.4, DERIVED]:")
+    rw.w("Key result [Eq 112.4, ASSUMED prescription -- Part 161]:")
     rw.w("  g_ij = n^2 delta_ij = (1/alpha^2) delta_ij is the PDTP optical metric.")
     rw.w("  n^2 = 1/(1-2u) ~ 1 + 2u -> gamma = 1 at 1PN.  Naturally PDTP-motivated.")
     rw.w("  This is the spatial metric that completes the PDTP metric to full GR.")
