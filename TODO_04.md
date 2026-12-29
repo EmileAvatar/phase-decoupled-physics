@@ -4003,6 +4003,7 @@ pdtp_findings_summary.md rows (Newtonian 1/r → shape only; PPN γ = 1 → assu
 - Observed: β = 0.277° ± 0.057° (ACT×Planck, ~4.9σ); combined with POSSUM 0.282° ± 0.056° (5.0σ);
   radio alone 0.48° ± 0.35° at z ≈ 0.5 → a rotation accumulated in the last ~5 Gyr is favoured.
 - Prediction 17 (static vacuum → θ_CB = 0) is in tension at ~5σ (conditional prediction).
+  **Revised 2026-12-29 (98d, user-approved):** case SA β_CMB ≈ 0.0029°×C, ratio 0.58; case SB ≈ 0.
 - Candidate: φ₋ rolling (Part 119) with an axion-type coupling (Part 159): β = (αC/4π)Δφ₋,
   needs C·Δφ₋ ≈ 8.5 ± 1.7 rad. Gap: no derived φ₋ roll in radians (Part 87 ~1e-70 rad is a
   static placeholder; T51's 1.55 rad is a rejected probe; Part 119 slow roll not converted) —
@@ -4011,7 +4012,7 @@ pdtp_findings_summary.md rows (Newtonian 1/r → shape only; PPN γ = 1 → assu
   in writing before a plan is formed; plan approved before any derivation.
 - Sub-steps (see Result below): [x] 98a forced checklist written (2026-12-29, `docs/research/t98_birefringence_forced_checklist.md`); [x] 98b plan approved (user, 2026-12-29); [ ] 98c derivation/script;
   [x] 98c derivation/script DONE 2026-12-29 (Part 164, `t98_birefringence_roll.py`, 13/17;
-  `birefringence_phi_minus_roll.md`); [ ] 98d Prediction 17 consequences (approval needed).
+  `birefringence_phi_minus_roll.md`); [x] 98d Prediction 17 revised 2026-12-29 (user-approved).
 - **Result (Part 164):** PARTIAL/CONDITIONAL. Scenario SA (φ₋ = all dark energy): δ_i = 0.8635 rad,
   w₀ = −0.897, Δφ₋(since z = 1090) = 0.0859 rad, C = 98.7, g_φγ = 1.66×10⁻²⁰ GeV⁻¹ (≪ CAST).
   Tomography R = 0.58 (0.51–0.59 over all masses, both scenarios), C- and f-independent but generic

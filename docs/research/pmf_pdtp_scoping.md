@@ -358,7 +358,9 @@ from: axion-like early-dark-energy and quintessence models, which can produce
   (only needed if such an epoch appears); the helical-vs-non-helical point
   (moot while N ≪ 1).
 - **Birefringence statement:** added as Prediction 17 in
-  `falsifiable_predictions.md` (user-approved 2026-11-07).
+  `falsifiable_predictions.md` (user-approved 2026-11-07). **Revised 2026-12-29 (Part 164,
+  `birefringence_phi_minus_roll.md`):** the static-vacuum θ = 0 form is superseded; if φ₋ is the
+  dark energy it rolls 0.086 rad since recombination, so β = 0.0029°×C.
 
 ---
 

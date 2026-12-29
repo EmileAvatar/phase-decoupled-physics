@@ -1194,91 +1194,117 @@ probed is the spacetime phase field itself); no direct SM coupling.
 
 ---
 
-## Prediction 17: Zero Cosmic Birefringence from the Locked PDTP Vacuum (conditional)
+## Prediction 17: Cosmic Birefringence from φ₋ — Size Set by C, Shape by Thawing (conditional; revised Part 164)
 
-**Added 2026-11-07 with user approval** (Part 159, TODO_05 T84, CLAUDE OPUS 5.5).
-**Conditional:** this applies only *if* PDTP's phase couples to photons at
-all. PDTP as written has no φ–photon coupling, and then the prediction is
-trivially θ_CB = 0.
+**Added 2026-11-07 with user approval** (Part 159, TODO_05 T84). **Revised 2026-12-29 with user
+approval** (Part 164, TODO_04 T98, CLAUDE OPUS 5.5). The original "θ_CB = 0 from a static vacuum"
+assumed the φ₋ displacement ~10⁻⁷⁰ rad, an underived placeholder. Part 164 shows that this
+placeholder is incompatible with φ₋ being the dark energy, so the prediction is restated for
+both possibilities.
+
+**Conditional:** this applies only *if* a PDTP phase couples to photons through the axion-type
+term (Part 159, option c; the only option of three that keeps PDTP's shift symmetry). PDTP as
+written has no photon coupling (C = 0), and then β = 0.
 
 ### What PDTP predicts
 
-Of the lowest-order φ–photon couplings, only the axion-type term keeps PDTP's
-shift symmetry φ → φ + c (Part 159 §2–3; εFF is a total derivative). For
-that coupling, the isotropic rotation of CMB polarization since recombination is
+The rotation of the polarization plane for light from a source at redshift z is
 
 ```
-[DERIVED, SymPy VERIFIED]
-  theta_CB = (alpha C / 4 pi) * Delta_phi(since recombination)       (Eq. F.29)
-  independent of the coupling scale f_phi (it cancels)
+[DERIVED, SymPy VERIFIED, Part 159 Eq 159.10]
+  beta(z) = (alpha C / 4 pi) * [phi_-(today) - phi_-(z)]            (Eq. F.29)
 ```
 
 $$
-\theta_{\rm CB} = \frac{\alpha C}{4\pi}\,\Delta\phi_{\rm since\ rec}
+\beta(z) = \frac{\alpha C}{4\pi}\,\Delta\phi_-(0\to z)
 $$
 
-PDTP's locked vacuum is static: the homogeneous mode obeys
-φ̈ + 3Hφ̇ = Σgᵢ sin(ψᵢ − φ), which vanishes once locked, and any φ̇ redshifts
-away as a⁻³. φ₋ sits at π/2 with displacement ~10⁻⁷⁰ rad (Part 87). Hence:
+φ₊ (gravity) is locked and static (Eq. F.30), so only φ₋ can contribute. Part 164 computed the
+φ₋ roll by integrating its field equation in an expanding universe, using PDTP's stiffness
+f₋ = 2√2 M̄_P (inertia 2), its cosine potential 2g(1 − cos δ) and the Part 119 mass
+m = 0.923 H₀. There are two cases, and which one PDTP is in is **an open decision** (TODO_04 T98
+follow-up i):
+
+**Case SA: φ₋ is the dark energy.** [COMPUTED, Part 164, 13/17 Sudoku]
 
 ```
-  theta_CB (PDTP, static locked vacuum) = 0                           (Eq. F.30)
+  initial displacement           delta_i = 0.86 rad
+  roll since recombination       Delta phi_- = 0.086 rad
+  beta_CMB = 0.0029 deg * C                                         (Eq. F.30a)
+  beta(z = 0.5) / beta_CMB = 0.58   (0.51 - 0.59 for every phi_- mass)   (Eq. F.30b)
+  floors: C >= 5.4 (angle can roll at most pi/2); m_phi_- >= 0.37 H_0   (Eq. F.30c)
 ```
 
-A corollary is already excluded by data: a PDTP vacuum phase *spinning* at
-ω_gap would give θ_CB ~ 10⁵⁷ rad. So if the coupling exists, the vacuum
-cannot spin.
+$$
+\beta_{\rm CMB} \approx 0.0029^\circ \times C,\qquad \frac{\beta(z=0.5)}{\beta_{\rm CMB}} \approx 0.58
+$$
 
-**Source:** Part 159, `t84_pmf_scoping.py` (11/16 Sudoku; S5–S11 verify the
-formula); `pmf_pdtp_scoping.md` §7. Formula agrees with Harari & Sikivie
-(1992) for a Nambu–Goldstone boson.
+**Case SB: a constant Λ is the dark energy and φ₋ is nearly static.** β → 0 as the
+displacement → 0 (θ_CB = 0 for the old 10⁻⁷⁰ rad value). The ratio 0.58 is unchanged if any
+twist is seen.
+
+**Plain English:** if φ₋ is the dark energy, it has rolled about 5° since the CMB was emitted,
+and most of that roll happened recently. How much that twists light depends on a coupling
+strength C that PDTP cannot yet calculate. The *timing* doesn't depend on C: galaxies about
+5 billion light-years away should show roughly 58% of the CMB's twist.
+
+**Source:** Part 159 (`t84_pmf_scoping.py`, formula); Part 164 (`t98_birefringence_roll.py`,
+roll, ratio, floors); `birefringence_phi_minus_roll.md`. Agrees in scaling with Fujita et al.
+(2021), arXiv:2011.11894 (a constant factor ~1.85 is unresolved).
 
 ### What GR predicts
 
-GR plus the Standard Model gives θ_CB = 0 (no parity-violating photon
-coupling). **So this prediction does NOT distinguish PDTP from GR.** It
-distinguishes PDTP from axion-like early-dark-energy and quintessence models,
-which can produce θ_CB ≠ 0.
+GR plus the Standard Model: β = 0 at all redshifts. Generic thawing axion-like dark energy (e.g.
+Fujita et al. 2021) gives the same ratio of about 0.58. **So the ratio tests "thawing dark
+energy", not PDTP specifically.** The PDTP-specific parts are the stiffness f₋ = 2√2 M̄_P, which
+fixes the roll at 0.086 rad for the Part 119 mass, and the floors in Eq. F.30c.
 
 ### How to test
 
-Measure the isotropic CMB polarization rotation angle (EB correlation) with
-improved calibration of instrument polarization angles. Current: Planck + WMAP.
-Next: Simons Observatory, LiteBIRD, CMB-S4.
+1. **Size:** the isotropic CMB EB rotation (ACT, Planck, SPT now; Simons Observatory, LiteBIRD
+   and CMB-S4 next), with better polarization-angle calibration.
+2. **Timing:** radio-galaxy jet-alignment rotation versus redshift (POSSUM full survey, SKA),
+   compared with the CMB value.
 
 ### What confirms PDTP
 
-θ_CB consistent with 0 at high precision. This is weak confirmation, because
-GR predicts the same.
+**Weak:** β ≠ 0 with β(z ≈ 0.5)/β_CMB ≈ 0.5–0.6. This favours a thawing field like φ₋ (case
+SA) but doesn't single out PDTP. Measuring C ≈ 99 would also require an explanation PDTP
+doesn't yet have.
 
-### What kills PDTP
+### What kills it
 
-Not a kill of PDTP itself. A ≥ 5σ detection of θ_CB ≈ 0.34° would rule out
-"PDTP's phase couples to photons with a static locked vacuum", unless φ
-unwound by about 10 radians after recombination, which PDTP does not currently
-produce. Separately, any PDTP reinterpretation in which the vacuum phase
-rotates (a BEC-like chemical potential) is excluded if the coupling exists.
+- **Case SA:** β(z ≈ 0.5)/β_CMB measured clearly outside about 0.45–0.70 (e.g. ≈ 1, meaning the
+  twist is all early or all very late), while the CMB β ≠ 0 is confirmed. A thawing φ₋ could
+  not then be the source.
+- **Case SA:** dark energy measured to be exactly constant (w = −1 to high precision) while β ≠ 0
+  is confirmed. φ₋ would then not be moving.
+- **Not a kill of PDTP itself:** if the twist is confirmed, case SB ("φ₋ static, couples to
+  light") is ruled out.
+- A PDTP vacuum phase *spinning* at ω_gap would give θ ~ 10⁵⁷ rad, so it is excluded if the
+  coupling exists (unchanged from Part 159).
 
 ### Current status
 
-**In tension at ~5σ (updated 2026-12-29).** ACT×Planck give
-β = 0.277° ± 0.057° (~4.9σ; Eskilt et al. 2026, arXiv:2608.06480). Adding an
-independent POSSUM radio-galaxy measurement, 0.48° ± 0.35° (1.4σ alone,
-z ≈ 0.5), gives 0.282° ± 0.056° (5.0σ; Brüggen et al. 2026, arXiv:2611.31411;
-PDF in `assets/pdfs/2611.31411v1.pdf`). The radio data carry only ~4% of the
-combined weight but confirm sign and size with a different instrument, and they
-favour a rotation accumulated at **late times** (last ~5 Gyr), which is where
-PDTP's static vacuum gives zero. A common polarization-angle calibration offset
-remains degenerate with β. Earlier value: Planck + WMAP 0.342° ± 0.09° (3.6σ;
-Eskilt & Komatsu 2022, arXiv:2205.13962). Whether a rolling φ₋ (Part 119) could
-supply the required C·Δφ ≈ 8 rad is open: TODO_04 T98; note
-`cosmic_birefringence_possum_note.md`.
+**β = 0.282° ± 0.056° (5.0σ combined; updated 2026-12-29).** ACT×Planck give 0.277° ± 0.057°
+(about 4.9σ; Eskilt et al. 2026, arXiv:2608.06480). An independent POSSUM radio-galaxy
+measurement gives 0.48° ± 0.35° (1.4σ alone, z ≈ 0.5); combined, 0.282° ± 0.056° (5.0σ; Brüggen
+et al. 2026, arXiv:2611.31411; PDF in `assets/pdfs/2611.31411v1.pdf`). The radio data carry
+about 4% of the combined weight. A common polarization-angle calibration offset remains
+degenerate with β. Earlier value: Planck + WMAP 0.342° ± 0.09° (3.6σ; Eskilt & Komatsu 2022,
+arXiv:2205.13962).
+
+- **Case SA:** consistent if C ≈ 99 (79–118). The predicted radio twist 0.58 × 0.277° = 0.16°
+  agrees with 0.48° ± 0.35° at 0.9σ.
+- **Case SB:** in tension at about 5σ.
+- **Old form (θ = 0, static vacuum):** in tension at about 5σ; superseded.
 
 ### SM compatibility
 
-The axion-type coupling is gauge-invariant, adds no new particle (φ is already
-massless in PDTP), and is CP-odd like the QCD θ-term. Natural strength
-g ≈ 2.4×10⁻²² GeV⁻¹ is 10¹² below the CAST limit. Compatible.
+The axion-type coupling is gauge-invariant (F F̃ is a total derivative, Part 159 S5). It adds
+no new particle (φ₋ already exists in PDTP), and it is CP-odd like the QCD θ-term. The required
+g_φγ ≈ 1.7×10⁻²⁰ GeV⁻¹ (case SA) is about 4×10⁹ below the CAST limit. Compatible. Open: PDTP
+has no charged fields to *generate* C (TODO_05 T90), so C is a free parameter, like m_cond for G.
 
 ---
 
@@ -1302,7 +1328,7 @@ g ≈ 2.4×10⁻²² GeV⁻¹ is 10¹² below the CAST limit. Compatible.
 | 6 | Planck-scale dispersion | Yes | **Barely** | Gamma-ray burst timing |
 | 15 | Gravitational Brewster angle (polarization split at interface) | Yes | **Partially** | Requires scalar mode + natural density interface |
 | 16 | Leidenfrost critical exponents (β,ν,γ)=(1,1/2,1) | Yes | **In principle** | Lab BEC/superfluid/Josephson analog experiment |
-| 17 | Zero cosmic birefringence, θ_CB = 0 (conditional on a φ·E·B coupling) | **No** (GR also 0); differs from axion-EDE | **Yes** | Planck/WMAP now (0.34° ± 0.09° hint, in tension); SO, LiteBIRD, CMB-S4 |
+| 17 | Cosmic birefringence from φ₋ (conditional; revised Part 164): β_CMB ≈ 0.0029°×C if φ₋ is the dark energy; β(z≈0.5)/β_CMB ≈ 0.58 | **Yes** (GR gives 0); ratio shared with thawing axion DE | **Yes** | ACT×Planck + POSSUM 0.282° ± 0.056° (5.0σ): fits case SA with C ≈ 99; radio tomography (POSSUM/SKA); SO, LiteBIRD, CMB-S4 |
 
 ### The critical path
 
@@ -1335,7 +1361,8 @@ involves a gauge-singlet topological defect (no SM charges). Predictions
 (Fresnel equations and critical exponents applied to the PDTP acoustic
 metric); neither introduces any new SM coupling. Prediction 17 is conditional
 on a hypothetical axion-type φ·E·B term (gauge-invariant, CP-odd, no new
-particle), not part of PDTP as written.
+particle), not part of PDTP as written; its coupling number C is a free
+parameter (revised Part 164: C ≈ 99 needed if φ₋ is the dark energy).
 
 ---
 
@@ -1384,7 +1411,9 @@ this time.
 *This document is a living document — updated whenever new testable predictions
 are found. Always plan before updating (see CODING_STANDARDS.md section 5).*
 
-*Last updated: 2026-08-30 (T28/T40, Part 137: pending Prediction 13 status
+*Last updated: 2026-12-29 (T98, Part 164, user-approved: Prediction 17 revised -- φ₋ roll
+computed; β_CMB ≈ 0.0029°×C if φ₋ is the dark energy, tomography ratio ≈ 0.58; status
+updated to the 5.0σ ACT×Planck + POSSUM value. Previous: 2026-08-30 (T28/T40, Part 137: pending Prediction 13 status
 updated -- PDTP Y-junction/Z_3-vortex topology mechanism tested and found
 NEGATIVE, no formula available; gap remains open via standard shell-
 correction theory only. Previous: 2026-08-09, T13: Predictions 15-16 added
