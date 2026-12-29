@@ -1605,6 +1605,27 @@ external, no-go-compatible). C4 update in `docs/research/hierarchy_problem_refra
 
 ---
 
+### Part 164 additions (T98: phi_minus roll vs cosmic birefringence -- CLAUDE OPUS 5.5):
+
+**Source:** Part 164 (2026-12-29), `simulations/solver/t98_birefringence_roll.py`,
+`docs/research/birefringence_phi_minus_roll.md`.
+
+| Eq # | Equation / result | Tag | Notes |
+|------|-------------------|-----|-------|
+| 164.4 | f_- = sqrt(2) f_phi = 2 sqrt(2) Mbar_P = 6.89e18 GeV | [DERIVED, VERIFIED] | inertia 2 (Part 157) + Eq 159.2 |
+| 164.6 | V(delta) - V_min = 2g(1 - cos delta), delta = pi/2 - phi_- ; m^2 = g | [DERIVED, VERIFIED] | locked psi - phi_+ = pi/2 |
+| 164.11 | d delta/dN = sqrt(3(1+w) Omega_phi) Mbar/f_- | [DERIVED, VERIFIED] | canonical scalar identity; avoids g |
+| 164.16 | C * Delta = 4 pi beta/alpha = 8.48 +- 1.68 rad | [DERIVED] | from Eq 159.10, beta = 0.282 deg |
+| 164.18 | R = beta(z=0.5)/beta(z=1090) = 0.58 (0.51-0.59) | [COMPUTED] | C- and f-independent; generic to thawing fields |
+| 164.19 | C >= 5.40 (compactness, Delta <= pi/2) | [DERIVED] | +-1 sigma 4.32-6.47 |
+| 164.21 | SA, m/H0 = 0.923: delta_i = 0.8635 rad, Delta(1090) = 0.0859 rad, C = 98.7, g = 1.66e-20 GeV^-1, w0 = -0.897 | [COMPUTED] | conditional on phi_- = all DE |
+| 164.B | phi_- = all DE requires m_phi_- >= 0.37 H0 | [COMPUTED] | 2 m^2 f_-^2 >= 3 Omega_L |
+
+**Conclusion (Part 164):** 13/17 Sudoku (S8 Part 119 w0 approx; S11 1e-70 placeholder incompatible
+with phi_- = DE; S12 C ~ 100 vs natural 1; S17 cosine nonlinearity). T98 PARTIAL/CONDITIONAL.
+
+---
+
 ### Part 163 additions (T93: Weinberg-Witten theorem vs PDTP -- CLAUDE OPUS 5.5):
 
 **Source:** Part 163 (2026-12-25), `simulations/solver/t93_weinberg_witten.py`,
@@ -2484,6 +2505,8 @@ GR prediction: no such angle exists. Absent in any single-mode GW theory.
 ---
 
 ## Changelog
+- 2026-12-29: Added Part 164 (T98, CLAUDE OPUS 5.5: phi_- roll in radians; beta = 0.28 deg needs
+  C ~ 99; tomography ratio R ~ 0.58; 1e-70 rad placeholder incompatible with phi_- = dark energy).
 - 2026-12-25: Added Part 163 (T93, CLAUDE OPUS 5.5: Weinberg-Witten applies to PDTP as written;
   composite-metric helicity-2 content only for massive pairs; escapes (i)-(iv); 83k(a) blocked
   except via a fundamental metric, 83k(b) reinforced). See `docs/research/weinberg_witten_pdtp.md`.

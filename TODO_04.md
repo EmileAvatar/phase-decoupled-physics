@@ -12,7 +12,7 @@
 
 New additions go on top. One line per item. Full details below.
 
-- T98 — Can PDTP's φ₋ (late-time dark-energy field) produce the cosmic birefringence angle β ≈ 0.28° (ACT×Planck 4.9σ; +POSSUM radio galaxies 5.0σ, late-time favoured)? Needs C·Δφ₋ ≈ 8 rad since z ≈ 0.5 via Part 159's β = (αC/4π)Δφ; no derived φ₋ roll in radians exists (Part 87 ~1e-70 rad is a static placeholder; T51's 1.55 rad is a rejected probe; Part 119's slow roll never converted to radians) → needs stiffness normalisation, tied to TODO_05 T72. Method: Forced Checklist Check (user-requested) [OPEN, HIGH, filed 2026-12-29; docs/research/cosmic_birefringence_possum_note.md; links T84/Part 159, TODO_05 T53/T72, Prediction 17]
+- T98 — **98c DONE 2026-12-29 (Part 164, 13/17): PARTIAL/CONDITIONAL.** If φ₋ is all the dark energy (f₋ = 2√2 M̄_P, Part 119 mass): δ_i = 0.86 rad (10⁻⁷⁰ placeholder incompatible), roll since recombination 0.086 rad → β = 0.0029°×C, so 0.28° needs C ≈ 99 (79–118); C-free tomography ratio β(0.5)/β(CMB) = 0.58 (radio agrees, 0.9σ). Open: 98d (Prediction 17 rewrite, user approval), SA-vs-SB decision, Part 119 w₀ correction, T51 re-examination; see docs/research/birefringence_phi_minus_roll.md. Original: Can PDTP's φ₋ (late-time dark-energy field) produce the cosmic birefringence angle β ≈ 0.28° (ACT×Planck 4.9σ; +POSSUM radio galaxies 5.0σ, late-time favoured)? Needs C·Δφ₋ ≈ 8 rad since z ≈ 0.5 via Part 159's β = (αC/4π)Δφ; no derived φ₋ roll in radians exists (Part 87 ~1e-70 rad is a static placeholder; T51's 1.55 rad is a rejected probe; Part 119's slow roll never converted to radians) → needs stiffness normalisation, tied to TODO_05 T72. Method: Forced Checklist Check (user-requested) [OPEN, HIGH, filed 2026-12-29; docs/research/cosmic_birefringence_possum_note.md; links T84/Part 159, TODO_05 T53/T72, Prediction 17]
 - [x] T97 — **DONE 2026-12-25:** CLAUDE.md interim banner (root + repo identical), README status note + vehicle/UAP moved to docs/applications/transport_platform_concept.md, SUMMARY.md status note, findings-summary rows corrected. Original: Review §10 document corrections: interim withdrawn-results banner at the top of CLAUDE.md (root + repo; user-approved exception to the "edit only when T83 done" rule), SUMMARY.md/README.md stale (Parts ≤ 76, 16/16, gluons), pdtp_findings_summary.md "EXACT" claims for Newtonian 1/r and γ = 1, move vehicle/UAP material out of README [OPEN, filed 2026-12-25; source docs/research/pdtp_review_and_suggestions.md §10]
 - T96 — Mutation-test the Sudoku checks (review M1; first case: the old Jeans slip 2√2 g vs √3 g), plus M3 "independent of" column, M4 [INPUT] tag, M6 withdrawn-equation scanner [OPEN, METHOD, MEDIUM, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §8]
 - T95 — Route C: map PDTP's locked two-phase system to two-component BECs (Son & Stephanov 2002, arXiv:cond-mat/0103451) and compare with published theory/experiment [OPEN, MEDIUM, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §5]
@@ -4009,8 +4009,19 @@ pdtp_findings_summary.md rows (Newtonian 1/r → shape only; PPN γ = 1 → assu
   stiffness normalisation tied to TODO_05 T72.
 - Method (user-requested 2026-12-29): Forced Checklist Check — every Methodology.md item answered
   in writing before a plan is formed; plan approved before any derivation.
-- Sub-steps: [x] 98a forced checklist written (2026-12-29, `docs/research/t98_birefringence_forced_checklist.md`); [x] 98b plan approved (user, 2026-12-29); [ ] 98c derivation/script;
-  [ ] 98d write-up + Prediction 17 consequences (approval needed for falsifiable_predictions.md).
+- Sub-steps (see Result below): [x] 98a forced checklist written (2026-12-29, `docs/research/t98_birefringence_forced_checklist.md`); [x] 98b plan approved (user, 2026-12-29); [ ] 98c derivation/script;
+  [x] 98c derivation/script DONE 2026-12-29 (Part 164, `t98_birefringence_roll.py`, 13/17;
+  `birefringence_phi_minus_roll.md`); [ ] 98d Prediction 17 consequences (approval needed).
+- **Result (Part 164):** PARTIAL/CONDITIONAL. Scenario SA (φ₋ = all dark energy): δ_i = 0.8635 rad,
+  w₀ = −0.897, Δφ₋(since z = 1090) = 0.0859 rad, C = 98.7, g_φγ = 1.66×10⁻²⁰ GeV⁻¹ (≪ CAST).
+  Tomography R = 0.58 (0.51–0.59 over all masses, both scenarios), C- and f-independent but generic
+  to thawing fields. Floor C ≥ 5.4 (compactness). Literature (Fujita et al. 2021): same g ∝ (1+w)^(−1/2)
+  scaling, constant factor ~1.85 unresolved. Contradictions: S8 Part 119 Eq 119.3 overestimates 1+w₀
+  by ×1.8; S11 10⁻⁷⁰ placeholder incompatible with φ₋ = DE; S12 C ~ 100 vs natural 1; S17 cosine
+  nonlinearity.
+- **Follow-ups (OPEN):** (i) user decision: is φ₋ the dark energy (SA) or does a bare Λ do it (SB)?
+  (ii) Part 119 w₀ correction note; (iii) re-examine T51's rejection reason (Part 164 §6.4);
+  (iv) anisotropic birefringence from φ₋ perturbations; (v) radio-source redshift distribution.
 
 ---
 

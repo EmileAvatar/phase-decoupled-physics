@@ -107,5 +107,7 @@ as a Forced Checklist Check.
 ## 4. Status
 
 - Prediction 17 status updated (user-approved 2026-12-29).
-- T98 recorded OPEN in TODO_04 (Phase 10).
+- T98 recorded OPEN in TODO_04 (Phase 10); worked 2026-12-29 as Part 164
+  ([birefringence_phi_minus_roll.md](birefringence_phi_minus_roll.md)): φ₋ roll since recombination
+  0.086 rad → needs C ≈ 99; tomography ratio β(0.5)/β(CMB) ≈ 0.58.
 - Sources added to `docs/technical/glossary_sources.md` (P141, P142, video).

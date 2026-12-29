@@ -161,3 +161,6 @@ the result (separate approval, per falsifiable_predictions.md rules).
 ## Status
 - 98a (this checklist): DONE 2026-12-29.
 - 98b (plan approval): APPROVED by user 2026-12-29.
+- 98c (Steps A–G): DONE 2026-12-29 — Part 164, [birefringence_phi_minus_roll.md](birefringence_phi_minus_roll.md), 13/17.
+- Correction to §2 'What-if' row: φ_b = φ₊ + φ₋ and φ_s = φ₊ − φ₋, so a coupling to φ_b or φ_s gives the *same* |Δ| as φ₋ (not ½).
+- Order-of-magnitude row (§3): the rough '~0.1 rad' estimate was confirmed: 0.050 rad since z = 0.5, 0.086 rad since recombination; C ≈ 99.

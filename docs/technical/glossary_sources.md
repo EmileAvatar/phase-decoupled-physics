@@ -2145,6 +2145,10 @@ Also re-cited by Part 158: Mermin (1979) (P90), Kosterlitz & Thouless (1973).
 - P142: Eskilt, J.R. et al. (2026), ACT×Planck isotropic birefringence, https://arxiv.org/abs/2608.06480 (verified 2026-12-29) — 0.277° ± 0.057°
 - Video: Hossenfelder, S., "Physicists Are Closing In on Dark Energy" (YouTube), https://www.youtube.com/watch?v=dEVUis_uG-Y (verified 2026-12-29)
 - **Used in:** `cosmic_birefringence_possum_note.md`, `falsifiable_predictions.md` (Prediction 17), TODO_04 T98.
+- P143: Fujita, T., Murai, K., Nakatsuka, H. & Tsujikawa, S. (2021), *Phys. Rev. D* 103, 043509, https://arxiv.org/abs/2011.11894 (verified 2026-12-29) — ALP dark energy birefringence, g ∝ (1+w)^(-1/2)
+- P144: Carroll, S.M. (1998), *Phys. Rev. Lett.* 81, 3067, https://arxiv.org/abs/astro-ph/9806099 (verified 2026-12-29) — quintessence φFF̃ birefringence
+- Wikipedia: [Quintessence (physics)](https://en.wikipedia.org/wiki/Quintessence_(physics)), [Friedmann equations](https://en.wikipedia.org/wiki/Friedmann_equations) (verified 2026-12-29)
+- **Used in (Part 164):** `birefringence_phi_minus_roll.md`.
 
 #### Part 161 (T83g) sources
 - [Nordström's theory of gravitation — Wikipedia](https://en.wikipedia.org/wiki/Nordstr%C3%B6m%27s_theory_of_gravitation) (#371, verified 2026-11-30)
