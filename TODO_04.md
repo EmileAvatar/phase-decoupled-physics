@@ -12,6 +12,7 @@
 
 New additions go on top. One line per item. Full details below.
 
+- T98 — Can PDTP's φ₋ (late-time dark-energy field) produce the cosmic birefringence angle β ≈ 0.28° (ACT×Planck 4.9σ; +POSSUM radio galaxies 5.0σ, late-time favoured)? Needs C·Δφ₋ ≈ 8 rad since z ≈ 0.5 via Part 159's β = (αC/4π)Δφ; no derived φ₋ roll in radians exists (Part 87 ~1e-70 rad is a static placeholder; T51's 1.55 rad is a rejected probe; Part 119's slow roll never converted to radians) → needs stiffness normalisation, tied to TODO_05 T72. Method: Forced Checklist Check (user-requested) [OPEN, HIGH, filed 2026-12-29; docs/research/cosmic_birefringence_possum_note.md; links T84/Part 159, TODO_05 T53/T72, Prediction 17]
 - [x] T97 — **DONE 2026-12-25:** CLAUDE.md interim banner (root + repo identical), README status note + vehicle/UAP moved to docs/applications/transport_platform_concept.md, SUMMARY.md status note, findings-summary rows corrected. Original: Review §10 document corrections: interim withdrawn-results banner at the top of CLAUDE.md (root + repo; user-approved exception to the "edit only when T83 done" rule), SUMMARY.md/README.md stale (Parts ≤ 76, 16/16, gluons), pdtp_findings_summary.md "EXACT" claims for Newtonian 1/r and γ = 1, move vehicle/UAP material out of README [OPEN, filed 2026-12-25; source docs/research/pdtp_review_and_suggestions.md §10]
 - T96 — Mutation-test the Sudoku checks (review M1; first case: the old Jeans slip 2√2 g vs √3 g), plus M3 "independent of" column, M4 [INPUT] tag, M6 withdrawn-equation scanner [OPEN, METHOD, MEDIUM, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §8]
 - T95 — Route C: map PDTP's locked two-phase system to two-component BECs (Son & Stephanov 2002, arXiv:cond-mat/0103451) and compare with published theory/experiment [OPEN, MEDIUM, filed 2026-12-25; docs/research/pdtp_review_and_suggestions.md §5]
@@ -3993,6 +3994,23 @@ pdtp_findings_summary.md rows (Newtonian 1/r → shape only; PPN γ = 1 → assu
 - SUMMARY.md, README.md: status banner pointing to current results (stale at Part 76).
 - pdtp_findings_summary.md: Newtonian 1/r and γ = 1 "EXACT/VERIFIED" → corrected status.
 - Move vehicle/UAP material out of README into its own file (user-approved).
+
+### Phase 10 — Cosmic Birefringence Follow-up (2026-12-29)
+
+**Source:** Brüggen et al. (2026), arXiv:2611.31411 (POSSUM radio galaxies; PDF in `assets/pdfs/2611.31411v1.pdf`); Eskilt et al. (2026), arXiv:2608.06480 (ACT×Planck); note `docs/research/cosmic_birefringence_possum_note.md`. Recorded OPEN first (user rule).
+
+#### [ ] T98. Can PDTP's φ₋ produce β ≈ 0.28°? — Forced Checklist Check (CLAUDE OPUS 5.5)
+- Observed: β = 0.277° ± 0.057° (ACT×Planck, ~4.9σ); combined with POSSUM 0.282° ± 0.056° (5.0σ);
+  radio alone 0.48° ± 0.35° at z ≈ 0.5 → a rotation accumulated in the last ~5 Gyr is favoured.
+- Prediction 17 (static vacuum → θ_CB = 0) is in tension at ~5σ (conditional prediction).
+- Candidate: φ₋ rolling (Part 119) with an axion-type coupling (Part 159): β = (αC/4π)Δφ₋,
+  needs C·Δφ₋ ≈ 8.5 ± 1.7 rad. Gap: no derived φ₋ roll in radians (Part 87 ~1e-70 rad is a
+  static placeholder; T51's 1.55 rad is a rejected probe; Part 119 slow roll not converted) —
+  stiffness normalisation tied to TODO_05 T72.
+- Method (user-requested 2026-12-29): Forced Checklist Check — every Methodology.md item answered
+  in writing before a plan is formed; plan approved before any derivation.
+- Sub-steps: [x] 98a forced checklist written (2026-12-29, `docs/research/t98_birefringence_forced_checklist.md`); [x] 98b plan approved (user, 2026-12-29); [ ] 98c derivation/script;
+  [ ] 98d write-up + Prediction 17 consequences (approval needed for falsifiable_predictions.md).
 
 ---
 

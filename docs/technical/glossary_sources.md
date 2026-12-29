@@ -2140,6 +2140,12 @@ Also re-cited by Part 158: Mermin (1979) (P90), Kosterlitz & Thouless (1973).
 - P140: Loebbert, F. (2008), *Ann. Phys. (Berlin)* 17, 803 (citation; DOI unverified)
 - **Used in:** `weinberg_witten_pdtp.md`.
 
+#### T98 (cosmic birefringence, 2026-12-29) sources
+- P141: Brüggen, M. et al. (2026), "Parallel and perpendicular: a two-population test with POSSUM radio galaxies confirms hint of CMB birefringence", https://arxiv.org/abs/2611.31411 (verified 2026-12-29; PDF `assets/pdfs/2611.31411v1.pdf`) — radio alone 0.48° ± 0.35°; combined 0.282° ± 0.056°, 5.0σ
+- P142: Eskilt, J.R. et al. (2026), ACT×Planck isotropic birefringence, https://arxiv.org/abs/2608.06480 (verified 2026-12-29) — 0.277° ± 0.057°
+- Video: Hossenfelder, S., "Physicists Are Closing In on Dark Energy" (YouTube), https://www.youtube.com/watch?v=dEVUis_uG-Y (verified 2026-12-29)
+- **Used in:** `cosmic_birefringence_possum_note.md`, `falsifiable_predictions.md` (Prediction 17), TODO_04 T98.
+
 #### Part 161 (T83g) sources
 - [Nordström's theory of gravitation — Wikipedia](https://en.wikipedia.org/wiki/Nordstr%C3%B6m%27s_theory_of_gravitation) (#371, verified 2026-11-30)
 - [Gullstrand–Painlevé coordinates — Wikipedia](https://en.wikipedia.org/wiki/Gullstrand%E2%80%93Painlev%C3%A9_coordinates) (re-cited, verified)

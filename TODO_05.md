@@ -66,6 +66,7 @@ New additions go on top. One line per item. Full details below.
 > **PAUSED 2026-12-25 (user-approved, external review docs/research/pdtp_review_and_suggestions.md §9):** T85–T90 build on
 > parts that may change. Do not work them until TODO_04 T91–T94 are answered.
 
+- [ ] T99 — Slow giant waves: dark energy vs dark matter (user question 2026-12-29). The same kind of scalar wave acts as dark energy if it swings slower than the cosmic expansion (m < H) and as dark matter if faster (m ≫ H, oscillation averages to w = 0). PDTP's φ₋ sits at the boundary: m/H₀ = 3√ε₀ ≈ 0.92 (Eq 119.1), wavelength c/m ≈ 1.5×10²⁶ m (~16 Gly), energy ħm ≈ 10⁻³³ eV. Check: (a) does φ₋ cross into oscillation (m > H) in the future, i.e. does PDTP dark energy decay into a dark-matter-like component; (b) could a second, faster PDTP wave (another condensate mode, ultralight/fuzzy DM, m ~ 10⁻²² eV) be the dark matter instead of or alongside Part 116's Planck vortex relics; (c) an oscillating field coupled to light gives an OSCILLATING birefringence (days–years), a different signature from T98's steady late-time twist [PENDING, SPEC, LOW-MEDIUM, filed 2026-12-29; links TODO_04 T98, Parts 116/119/157, docs/research/cosmic_birefringence_possum_note.md]
 - [ ] T90 — Multiple fields, not just spacetime: roadmap mapping the SM's "one field per particle" onto PDTP (user question 2026-11-30). PDTP has φ, ψᵢ per particle, φ_b/φ_s, SU(3) U; LACKS photon, W/Z, neutrinos; gluons are spin-0 (Part 160). Check in detail: T57 S1–S4 (derive condensate–condensate suppression), T58 (does m_P/m_cond_EM reproduce the 10³⁶ ratio as output?), T88 2-D scan with an EM knob, photon placement (T58 vs T85 option E), neutrinos (untracked until now) [PENDING, SPEC, MEDIUM, filed 2026-11-30; see docs/research/multi_field_roadmap_note.md]
 - [ ] T89 — π in the Mandelbrot set ↔ PDTP phase slips: Boll's π (steps×ε → π at the neck, steps×√ε → π at the cusp; Klebanoff 2001) comes from a saddle-node "ghost" bottleneck, an arctan integral. The Adler locking equation dΔ/dt = Δω − g sin Δ has the same bottleneck: slip period 2π/√(Δω²−g²) → π√2/√(gε) (numerically verified). Check in detail: overdamped vs PDTP's second-order dynamics; whether Prediction 16's ν = 1/2 is this same saddle-node; derive Adler from a PDTP Lagrangian (needs T83i); Josephson/JPD link; log–log graph [PENDING, SPEC, LOW-MEDIUM, filed 2026-11-30; see docs/research/mandelbrot_bottleneck_note.md]
 - [ ] T88 — Concordance scan (brute-force parameter scan / global fit) tool. FIRST RUN DONE 2026-11-07 (CLAUDE OPUS 5.5, 10/12): PDTP's single knob ω = m_cond c²/ℏ swept over 70 decades against a frozen list (G, dark-energy scale, Λ, QCD σ, Hubble shift, Turing/Eöt-Wash). G pins Planck; the dark-energy line is a built-in copy of G; the Λ line is flat (Part 115); QCD crosses 19.5 decades lower (two-condensate); Hubble 58.9 decades lower. No single-knob concordance. Chance 3-way concordance = 6×10⁻⁴, so a future real one would be significant. Visual by-product: Eöt-Wash edge 0.3 decades from Planck (27 μm target if T87 finds a band). OPEN: rerun with a second, genuinely free frequency (T83i / T87), as a 2-D map; candidate second knob from T90/T58: the EM condensate scale m_cond_EM [IN PROGRESS, SPEC, MEDIUM; see docs/research/concordance_scan.md, plot assets/images/t88_concordance_scan.png]
@@ -788,6 +789,31 @@ Per the Open Problem Tracking Rule, even "not yet investigated" must be recorded
 **Deliverables:**
 - `docs/research/weak_force_placement.md` (< 1 page; scoping only)
 - Add as OPEN question to equation_reference.md
+
+---
+
+### [ ] T99 — Slow Giant Waves: Dark Energy vs Dark Matter — PENDING [SPEC, LOW-MEDIUM]
+
+**Filed:** 2026-12-29 (CLAUDE OPUS 5.5), from the user's question during TODO_04 T98: "could [dark matter] be a very very slow
+large wave?" Recorded OPEN; not started (TODO_05 is deprioritized behind TODO_04).
+
+**Background [ASSUMED, textbook]:** a scalar field with mass m in an expanding universe is frozen (w ≈ −1, dark-energy-like)
+while m < H, and oscillates with time-averaged w = 0 (dark-matter-like) once m ≫ H. Ultralight ("fuzzy") dark matter uses
+m ~ 10⁻²² eV (galaxy-sized wavelengths).
+
+**PDTP numbers on record:** m_φ₋ = 2.02×10⁻¹⁸ s⁻¹ (Part 119/157), m/H₀ ≈ 0.92 → φ₋ is at the boundary between the two
+behaviours; free swing period 2π/m ≈ 3×10¹⁸ s (~100 Gyr); wavelength c/m ≈ 1.5×10²⁶ m; ħm ≈ 1.3×10⁻³³ eV.
+
+**Questions:**
+- (a) Future of φ₋: H falls toward H_Λ while m is fixed (in voids) → does m/H exceed 1 and φ₋ start oscillating, turning part
+  of dark energy into a dark-matter-like fluid? Also: m² = gΦ is environment-dependent (Part 157) — inside galaxies φ₋ is
+  heavier, so does it already behave like matter there?
+- (b) Is there a second, faster PDTP mode that could be fuzzy dark matter? Compare with Part 116 (Planck vortex relic) — the
+  two pictures (particles vs a wave) are different and should be kept as alternatives.
+- (c) Light coupling: an oscillating field with the Part 159 axion-type term would make the polarization twist oscillate
+  (period 2π/m) — a distinct, searchable signature vs T98's steady twist.
+
+**Deliverable:** scoping note (`docs/research/slow_wave_dm_de_note.md`), plain English, numbers with units.
 
 ---
 

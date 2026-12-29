@@ -1261,9 +1261,18 @@ rotates (a BEC-like chemical potential) is excluded if the coupling exists.
 
 ### Current status
 
-**In tension with a hint.** Planck + WMAP give θ_CB = 0.342° ± 0.09° (3.6σ;
-Eskilt & Komatsu 2022, arXiv:2205.13962). Not yet a detection, and systematics
-(polarization-angle calibration) are actively debated.
+**In tension at ~5σ (updated 2026-12-29).** ACT×Planck give
+β = 0.277° ± 0.057° (~4.9σ; Eskilt et al. 2026, arXiv:2608.06480). Adding an
+independent POSSUM radio-galaxy measurement, 0.48° ± 0.35° (1.4σ alone,
+z ≈ 0.5), gives 0.282° ± 0.056° (5.0σ; Brüggen et al. 2026, arXiv:2611.31411;
+PDF in `assets/pdfs/2611.31411v1.pdf`). The radio data carry only ~4% of the
+combined weight but confirm sign and size with a different instrument, and they
+favour a rotation accumulated at **late times** (last ~5 Gyr), which is where
+PDTP's static vacuum gives zero. A common polarization-angle calibration offset
+remains degenerate with β. Earlier value: Planck + WMAP 0.342° ± 0.09° (3.6σ;
+Eskilt & Komatsu 2022, arXiv:2205.13962). Whether a rolling φ₋ (Part 119) could
+supply the required C·Δφ ≈ 8 rad is open: TODO_04 T98; note
+`cosmic_birefringence_possum_note.md`.
 
 ### SM compatibility
 
